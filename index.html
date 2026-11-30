@@ -320,7 +320,8 @@ nav .links .btn{min-height:42px;padding:0 18px;margin-left:8px;font-size:15px}
 .cert figcaption{font-size:14px;color:var(--soft);margin-top:10px}
 .reviews{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:28px}
 .reviews q{display:block;background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px;font-weight:600;line-height:1.55;quotes:"“" "”"}
-.reviews q::before{color:var(--g);font-size:22px}
+.reviews q::before{content:"“";display:block;height:22px;margin-bottom:6px;color:var(--g);font:700 40px/1 Georgia,serif}
+.reviews q::after{content:none}
 .reviews-cap{margin:28px 0 0;font-weight:700}
 .thumbs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
 .thumbs div{aspect-ratio:4/5;border-radius:10px;position:relative;overflow:hidden}
