@@ -4,6 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>그린제이 백지선</title>
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@500;600;700;800&family=Noto+Sans+KR:wght@400;500;700;800&display=swap">
 
@@ -272,8 +275,8 @@ img{max-width:100%}
 nav{position:sticky;top:0;z-index:5;padding-inline:max(5vw,16px);background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:6px 20px;padding:12px 0}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:18px;margin-right:auto}
-.logo i{width:34px;height:34px;border-radius:10px;background:var(--g);display:grid;place-items:center;color:#fff;font-style:normal;font-size:15px}
-.logo span{font-weight:500;color:var(--soft);font-size:15px}
+.logo img{display:block;height:30px;width:auto}
+.logo span{font-weight:500;color:var(--soft);font-size:14px;line-height:1.2;padding-top:3px}
 nav .links{display:flex;align-items:center;gap:2px;overflow-x:auto}
 nav .links a{flex:none;text-decoration:none;font-size:15px;font-weight:500;padding:10px 12px;border-radius:8px}
 nav .links a:hover{background:var(--mint)}
@@ -421,7 +424,7 @@ footer{background:var(--dk);color:#c3cdc8;padding:56px max(5vw,16px) 32px;font-s
 </head>
 <body>
 <nav aria-label="주요 메뉴"><div class="wrap">
-  <a class="logo" href="#top"><i>GJ</i>그린제이<span id="nav-real"></span></a>
+  <a class="logo" href="#top"><img src="img/logo.svg" alt="greenj 그린제이" width="111" height="30"><span id="nav-real"></span></a>
   <div class="links"><a href="#about">소개</a><a href="#teaching">강의</a><a href="#challenge">챌린지</a><a href="#work">활동</a><a href="#history">이력</a><a href="#channels">채널</a><a class="btn main" href="#contact">문의하기</a></div>
 </div></nav>
 
@@ -509,7 +512,7 @@ footer{background:var(--dk);color:#c3cdc8;padding:56px max(5vw,16px) 32px;font-s
 <footer>
   <div class="wrap">
     <div class="ft">
-      <div class="brand"><a class="logo" href="#top"><i>GJ</i>그린제이<span id="ft-real"></span></a><p id="ft-intro"></p></div>
+      <div class="brand"><a class="logo" href="#top"><img src="img/logo-white.svg" alt="greenj 그린제이" width="111" height="30"><span id="ft-real"></span></a><p id="ft-intro"></p></div>
       <div><h4>바로가기</h4><ul><li><a href="#about">소개</a></li><li><a href="#teaching">강의</a></li><li><a href="#work">활동 분야</a></li><li><a href="#history">이력</a></li><li><a href="#contact">문의하기</a></li></ul></div>
       <div><h4>챌린지</h4><ul id="ft-progs"></ul></div>
       <div><h4>채널</h4><ul id="ft-chan"></ul></div>
@@ -529,7 +532,7 @@ const two = n => String(n).padStart(2,'0');
 const P = D.profile;
 const hl = Array.isArray(P.headline) ? P.headline : [P.headline, ''];
 
-$('nav-real').textContent = P.realName;
+$('nav-real').textContent = P.name + ' ' + P.realName;
 $('p-pill').textContent = `${P.name} · ${P.realName}`;
 $('p-headline').innerHTML = `${esc(hl[0])}<span class="acc">${esc(hl[1])}</span>`;
 $('p-lead').textContent = P.intro_short || P.intro;
@@ -586,7 +589,7 @@ $('chan').innerHTML = D.links.map(l => {
 const insta = (D.links.find(l => /instagram/.test(l.url || '')) || {}).url;
 $('mail').innerHTML = (P.email ? `<a class="btn main" href="mailto:${esc(P.email)}">${esc(P.email)}</a>` : '')
   + (insta ? `<a class="btn ${P.email ? 'line' : 'main'}" href="${esc(insta)}" target="_blank" rel="noopener">인스타그램 DM 보내기 →</a>` : '');
-$('ft-real').textContent = P.realName;
+$('ft-real').textContent = P.name + ' ' + P.realName;
 $('ft-intro').textContent = `${P.role}. 팔리는 템플릿을 만들고 그 방법을 가르칩니다.`;
 $('ft-progs').innerHTML = D.challenges.programs.map(p => `<li><a href="#challenge">${esc(p.name)}</a></li>`).join('');
 const live = D.links.filter(l => /^https:\/\//.test(l.url || ''));
