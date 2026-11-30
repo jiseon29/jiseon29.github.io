@@ -13,7 +13,7 @@
 <!-- =====================================================================
   ✏️ 내용 수정은 이 아래 JSON 블록만 고치면 됩니다.
   프로필 · 자격 · 챌린지 · 활동 · 이력 · 채널이 모두 여기 있어요.
-  - 이력 추가: "timeline" 맨 위에 { "date": "2027.03", "title": "...", "desc": "..." } 추가
+  - 이력 추가: "timeline" 맨 위에 (처음엔 "timelineShow" 개수만 보이고 나머지는 더 보기) { "date": "2027.03", "title": "...", "desc": "..." } 추가
   - 인터뷰·펀딩: "features" 에 { "group", "tag", "title", "url" } 추가 (같은 group 끼리 묶여 보여요)
   - 채널 링크: "links" 의 "url" 칸에 https 주소 (비어 있으면 '준비 중'으로 표시)
   - 사진·배지: img 폴더에 파일을 넣고 "img/파일이름.webp" 로 적기
@@ -21,6 +21,7 @@
 <script type="application/json" id="site-data">
 {
   "updated": "2026-11-30",
+  "timelineShow": 5,
   "profile": {
     "name": "그린제이",
     "realName": "백지선",
@@ -426,6 +427,9 @@ nav .links .btn{min-height:42px;padding:0 18px;margin-left:8px;font-size:15px}
 .tl .d{font-weight:700;color:var(--gl);white-space:nowrap;padding-top:9px}
 .tl h3{font-size:17.5px;padding-top:8px;font-family:"Noto Sans KR",sans-serif;letter-spacing:0;font-weight:700}
 .tl p{margin:3px 0 0;color:#a9b6b0;font-size:15px}
+.tl:not(.open) li.extra{display:none}
+.tl-more{display:flex;justify-content:center;margin-top:22px}
+.tl-more .btn{background:transparent;cursor:pointer;font:inherit;font-weight:700}
 .chan{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
 .chan a,.chan div{display:flex;align-items:center;gap:14px;min-height:84px;padding:16px 20px;border-radius:18px;text-decoration:none;background:#fff;border:1px solid var(--line)}
 .chan .ic{width:44px;height:44px;border-radius:12px;background:var(--mint);display:grid;place-items:center;color:var(--g2);font-weight:800;flex:none}
@@ -540,8 +544,9 @@ footer{background:var(--dk);color:#c3cdc8;padding:56px max(5vw,16px) 32px;font-s
 
 <section class="band dark grid-bg" id="history">
   <div class="wrap">
-    <div class="center"><span class="eyebrow">이력</span><h2>걸어온 길</h2><p id="updated"></p></div>
+    <div class="center"><span class="eyebrow">이력</span><h2>대표 이력</h2></div>
     <ol class="tl" id="tl"></ol>
+    <div class="tl-more"><button type="button" class="btn line" id="tl-btn" aria-controls="tl" aria-expanded="false" hidden></button></div>
   </div>
 </section>
 
@@ -631,7 +636,15 @@ $('acts').innerHTML = D.activities.map((a,i) => `<div class="act"><h3><em>${two(
 
 $('tl').innerHTML = D.timeline.map((t,i) => `
   <li><div class="n">${i+1}</div><div class="d">${esc(t.date)}</div><div><h3>${esc(t.title)}</h3>${t.desc ? `<p>${esc(t.desc)}</p>` : ''}</div></li>`).join('');
-$('updated').textContent = `마지막 업데이트 ${D.updated.replace(/-/g,'.')}`;
+const TL_SHOW = D.timelineShow || 5;
+[...$('tl').children].forEach((li, i) => { if (i >= TL_SHOW) li.classList.add('extra'); });
+const tlRest = Math.max(0, D.timeline.length - TL_SHOW);
+const tlBtn = $('tl-btn');
+if (tlRest) {
+  const label = () => { const open = $('tl').classList.contains('open'); tlBtn.textContent = open ? '접기 ↑' : `이전 이력 ${tlRest}개 더 보기 ↓`; tlBtn.setAttribute('aria-expanded', open); };
+  tlBtn.hidden = false; label();
+  tlBtn.addEventListener('click', () => { const wasOpen = $('tl').classList.toggle('open') === false; label(); if (wasOpen) $('history').scrollIntoView({behavior:'smooth'}); });
+}
 
 $('chan').innerHTML = D.links.map(l => {
   const ic = `<span class="ic">${esc(l.label.slice(0,1))}</span>`;
