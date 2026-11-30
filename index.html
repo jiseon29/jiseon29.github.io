@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>그린제이 백지선</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@500;600;700;800&family=Noto+Sans+KR:wght@400;500;700;800&display=swap">
+
+<!-- =====================================================================
+  ✏️ 내용 수정은 이 아래 JSON 블록만 고치면 됩니다.
+  프로필 · 자격 · 챌린지 · 활동 · 이력 · 채널이 모두 여기 있어요.
+  - 이력 추가: "timeline" 맨 위에 { "date": "2027.03", "title": "...", "desc": "..." } 추가
+  - 채널 링크: "links" 의 "url" 칸에 https 주소 (비어 있으면 '준비 중'으로 표시)
+  - 사진·배지: img 폴더에 파일을 넣고 "img/파일이름.webp" 로 적기
+====================================================================== -->
+<script type="application/json" id="site-data">
+{
+  "updated": "2026-11-30",
+  "profile": {
+    "name": "그린제이",
+    "realName": "백지선",
+    "nameEn": "GreenJ",
+    "role": "디자이너 · 캔바 공인 교육 트레이너",
+    "headline": [
+      "팔리는 템플릿을 만들고",
+      "그 방법을 가르칩니다"
+    ],
+    "intro": "웹·편집디자인 실무 14년 차 디자이너이자 디자인 브랜드 머틀디자인의 대표입니다. 캔바 크리에이터와 스톡 작가로 템플릿을 직접 만들어 판매하고, 디자인 커뮤니티 디만사에서 템플릿 디자인 챌린지를 운영합니다. 대학과 교육기관, 기업에서 캔바와 AI 활용 교육을 진행하며, 가르치기만 하는 사람이 아니라 지금도 직접 실행하는 사람으로서 강의합니다.",
+    "photo": "img/hero.webp",
+    "email": "bjs93486@gmail.com",
+    "intro_short": "웹·편집디자인 실무 14년, 디자인 브랜드 머틀디자인 대표. Canva 공인 교육 트레이너로 캔바와 AI를 활용한 디자인을 쉽고 실용적으로 가르칩니다.",
+    "portrait": "img/portrait.webp"
+  },
+  "credentials": [
+    {
+      "title": "Canva 공인 교육 트레이너",
+      "detail": "Canva Certified Education Trainer · 2026",
+      "image": "img/badge-edu.webp"
+    },
+    {
+      "title": "Canva 앰버서더 (Canvassador)",
+      "detail": "2025 선정 · 2026 연임",
+      "image": "img/badge-canvassador-2026.webp"
+    },
+    {
+      "title": "Canva 크리에이터",
+      "detail": "2024년부터 · 프로필 greenj",
+      "image": "img/badge-creators.webp"
+    },
+    {
+      "title": "머틀디자인 대표",
+      "detail": "Myrtle Design · 디자이너, 대표",
+      "image": "img/logo-myrtle-mark.webp"
+    },
+    {
+      "title": "템플릿 디자인 챌린지 운영",
+      "detail": "디만사 · 2년째 운영 중",
+      "image": "img/logo-dimansa.webp"
+    }
+  ],
+  "challenges": {
+    "intro": "템플릿 디자인은 혼자 꾸준히 하기가 쉽지 않아요. 그래서 매일 작은 미션으로 함께 만들고 피드백을 주고받는 디자인 챌린지를 2년째 운영하고 있어요. 시즌마다 새로 참여하실 분을 모집합니다.",
+    "joinText": "관심 있으시면 디자인 커뮤니티 디만사에서 함께해요.",
+    "joinLabel": "디만사에서 함께하기",
+    "joinUrl": "https://dimansa.com/",
+    "programs": [
+      {
+        "name": "템플릿 만들기 습관반",
+        "length": "5주",
+        "summary": "매일 주어지는 주제와 기획안으로 템플릿을 하나씩 완성하며 꾸준히 만드는 습관을 잡아요."
+      },
+      {
+        "name": "템플릿 마스터 과정",
+        "length": "4주",
+        "summary": "레이아웃, 색상, 글꼴 같은 디자인 기초부터 실제 플랫폼 제출까지 차근차근 배워요."
+      }
+    ],
+    "logo": "img/logo-dimansa.webp"
+  },
+  "activities": [
+    {
+      "title": "캔바 크리에이터",
+      "desc": "캔바에 템플릿을 공개하고, 핀터레스트에 꾸준히 소개합니다."
+    },
+    {
+      "title": "스톡 작가",
+      "desc": "스톡 플랫폼에 템플릿과 디자인 소스를 제작해 판매합니다."
+    },
+    {
+      "title": "머틀디자인 · 외주",
+      "desc": "2021년부터 디자인 브랜드 머틀디자인을 운영하며 기관과 기업의 홍보물, 정기 디자인을 맡고 있습니다."
+    },
+    {
+      "title": "강의",
+      "desc": "대학, 교육청, 육아종합지원센터, 기업에서 캔바·AI 활용 특강과 과정을 진행합니다."
+    },
+    {
+      "title": "콘텐츠",
+      "desc": "인스타 캐러셀 '템플릿 제작 실전 가이드', 유튜브 숏츠, 블로그, 당근으로 제작 노하우와 플랫폼 소식을 전합니다."
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026.09",
+      "title": "Canva 공인 교육 트레이너 2026 취득",
+      "desc": "Canva Design School 인증 과정을 마치고 공식 배지를 받았습니다."
+    },
+    {
+      "date": "2026",
+      "title": "전남 청소년 해양생태 AI 아이디어톤 멘토·심사위원",
+      "desc": ""
+    },
+    {
+      "date": "2026",
+      "title": "경북대학교 「AI 및 캔바로 쉽고 빠르게 3MT 슬라이드 디자인하기」 특강",
+      "desc": "대학생·대학원생 대상"
+    },
+    {
+      "date": "2026",
+      "title": "파주시 육아종합지원센터 「보육현장에서 바로 쓰는 캔바 AI 활용」 특강",
+      "desc": "보육교직원 대상"
+    },
+    {
+      "date": "2026",
+      "title": "부산 사상구 육아종합지원센터 「캔바 기초 및 AI로 동화책 만들기」 특강",
+      "desc": "보육교직원 대상"
+    },
+    {
+      "date": "2026",
+      "title": "건강보험공단연수원 「캔바 활용 특강 with.모바일」 보조강사",
+      "desc": "임직원 대상"
+    },
+    {
+      "date": "2026",
+      "title": "배민아카데미 경기센터 「캔바 AI 메뉴판·포스터 제작」 보조강사",
+      "desc": "소상공인 대상"
+    },
+    {
+      "date": "2026",
+      "title": "네이버 AI BIZ 크리에이터 스쿨 「캔바 활용 특강」 보조강사",
+      "desc": ""
+    },
+    {
+      "date": "2026",
+      "title": "Canva 앰버서더 연임 · 디만사 챌린지 시즌 7 운영",
+      "desc": "템플릿 만들기 습관반과 템플릿 마스터 과정을 함께 운영합니다."
+    },
+    {
+      "date": "2025–26",
+      "title": "인천광역시교육청 교육연수원 캔바 활용 교육 보조강사",
+      "desc": ""
+    },
+    {
+      "date": "2025",
+      "title": "Canva 앰버서더 선정 · 디만사 디자인 챌린지 운영 시작",
+      "desc": ""
+    },
+    {
+      "date": "2024",
+      "title": "Canva 크리에이터 활동 시작",
+      "desc": ""
+    },
+    {
+      "date": "2017.02–",
+      "title": "머틀디자인 디자이너 · 대표",
+      "desc": "웹·편집디자인, 교육 콘텐츠와 교구 제작, 온라인 콘텐츠 디자인, 쇼핑몰 운영과 디자인 실무"
+    },
+    {
+      "date": "2014–2017",
+      "title": "유비템즈 디자이너",
+      "desc": "현대 아이파크몰 신규 입점몰 구축과 디자인, 자사몰·쇼핑몰 콘텐츠 제작, 입점몰 운영과 유지보수"
+    },
+    {
+      "date": "2011",
+      "title": "용인 송담대학 컬러리스트학과 졸업",
+      "desc": ""
+    }
+  ],
+  "links": [
+    {
+      "label": "인스타그램",
+      "handle": "@greenj_703",
+      "url": "https://www.instagram.com/greenj_703/"
+    },
+    {
+      "label": "네이버 블로그",
+      "handle": "blog.naver.com/bjs_903",
+      "url": "https://blog.naver.com/bjs_903"
+    },
+    {
+      "label": "유튜브",
+      "handle": "그린제이 채널",
+      "url": "https://www.youtube.com/channel/UCVdG-0CGG4dmmChX_lV_f9w"
+    },
+    {
+      "label": "캔바 프로필",
+      "handle": "greenj",
+      "url": "https://www.canva.com/p/greenj"
+    },
+    {
+      "label": "디만사",
+      "handle": "dimansa.com",
+      "url": "https://dimansa.com/"
+    }
+  ],
+  "badges": [
+    {
+      "src": "img/badge-edu.webp",
+      "alt": "Canva Certified Education Trainer 배지"
+    },
+    {
+      "src": "img/badge-canvassador-2026.webp",
+      "alt": "Canvassador 2026 배지"
+    },
+    {
+      "src": "img/badge-canvassador-2025.webp",
+      "alt": "Community Canvassadors 2025 배지"
+    },
+    {
+      "src": "img/badge-creators.webp",
+      "alt": "Canva Creators Canvassador 배지"
+    }
+  ],
+  "teaching": {
+    "intro": "현장에서 사용하는 디자인과 캔바, AI 활용법을 누구나 쉽게 배울 수 있도록 교육합니다. 대상과 목적에 맞춰 실습 중심으로 설계하고, 교육 후 바로 활용할 수 있는 결과물을 만드는 것을 목표로 합니다.",
+    "curriculum": [
+      "캔바와 AI를 활용한 발표자료 제작 및 정보 시각화",
+      "디자인 초보도 쉽게 만드는 교육자료·게시물 제작",
+      "디자인 플랫폼 수익화를 위한 템플릿 제작",
+      "업무 시간을 줄여 주는 디자인 제작 스킬"
+    ],
+    "audience": "10대부터 70대까지 · 대학생, 예비 창업자, 프리랜서, 소상공인, 기업 신입사원, 보육교직원, 중장년층",
+    "format": "온라인 · 오프라인 · 원데이 특강 · 월 단위 과정 · 1:1 컨설팅",
+    "certificate": "img/certificate.webp",
+    "reviews": [
+      "캔바 어렵게 생각했는데 쉽고 재밌어요!",
+      "실질적인 활용 안내가 유익했습니다",
+      "천천히 설명해 주셔서 잘 따라갈 수 있었습니다",
+      "활용법을 단계별로 알 수 있어서 좋았습니다"
+    ],
+    "fields": "Canva 활용 · AI 디자인 활용 · 디자인 실무"
+  }
+}
+</script>
+
+<style>
+/* VOICE professional creator profile: confident, polished, brand-ready (user's reference: dark grid hero + glow, light card sections)
+   IDEA a creator's media kit: profile card with template grid, verified credentials, programme sheets
+   PICTURE tilted profile card stack on the hero: name, portrait, template thumbnail grid, verified marks
+   COLOUR charcoal #0f1110 with green glow, white and mint-tint sections, one vivid green #16b364 accent
+   TYPE Be Vietnam Pro 800 + Noto Sans KR
+   LAYOUT hero text left / card right; light and dark bands alternate; phone stacks text, card, list */
+:root{color-scheme:light;--g:#16b364;--g2:#0e8f4f;--gl:#7ee2ac;--dk:#0f1110;--dk2:#17191a;--ink:#121614;--soft:#5b6661;--line:#e3ece7;--mint:#effaf4}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px;scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.7 "Be Vietnam Pro","Noto Sans KR",system-ui,sans-serif;overflow-x:clip;word-break:keep-all}
+h1,h2,h3,h4{font-family:"Be Vietnam Pro","Noto Sans KR",sans-serif;letter-spacing:-.02em;line-height:1.2;margin:0;text-wrap:balance}
+a{color:inherit}
+img{max-width:100%}
+.wrap{max-width:1180px;margin:0 auto}
+.band{padding-block:clamp(56px,7vw,104px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.acc{color:var(--g)}
+.pill{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:var(--gl);background:rgba(22,179,100,.14);border:1px solid rgba(22,179,100,.3);padding:5px 14px;border-radius:999px}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:14px;font-weight:700;color:var(--g2)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 26px;border-radius:999px;font-weight:700;text-decoration:none;border:1px solid transparent;transition:transform .15s}
+.btn.main{background:var(--g);color:#fff;box-shadow:0 10px 24px -10px rgba(22,179,100,.8)}
+.btn.ghost{background:#fff;color:var(--ink);border-color:var(--line)}
+.btn.line{color:#fff;border-color:rgba(255,255,255,.3)}
+.btn:hover{transform:translateY(-2px)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--gl);outline-offset:2px}
+nav{position:sticky;top:0;z-index:5;padding-inline:max(5vw,16px);background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:6px 20px;padding:12px 0}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:18px;margin-right:auto}
+.logo i{width:34px;height:34px;border-radius:10px;background:var(--g);display:grid;place-items:center;color:#fff;font-style:normal;font-size:15px}
+.logo span{font-weight:500;color:var(--soft);font-size:15px}
+nav .links{display:flex;align-items:center;gap:2px;overflow-x:auto}
+nav .links a{flex:none;text-decoration:none;font-size:15px;font-weight:500;padding:10px 12px;border-radius:8px}
+nav .links a:hover{background:var(--mint)}
+nav .links .btn{min-height:42px;padding:0 18px;margin-left:8px;font-size:15px}
+.dark{background:radial-gradient(60% 70% at 85% 10%,rgba(22,179,100,.22),transparent 60%),radial-gradient(40% 50% at 0% 100%,rgba(22,179,100,.12),transparent 60%),linear-gradient(var(--dk),var(--dk));color:#f1f5f3;position:relative}
+.grid-bg::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:56px 56px;pointer-events:none}
+.dark .wrap{position:relative}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:48px 56px;align-items:center}
+.hero h1{font-size:clamp(36px,4.6vw,54px);font-weight:800;margin-top:22px}
+.hero h1 .acc{display:block}
+.hero p.lead{color:#c3cdc8;font-size:clamp(16px,1.6vw,18px);margin:22px 0 0;max-width:34em}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.checks{display:flex;flex-wrap:wrap;gap:8px 20px;margin:30px 0 0;padding:0;list-style:none;font-size:14.5px;color:#d7e0dc}
+.checks li{display:flex;align-items:center;gap:8px}
+.checks li::before{content:"";width:16px;height:16px;border-radius:50%;background:var(--g) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4.5 8.3l2.3 2.2 4.7-5' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/100% no-repeat;flex:none}
+.stack{position:relative;padding:26px 10px 10px}
+.stack .back{position:absolute;inset:6px 30px 40px 0;border-radius:24px;background:linear-gradient(150deg,#2a3a32,#151a18);transform:rotate(-5deg);border:1px solid rgba(255,255,255,.08)}
+.card{position:relative;background:#fff;color:var(--ink);border-radius:22px;padding:22px;transform:rotate(2deg);box-shadow:0 40px 80px -30px rgba(0,0,0,.7)}
+.card .top{display:flex;align-items:center;gap:14px}
+.card .ph{width:64px;height:64px;border-radius:50%;background:linear-gradient(140deg,var(--g),#0b5e37);display:grid;place-items:center;color:#fff;font-weight:800;font-size:22px;overflow:hidden;flex:none}
+.card .ph img{width:100%;height:100%;object-fit:cover}
+.card .top b{display:block;font-size:22px;font-weight:800;line-height:1.2}
+.card .top span{font-size:14px;color:var(--soft)}
+.card .lbl{margin:18px 0 10px;font-size:13px;font-weight:700;color:var(--g2)}
+.visual{position:relative;align-self:end;display:grid;justify-items:center;margin-bottom:calc(-1*clamp(56px,7vw,104px))}
+.halo{position:absolute;left:50%;bottom:0;width:min(92%,520px);aspect-ratio:1;transform:translateX(-50%);border-radius:50%;background:radial-gradient(circle at 50% 40%,rgba(22,179,100,.55),rgba(22,179,100,.08) 62%,transparent 70%)}
+.person{position:relative;width:min(100%,440px);height:auto;display:block}
+.badges{position:absolute;right:0;top:12%;display:grid;gap:12px}
+.badges img{width:clamp(64px,7vw,92px);height:auto;filter:drop-shadow(0 10px 18px rgba(0,0,0,.45))}
+.teach{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:28px;align-items:stretch}
+.panel{background:#fff;border:1px solid var(--line);border-radius:22px;padding:clamp(22px,3vw,32px);box-shadow:0 16px 40px -28px rgba(14,80,48,.4)}
+.panel h3{font-size:20px;margin-bottom:14px}
+.cur{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.cur li{display:grid;grid-template-columns:36px minmax(0,1fr);gap:12px;align-items:center;font-weight:500}
+.cur b{width:36px;height:36px;border-radius:10px;background:var(--mint);color:var(--g2);display:grid;place-items:center;font-size:14px}
+.kv{display:grid;gap:12px;margin-top:22px;padding-top:20px;border-top:1px solid var(--line)}
+.kv div{display:grid;grid-template-columns:4.5em minmax(0,1fr);gap:12px;font-size:15px}
+.kv dt{font-weight:700;color:var(--g2)}
+.kv dd{margin:0;color:var(--soft)}
+.cert img{display:block;width:100%;border-radius:12px;border:1px solid var(--line)}
+.cert figcaption{font-size:14px;color:var(--soft);margin-top:10px}
+.reviews{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:28px}
+.reviews q{display:block;background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px;font-weight:600;line-height:1.55;quotes:"“" "”"}
+.reviews q::before{color:var(--g);font-size:22px}
+.reviews-cap{margin:28px 0 0;font-weight:700}
+.thumbs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.thumbs div{aspect-ratio:4/5;border-radius:10px;position:relative;overflow:hidden}
+.thumbs div::before{content:"";position:absolute;left:14%;right:14%;top:14%;height:34%;border-radius:6px;background:rgba(255,255,255,.55)}
+.thumbs div::after{content:"";position:absolute;left:14%;width:55%;bottom:16%;height:7%;border-radius:4px;background:rgba(0,0,0,.28)}
+.thumbs .on{outline:3px solid var(--g);outline-offset:2px}
+.card .bars{margin-top:16px;display:grid;gap:8px}
+.card .bars i{display:block;height:9px;border-radius:5px;background:var(--mint)}
+.card .bars i:last-child{width:62%}
+.stack .cap{position:relative;margin:22px 0 0;font-size:14px;color:#aab6b0;text-align:right}
+.light{background:linear-gradient(var(--mint),#fff 70%)}
+.about-card{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:36px;align-items:center;background:#fff;border-radius:24px;padding:clamp(24px,4vw,44px);box-shadow:0 24px 60px -30px rgba(14,80,48,.35)}
+.about-card h2{font-size:clamp(28px,3.4vw,40px);margin-top:12px}
+.about-card p{color:var(--soft);margin:16px 0 0;font-size:17px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.tags span{font-size:14px;font-weight:600;color:var(--g2);background:var(--mint);border:1px solid #cfeedd;padding:4px 12px;border-radius:999px}
+.steps{background:radial-gradient(80% 80% at 100% 0%,rgba(22,179,100,.3),transparent 60%),var(--dk2);color:#eef3f0;border-radius:20px;padding:26px;list-style:none;margin:0;display:grid;gap:18px}
+.steps li{display:grid;grid-template-columns:40px minmax(0,1fr);gap:14px;align-items:center}
+.steps .n{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;border:1px solid rgba(255,255,255,.25);font-weight:700;font-size:15px;overflow:hidden}
+.steps li:first-child .n{border-color:var(--g);box-shadow:0 0 0 4px rgba(22,179,100,.25);color:var(--gl)}
+.steps .n img{width:100%;height:100%;object-fit:cover}
+.steps .n.lg{background:#fff;border-color:#fff;padding:6px}
+.steps .n.lg img{object-fit:contain}
+.join-logo{height:34px;width:auto}
+.steps b{display:block;font-size:16px;line-height:1.35}
+.steps span{font-size:14px;color:#a9b6b0}
+.center{text-align:center;max-width:720px;margin:0 auto 44px}
+.center h2{font-size:clamp(30px,3.8vw,44px);margin-top:12px}
+.center p{color:var(--soft);margin:14px 0 0;font-size:17px}
+.dark .center p{color:#b9c5bf}
+.dark .eyebrow{color:var(--gl)}
+.progs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.prog{background:#16191a;border:1px solid rgba(255,255,255,.1);border-radius:22px;padding:clamp(22px,3vw,34px);display:flex;flex-direction:column;gap:14px}
+.prog .meta{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;font-size:14px;color:#a9b6b0}
+.prog h3{font-size:clamp(22px,2.4vw,27px)}
+.prog h3 em{font-style:normal;color:var(--g);margin-right:10px}
+.prog p{margin:0;color:#c9d3ce}
+.prog ul{margin:0;padding:0;list-style:none;display:grid;gap:9px}
+.prog li{display:flex;gap:10px;color:#e6ece9}
+.prog li::before{content:"";flex:none;width:16px;height:16px;margin-top:5px;border-radius:50%;background:var(--g) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4.5 8.3l2.3 2.2 4.7-5' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/100% no-repeat}
+.prog .for{margin-top:auto;padding-top:16px;border-top:1px solid rgba(255,255,255,.1);font-size:15px;color:#b9c5bf}
+.prog .for b{color:var(--gl)}
+.join{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:16px 24px;margin-top:36px;text-align:center}
+.join p{margin:0;font-size:18px;font-weight:600;color:#fff}
+.curr{margin-top:20px;background:#fff;color:var(--ink);border-radius:22px;padding:clamp(22px,3vw,32px)}
+.curr h3{font-size:20px;margin-bottom:18px}
+.weeks{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;list-style:none;margin:0;padding:0;counter-reset:w}
+.weeks li{background:var(--mint);border-radius:14px;padding:18px}
+.weeks .n{display:inline-block;font-size:13px;font-weight:700;color:#fff;background:var(--g);border-radius:999px;padding:2px 10px}
+.weeks h4{font-size:18px;margin:10px 0 6px}
+.weeks p{margin:0;font-size:14.5px;color:var(--soft);line-height:1.6}
+.acts{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px}
+.act{grid-column:span 2;background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px;box-shadow:0 16px 40px -28px rgba(14,80,48,.4)}
+.act:nth-child(4){grid-column:2 / span 2}
+.act h3{font-size:20px;margin-bottom:10px}
+.act h3 em{display:block;font-style:normal;font-size:30px;font-weight:800;color:var(--g);line-height:1;margin-bottom:14px}
+.act p{margin:0;color:var(--soft)}
+.tl{list-style:none;margin:0 auto;padding:0;max-width:860px;background:radial-gradient(80% 80% at 100% 0%,rgba(22,179,100,.22),transparent 60%),var(--dk2);border:1px solid rgba(255,255,255,.08);border-radius:22px;padding:clamp(20px,3vw,34px)}
+.tl li{display:grid;grid-template-columns:44px 5.5em minmax(0,1fr);gap:16px;padding:16px 0;position:relative}
+.tl li+li{border-top:1px solid rgba(255,255,255,.08)}
+.tl .n{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;border:1px solid rgba(255,255,255,.22);font-weight:700}
+.tl li:first-child .n{border-color:var(--g);box-shadow:0 0 0 5px rgba(22,179,100,.25);color:var(--gl)}
+.tl .d{font-weight:700;color:var(--gl);white-space:nowrap;padding-top:9px}
+.tl h3{font-size:17.5px;padding-top:8px;font-family:"Noto Sans KR",sans-serif;letter-spacing:0;font-weight:700}
+.tl p{margin:3px 0 0;color:#a9b6b0;font-size:15px}
+.chan{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.chan a,.chan div{display:flex;align-items:center;gap:14px;min-height:84px;padding:16px 20px;border-radius:18px;text-decoration:none;background:#fff;border:1px solid var(--line)}
+.chan .ic{width:44px;height:44px;border-radius:12px;background:var(--mint);display:grid;place-items:center;color:var(--g2);font-weight:800;flex:none}
+.chan a .ic{background:var(--g);color:#fff}
+.chan b{display:block;font-size:17px}
+.chan small{font-size:14px;color:var(--g2);overflow-wrap:anywhere}
+.chan div small{color:var(--soft)}
+.chan a{box-shadow:0 14px 34px -26px rgba(14,80,48,.5);transition:transform .15s}
+.chan a:hover{transform:translateY(-3px);border-color:var(--g)}
+.dark.contact{background:radial-gradient(50% 90% at 90% 0%,rgba(22,179,100,.2),transparent 70%),var(--dk);padding-bottom:24px}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px 40px;align-items:center}
+.contact h2{font-size:clamp(28px,3.6vw,42px);color:#fff}
+.contact p{margin:12px 0 0;color:#b9c5bf}
+.contact .cta{display:flex;flex-wrap:wrap;gap:12px}
+footer{background:var(--dk);color:#c3cdc8;padding:56px max(5vw,16px) 32px;font-size:15px}
+.ft{display:grid;grid-template-columns:minmax(0,1.6fr) repeat(4,minmax(0,1fr));gap:32px 28px}
+.ft .logo{color:#fff;margin:0}
+.ft .logo span{color:#9aa7a1}
+.ft .brand p{margin:14px 0 0;max-width:20em;line-height:1.65}
+.ft h4{color:#fff;font-size:15px;font-weight:700;margin:0 0 14px;letter-spacing:0}
+.ft ul{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+.ft a{text-decoration:none;color:#c3cdc8}
+.ft a:hover{color:var(--gl)}
+.ft .muted{color:#7f8c86}
+.fb{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;margin-top:44px;padding-top:24px;border-top:1px solid rgba(255,255,255,.1);font-size:13.5px;color:#8a9690}
+.sns{display:flex;gap:10px}
+.sns a{width:42px;height:42px;border-radius:50%;border:1px solid rgba(255,255,255,.18);display:grid;place-items:center;color:#e6ece9;text-decoration:none;font-weight:800;font-size:15px}
+.sns a:hover{background:var(--g);border-color:var(--g);color:#fff}
+.sns svg{width:18px;height:18px}
+@media(max-width:960px){.ft{grid-template-columns:repeat(2,minmax(0,1fr))}.ft .brand{grid-column:1/-1}}
+@media (prefers-reduced-motion:reduce){.btn,.chan a{transition:none}html{scroll-behavior:auto}}
+@media(max-width:960px){.hero .wrap,.about-card{grid-template-columns:minmax(0,1fr)}.teach{grid-template-columns:minmax(0,1fr)}.reviews{grid-template-columns:repeat(2,minmax(0,1fr))}.weeks{grid-template-columns:repeat(2,minmax(0,1fr))}.acts{grid-template-columns:repeat(2,minmax(0,1fr))}.act,.act:nth-child(4){grid-column:auto}.act:last-child{grid-column:1/-1}.chan{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:720px){.progs{grid-template-columns:minmax(0,1fr)}nav .links .btn{display:none}.contact .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.weeks,.acts,.chan{grid-template-columns:minmax(0,1fr)}.act:last-child{grid-column:auto}.tl li{grid-template-columns:44px minmax(0,1fr);gap:4px 14px}.tl .d{padding-top:0;grid-column:2}.tl li>div:last-child{grid-column:2}.tl .n{grid-row:1/3}.tl h3{padding-top:0}.logo{width:100%}.reviews{grid-template-columns:minmax(0,1fr)}.badges img{width:58px}}
+</style>
+</head>
+<body>
+<nav aria-label="주요 메뉴"><div class="wrap">
+  <a class="logo" href="#top"><i>GJ</i>그린제이<span id="nav-real"></span></a>
+  <div class="links"><a href="#about">소개</a><a href="#teaching">강의</a><a href="#challenge">챌린지</a><a href="#work">활동</a><a href="#history">이력</a><a href="#channels">채널</a><a class="btn main" href="#contact">문의하기</a></div>
+</div></nav>
+
+<header class="band dark grid-bg hero" id="top">
+  <div class="wrap">
+    <div>
+      <span class="pill" id="p-pill"></span>
+      <h1 id="p-headline"></h1>
+      <p class="lead" id="p-lead"></p>
+      <div class="cta"><a class="btn main" href="#challenge">챌린지 보기 →</a><a class="btn line" href="#contact">강의·외주 문의</a></div>
+      <ul class="checks" id="checks"></ul>
+    </div>
+    <div class="visual">
+      <div class="halo" aria-hidden="true"></div>
+      <img class="person" id="photo" alt="">
+      <div class="badges" id="badges"></div>
+    </div>
+  </div>
+</header>
+
+<section class="band light" id="about">
+  <div class="wrap about-card">
+    <div>
+      <span class="eyebrow">소개</span>
+      <h2>캔바와 템플릿,<br>만드는 사람이자 가르치는 사람</h2>
+      <p id="p-intro"></p>
+      <div class="tags" id="tags"></div>
+    </div>
+    <ol class="steps" id="creds"></ol>
+  </div>
+</section>
+
+<section class="band" id="teaching">
+  <div class="wrap">
+    <div class="center"><span class="eyebrow">강의</span><h2>지금도 직접 만드는 사람이<br><span class="acc">실무 중심으로 가르칩니다</span></h2><p id="t-intro"></p></div>
+    <div class="teach">
+      <div class="panel"><h3>대표 커리큘럼</h3><ol class="cur" id="t-cur"></ol>
+        <dl class="kv"><div><dt>분야</dt><dd id="t-fld"></dd></div><div><dt>대상</dt><dd id="t-aud"></dd></div><div><dt>방식</dt><dd id="t-fmt"></dd></div></dl></div>
+      <figure class="panel cert" style="margin:0"><img id="t-cert" alt="Canva 공인 교육 트레이너 2026 수료 인증서"><figcaption>Canva 공인 교육 트레이너 2026 인증서 · 2026년 9월 30일</figcaption></figure>
+    </div>
+    <p class="reviews-cap">수강생 후기</p>
+    <div class="reviews" id="t-rev"></div>
+  </div>
+</section>
+
+<section class="band dark grid-bg" id="challenge">
+  <div class="wrap">
+    <div class="center"><span class="eyebrow">디자인 챌린지</span><h2>혼자보다 함께,<br><span class="acc">꾸준히 만드는 챌린지</span></h2><p id="ch-intro"></p></div>
+    <div class="progs" id="progs"></div>
+    <div class="join"><img class="join-logo" id="ch-logo" alt="디만사"><p id="ch-join"></p><a class="btn main" id="ch-btn" target="_blank" rel="noopener"></a></div>
+  </div>
+</section>
+
+<section class="band light" id="work">
+  <div class="wrap">
+    <div class="center"><span class="eyebrow">활동 분야</span><h2>직접 만들고 판매하며<br>쌓은 현장 경험</h2><p>제작, 판매, 외주에서 검증한 방법이 강의와 챌린지의 바탕이 됩니다.</p></div>
+    <div class="acts" id="acts"></div>
+  </div>
+</section>
+
+<section class="band dark grid-bg" id="history">
+  <div class="wrap">
+    <div class="center"><span class="eyebrow">이력</span><h2>걸어온 길</h2><p id="updated"></p></div>
+    <ol class="tl" id="tl"></ol>
+  </div>
+</section>
+
+<section class="band light" id="channels">
+  <div class="wrap">
+    <div class="center"><span class="eyebrow">채널</span><h2>템플릿 노하우를 매주 나눕니다</h2><p>인스타그램 캐러셀, 블로그, 유튜브 숏츠로 '템플릿 제작 실전 가이드'를 연재하고 있어요.</p></div>
+    <div class="chan" id="chan"></div>
+  </div>
+</section>
+
+<section class="band dark contact" id="contact">
+  <div class="wrap">
+    <div>
+      <h2>강의 · 외주 · 협업 문의</h2>
+      <p>캔바 교육, 템플릿 제작 강의, 디자인 외주와 브랜드 협업을 받고 있습니다.</p>
+    </div>
+    <div class="cta" id="mail"></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="ft">
+      <div class="brand"><a class="logo" href="#top"><i>GJ</i>그린제이<span id="ft-real"></span></a><p id="ft-intro"></p></div>
+      <div><h4>바로가기</h4><ul><li><a href="#about">소개</a></li><li><a href="#teaching">강의</a></li><li><a href="#work">활동 분야</a></li><li><a href="#history">이력</a></li><li><a href="#contact">문의하기</a></li></ul></div>
+      <div><h4>챌린지</h4><ul id="ft-progs"></ul></div>
+      <div><h4>채널</h4><ul id="ft-chan"></ul></div>
+      <div><h4>연락처</h4><ul id="ft-contact"></ul></div>
+    </div>
+    <div class="fb"><span id="copy"></span><div class="sns" id="sns"></div></div>
+  </div>
+</footer>
+
+<script>
+{
+const D = JSON.parse(document.getElementById('site-data').textContent);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $ = id => document.getElementById(id);
+const img = s => /^(data:image\/|img\/[\w.-]+$)/.test(s || '') ? s : '';
+const two = n => String(n).padStart(2,'0');
+const P = D.profile;
+const hl = Array.isArray(P.headline) ? P.headline : [P.headline, ''];
+
+$('nav-real').textContent = P.realName;
+$('p-pill').textContent = `${P.name} · ${P.realName}`;
+$('p-headline').innerHTML = `${esc(hl[0])}<span class="acc">${esc(hl[1])}</span>`;
+$('p-lead').textContent = P.intro_short || P.intro;
+$('p-intro').textContent = P.intro;
+$('checks').innerHTML = D.credentials.slice(0,3).map(c => `<li>${esc(c.title)}</li>`).join('');
+const ph = img(P.photo);
+if (ph) { $('photo').src = ph; $('photo').alt = `${P.realName} 프로필 사진`; } else $('photo').remove();
+$('badges').innerHTML = (D.badges || []).slice(0,3).filter(b => img(b.src)).map(b => `<img src="${esc(b.src)}" alt="${esc(b.alt)}">`).join('');
+const T = D.teaching;
+$('t-intro').textContent = T.intro;
+$('t-cur').innerHTML = T.curriculum.map((c,i) => `<li><b>${two(i+1)}</b><span>${esc(c)}</span></li>`).join('');
+$('t-aud').textContent = T.audience;
+if (T.fields) $('t-fld').textContent = T.fields; else $('t-fld').parentNode.remove();
+$('t-fmt').textContent = T.format;
+if (img(T.certificate)) $('t-cert').src = T.certificate; else $('t-cert').closest('figure').remove();
+$('t-rev').innerHTML = T.reviews.map(r => `<q>${esc(r)}</q>`).join('');
+
+$('tags').innerHTML = D.activities.map(a => `<span>${esc(a.title)}</span>`).join('');
+$('creds').innerHTML = D.credentials.map((c,i) => {
+  const im = img(c.image);
+  return `<li><div class="n${/logo-/.test(im) ? ' lg' : ''}">${im ? `<img src="${esc(im)}" alt="">` : i+1}</div><div><b>${esc(c.title)}</b><span>${esc(c.detail)}</span></div></li>`;
+}).join('');
+
+$('ch-intro').textContent = D.challenges.intro;
+$('progs').innerHTML = D.challenges.programs.map((p,i) => `
+  <article class="prog">
+    <div class="meta"><span class="pill">${esc(p.length)}</span></div>
+    <h3><em>${two(i+1)}</em>${esc(p.name)}</h3>
+    <p>${esc(p.summary)}</p>
+  </article>`).join('');
+$('ch-join').textContent = D.challenges.joinText;
+if (img(D.challenges.logo)) $('ch-logo').src = D.challenges.logo; else $('ch-logo').remove();
+{
+  const ig = (D.links.find(l => /instagram/.test(l.url || '')) || {}).url;
+  const u = /^https:\/\//.test(D.challenges.joinUrl || '') ? D.challenges.joinUrl : ig;
+  const btn = $('ch-btn');
+  btn.textContent = (D.challenges.joinUrl ? D.challenges.joinLabel : '참여 문의하기') + ' →';
+  if (u) btn.href = u; else btn.remove();
+}
+
+$('acts').innerHTML = D.activities.map((a,i) => `<div class="act"><h3><em>${two(i+1)}</em>${esc(a.title)}</h3><p>${esc(a.desc)}</p></div>`).join('');
+
+$('tl').innerHTML = D.timeline.map((t,i) => `
+  <li><div class="n">${i+1}</div><div class="d">${esc(t.date)}</div><div><h3>${esc(t.title)}</h3>${t.desc ? `<p>${esc(t.desc)}</p>` : ''}</div></li>`).join('');
+$('updated').textContent = `마지막 업데이트 ${D.updated.replace(/-/g,'.')}`;
+
+$('chan').innerHTML = D.links.map(l => {
+  const ic = `<span class="ic">${esc(l.label.slice(0,1))}</span>`;
+  return /^https:\/\//.test(l.url || '')
+    ? `<a href="${esc(l.url)}" target="_blank" rel="noopener">${ic}<span><b>${esc(l.label)}</b><small>${esc(l.handle || '바로가기')}</small></span></a>`
+    : `<div>${ic}<span><b>${esc(l.label)}</b><small>링크 준비 중</small></span></div>`;
+}).join('');
+
+const insta = (D.links.find(l => /instagram/.test(l.url || '')) || {}).url;
+$('mail').innerHTML = (P.email ? `<a class="btn main" href="mailto:${esc(P.email)}">${esc(P.email)}</a>` : '')
+  + (insta ? `<a class="btn ${P.email ? 'line' : 'main'}" href="${esc(insta)}" target="_blank" rel="noopener">인스타그램 DM 보내기 →</a>` : '');
+$('ft-real').textContent = P.realName;
+$('ft-intro').textContent = `${P.role}. 팔리는 템플릿을 만들고 그 방법을 가르칩니다.`;
+$('ft-progs').innerHTML = D.challenges.programs.map(p => `<li><a href="#challenge">${esc(p.name)}</a></li>`).join('');
+const live = D.links.filter(l => /^https:\/\//.test(l.url || ''));
+$('ft-chan').innerHTML = live.map(l => `<li><a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a></li>`).join('');
+$('ft-contact').innerHTML = (P.email ? `<li><a href="mailto:${esc(P.email)}">${esc(P.email)}</a></li>` : '')
+  + (insta ? `<li><a href="${esc(insta)}" target="_blank" rel="noopener">인스타그램 DM</a></li>` : '')
+  + `<li class="muted">강의 · 외주 · 협업 문의</li>`;
+const icon = {
+  '인스타그램':'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>',
+  '유튜브':'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.6 7.2a2.6 2.6 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.6 2.6 0 0 0 2.4 7.2 27 27 0 0 0 2 12a27 27 0 0 0 .4 4.8 2.6 2.6 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.6 2.6 0 0 0 1.8-1.8A27 27 0 0 0 22 12a27 27 0 0 0-.4-4.8zM10 15V9l5.2 3z"/></svg>',
+  '네이버 블로그':'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 4h5.6l4.8 7V4H20v16h-5.6L9.6 13v7H4z"/></svg>',
+  '캔바 프로필':'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M16.5 8.2A5.5 5.5 0 1 0 16.5 15.8"/></svg>'
+};
+$('sns').innerHTML = live.filter(l => icon[l.label]).map(l => `<a href="${esc(l.url)}" target="_blank" rel="noopener" aria-label="${esc(l.label)}">${icon[l.label]}</a>`).join('');
+$('copy').textContent = `© ${new Date().getFullYear()} ${P.name} ${P.realName}. All rights reserved.`;
+}
+</script>
+</body>
+</html>
