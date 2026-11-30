@@ -641,7 +641,7 @@ const TL_SHOW = D.timelineShow || 5;
 const tlRest = Math.max(0, D.timeline.length - TL_SHOW);
 const tlBtn = $('tl-btn');
 if (tlRest) {
-  const label = () => { const open = $('tl').classList.contains('open'); tlBtn.textContent = open ? '접기 ↑' : `이전 이력 ${tlRest}개 더 보기 ↓`; tlBtn.setAttribute('aria-expanded', open); };
+  const label = () => { const open = $('tl').classList.contains('open'); tlBtn.textContent = open ? '접기 ↑' : '대표 이력 더보기 ↓'; tlBtn.setAttribute('aria-expanded', open); };
   tlBtn.hidden = false; label();
   tlBtn.addEventListener('click', () => { const wasOpen = $('tl').classList.toggle('open') === false; label(); if (wasOpen) $('history').scrollIntoView({behavior:'smooth'}); });
 }
