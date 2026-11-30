@@ -14,6 +14,7 @@
   ✏️ 내용 수정은 이 아래 JSON 블록만 고치면 됩니다.
   프로필 · 자격 · 챌린지 · 활동 · 이력 · 채널이 모두 여기 있어요.
   - 이력 추가: "timeline" 맨 위에 { "date": "2027.03", "title": "...", "desc": "..." } 추가
+  - 인터뷰·펀딩: "features" 에 { "group", "tag", "title", "url" } 추가 (같은 group 끼리 묶여 보여요)
   - 채널 링크: "links" 의 "url" 칸에 https 주소 (비어 있으면 '준비 중'으로 표시)
   - 사진·배지: img 폴더에 파일을 넣고 "img/파일이름.webp" 로 적기
 ====================================================================== -->
@@ -207,6 +208,38 @@
       "url": "https://dimansa.com/"
     }
   ],
+  "features": [
+    {
+      "group": "소개 영상과 인터뷰",
+      "tag": "유튜브 · 디만사",
+      "title": "작업실 소개 영상",
+      "url": "https://www.youtube.com/watch?v=FOUB-Y49nA8"
+    },
+    {
+      "group": "소개 영상과 인터뷰",
+      "tag": "디만사",
+      "title": "스톡·템플릿 작가 인터뷰",
+      "url": "https://www.dimansa.com/35/?idx=164963644&bmode=view"
+    },
+    {
+      "group": "디만사와 함께한 텀블벅 펀딩",
+      "tag": "텀블벅",
+      "title": "하루 15분, 그림 파킹 통장 만들기",
+      "url": "https://tumblbug.com/dimansa6"
+    },
+    {
+      "group": "디만사와 함께한 텀블벅 펀딩",
+      "tag": "텀블벅",
+      "title": "꾸준함이 무기가 되는 6주 그림습관",
+      "url": "https://tumblbug.com/dimansaforest"
+    },
+    {
+      "group": "디만사와 함께한 텀블벅 펀딩",
+      "tag": "텀블벅",
+      "title": "초보 스톡 그림 작가를 위한 키워드 모음집",
+      "url": "https://tumblbug.com/dimansa01"
+    }
+  ],
   "badges": [
     {
       "src": "img/badge-edu.webp",
@@ -395,6 +428,13 @@ nav .links .btn{min-height:42px;padding:0 18px;margin-left:8px;font-size:15px}
 .chan b{display:block;font-size:17px}
 .chan small{display:block;font-size:14px;color:var(--g2);overflow-wrap:anywhere}
 .chan div small{color:var(--soft)}
+.feat-cap{margin:40px 0 14px;font-weight:700}
+.feats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.feats a{display:flex;flex-direction:column;gap:6px;padding:20px 22px;border-radius:18px;text-decoration:none;background:#fff;border:1px solid var(--line);box-shadow:0 14px 34px -26px rgba(14,80,48,.5);transition:transform .15s;line-height:1.4}
+.feats a:hover{transform:translateY(-3px);border-color:var(--g)}
+.feats small{font-size:13px;color:var(--g2);font-weight:600}
+.feats b{font-size:17px}
+.feats span{margin-top:auto;padding-top:8px;font-size:14px;color:var(--soft)}
 .chan a{box-shadow:0 14px 34px -26px rgba(14,80,48,.5);transition:transform .15s}
 .chan a:hover{transform:translateY(-3px);border-color:var(--g)}
 .dark.contact{background:radial-gradient(50% 90% at 90% 0%,rgba(22,179,100,.2),transparent 70%),var(--dk);padding-bottom:24px}
@@ -418,9 +458,11 @@ footer{background:var(--dk);color:#c3cdc8;padding:56px max(5vw,16px) 32px;font-s
 .sns a:hover{background:var(--g);border-color:var(--g);color:#fff}
 .sns svg{width:18px;height:18px}
 @media(max-width:960px){.ft{grid-template-columns:repeat(2,minmax(0,1fr))}.ft .brand{grid-column:1/-1}}
-@media (prefers-reduced-motion:reduce){.btn,.chan a{transition:none}html{scroll-behavior:auto}}
+@media (prefers-reduced-motion:reduce){.btn,.chan a,.feats a{transition:none}html{scroll-behavior:auto}}
 @media(max-width:960px){.hero .wrap,.about-card{grid-template-columns:minmax(0,1fr)}.teach{grid-template-columns:minmax(0,1fr)}.reviews{grid-template-columns:repeat(2,minmax(0,1fr))}.weeks{grid-template-columns:repeat(2,minmax(0,1fr))}.acts{grid-template-columns:repeat(2,minmax(0,1fr))}.act,.act:nth-child(4){grid-column:auto}.act:last-child{grid-column:1/-1}.chan{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:720px){.progs{grid-template-columns:minmax(0,1fr)}nav .links .btn{display:none}.contact .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:960px){.feats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.feats{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:520px){.weeks,.acts,.chan{grid-template-columns:minmax(0,1fr)}.act:last-child{grid-column:auto}.tl li{grid-template-columns:44px minmax(0,1fr);gap:4px 14px}.tl .d{padding-top:0;grid-column:2}.tl li>div:last-child{grid-column:2}.tl .n{grid-row:1/3}.tl h3{padding-top:0}.logo{width:100%}.reviews{grid-template-columns:minmax(0,1fr)}.badges img{width:58px}}
 </style>
 </head>
@@ -498,6 +540,7 @@ footer{background:var(--dk);color:#c3cdc8;padding:56px max(5vw,16px) 32px;font-s
   <div class="wrap">
     <div class="center"><span class="eyebrow">채널</span><h2>이야기와 노하우를 나눕니다</h2><p>디자인과 캔바, 강의와 챌린지, 일하며 배운 것들까지 인스타그램, 블로그, 유튜브에서 만나 보세요.</p></div>
     <div class="chan" id="chan"></div>
+    <div id="features"></div>
   </div>
 </section>
 
@@ -587,6 +630,10 @@ $('chan').innerHTML = D.links.map(l => {
     ? `<a href="${esc(l.url)}" target="_blank" rel="noopener">${ic}<span><b>${esc(l.label)}</b><small>${esc(l.handle || '바로가기')}</small></span></a>`
     : `<div>${ic}<span><b>${esc(l.label)}</b><small>링크 준비 중</small></span></div>`;
 }).join('');
+
+const F = (D.features || []).filter(f => /^https:\/\//.test(f.url || ''));
+const groups = [...new Set(F.map(f => f.group))];
+$('features').innerHTML = groups.map(g => `<p class="feat-cap">${esc(g)}</p><div class="feats">` + F.filter(f => f.group === g).map(f => `<a href="${esc(f.url)}" target="_blank" rel="noopener"><small>${esc(f.tag)}</small><b>${esc(f.title)}</b><span>보러 가기 →</span></a>`).join('') + '</div>').join('');
 
 const insta = (D.links.find(l => /instagram/.test(l.url || '')) || {}).url;
 $('mail').innerHTML = (P.email ? `<a class="btn main" href="mailto:${esc(P.email)}">${esc(P.email)}</a>` : '')
