@@ -485,7 +485,7 @@ footer{background:var(--dk);color:#c3cdc8;padding:56px max(5vw,16px) 32px;font-s
 <body>
 <nav aria-label="주요 메뉴"><div class="wrap">
   <a class="logo" href="#top"><img src="img/logo.svg" alt="greenj 그린제이" width="111" height="30"><span id="nav-real"></span></a>
-  <div class="links"><a href="#about">소개</a><a href="#teaching">강의</a><a href="#challenge">챌린지</a><a href="#work">활동</a><a href="#history">이력</a><a href="#channels">채널</a><a class="btn main" href="#contact">문의하기</a></div>
+  <div class="links"><a href="#about">소개</a><a href="#history">이력</a><a href="#teaching">강의</a><a href="#challenge">챌린지</a><a href="#work">활동</a><a href="#channels">채널</a><a class="btn main" href="#contact">문의하기</a></div>
 </div></nav>
 
 <header class="band dark grid-bg hero" id="top">
@@ -517,6 +517,14 @@ footer{background:var(--dk);color:#c3cdc8;padding:56px max(5vw,16px) 32px;font-s
   </div>
 </section>
 
+<section class="band dark grid-bg" id="history">
+  <div class="wrap">
+    <div class="center"><span class="eyebrow">이력</span><h2>대표 이력</h2></div>
+    <ol class="tl" id="tl"></ol>
+    <div class="tl-more"><button type="button" class="btn line" id="tl-btn" aria-controls="tl" aria-expanded="false" hidden></button></div>
+  </div>
+</section>
+
 <section class="band" id="teaching">
   <div class="wrap">
     <div class="center"><span class="eyebrow">강의</span><h2>지금도 직접 만드는 사람이<br><span class="acc">실무 중심으로 가르칩니다</span></h2><p id="t-intro"></p></div>
@@ -545,15 +553,7 @@ footer{background:var(--dk);color:#c3cdc8;padding:56px max(5vw,16px) 32px;font-s
   </div>
 </section>
 
-<section class="band dark grid-bg" id="history">
-  <div class="wrap">
-    <div class="center"><span class="eyebrow">이력</span><h2>대표 이력</h2></div>
-    <ol class="tl" id="tl"></ol>
-    <div class="tl-more"><button type="button" class="btn line" id="tl-btn" aria-controls="tl" aria-expanded="false" hidden></button></div>
-  </div>
-</section>
-
-<section class="band light" id="channels">
+<section class="band" id="channels">
   <div class="wrap">
     <div class="center"><span class="eyebrow">채널</span><h2>이야기와 노하우를 나눕니다</h2><p>디자인과 캔바, 강의와 챌린지, 일하며 배운 것들까지 <br class="lb">인스타그램, 블로그, 유튜브에서 만나 보세요.</p></div>
     <div class="chan" id="chan"></div>
@@ -575,7 +575,7 @@ footer{background:var(--dk);color:#c3cdc8;padding:56px max(5vw,16px) 32px;font-s
   <div class="wrap">
     <div class="ft">
       <div class="brand"><a class="logo" href="#top"><img src="img/logo-white.svg" alt="greenj 그린제이" width="111" height="30"><span id="ft-real"></span></a><p id="ft-intro"></p></div>
-      <div><h4>바로가기</h4><ul><li><a href="#about">소개</a></li><li><a href="#teaching">강의</a></li><li><a href="#work">활동 분야</a></li><li><a href="#history">이력</a></li><li><a href="#contact">문의하기</a></li></ul></div>
+      <div><h4>바로가기</h4><ul><li><a href="#about">소개</a></li><li><a href="#history">이력</a></li><li><a href="#teaching">강의</a></li><li><a href="#work">활동 분야</a></li><li><a href="#contact">문의하기</a></li></ul></div>
       <div><h4>챌린지</h4><ul id="ft-progs"></ul></div>
       <div><h4>채널</h4><ul id="ft-chan"></ul></div>
       <div><h4>연락처</h4><ul id="ft-contact"></ul></div>
