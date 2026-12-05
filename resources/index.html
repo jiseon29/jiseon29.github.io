@@ -38,32 +38,8 @@
   {
    "name": "강의자료",
    "desc": "온·오프라인 강의에서 쓰는 자료입니다.",
-   "items": [
-    {
-     "cat": "강의자료",
-     "title": "캔바 기초 수업 교안",
-     "desc": "화면 구성부터 첫 디자인 완성까지, 기초 트랙 실습 순서",
-     "locked": true,
-     "id": "r1",
-     "ready": false
-    },
-    {
-     "cat": "강의자료",
-     "title": "AI 활용 실무 디자인 실습 가이드",
-     "desc": "수업 중 따라 하는 단계별 실습 정리",
-     "locked": true,
-     "id": "r2",
-     "ready": false
-    },
-    {
-     "cat": "템플릿",
-     "title": "실습용 캔바 템플릿 모음",
-     "desc": "수업에서 함께 만든 템플릿 원본 링크",
-     "locked": true,
-     "id": "r3",
-     "ready": false
-    }
-   ]
+   "items": [],
+   "empty": "자료를 준비하고 있어요. 곧 이곳에 올라와요."
   },
   {
    "name": "챌린지·커뮤니티",
@@ -75,13 +51,13 @@
      "desc": "템플릿 챌린지와 습관반을 운영하는 디만사 커뮤니티",
      "locked": false,
      "url": "https://dimansa.com/",
-     "id": "r4"
+     "id": "r1"
     }
    ]
   }
  ]
 }</script>
-<script type="application/json" id="vault">{"v": 2, "iter": 600000, "salt": "in1luTwFgmHkeoGgnY2+WA==", "iv": "iUff9N37/lTfB/Jb", "ct": "HGOACwkZcFXz8fMEtJ6aePWOhsZ5t/QAEwB21cAvktpWPF/ePbxirr5c+C7lFA=="}</script>
+<script type="application/json" id="vault">{"v": 2, "iter": 600000, "salt": "owefOqYMKq0PQBFeMLzFTw==", "iv": "nvFOfRQplZ5F+Tit", "ct": "K2m3vUstL5+4FVjXl3PeaPYo"}</script>
 <style>
 :root{color-scheme:light;--g:#16b364;--g2:#0e8f4f;--gl:#7ee2ac;--dk:#0f1110;--ink:#121614;--soft:#5b6661;--line:#e3ece7;--mint:#effaf4}
 *{box-sizing:border-box;min-width:0}
@@ -139,6 +115,7 @@ h1{font-size:clamp(34px,4.4vw,48px);font-weight:800;margin-top:12px}
 .row .ic{width:16px;height:16px;color:var(--soft);flex:none}
 .row p{margin-top:6px;font-size:14.5px;color:var(--soft);line-height:1.55;padding-left:calc(5.5em * 14 / 14.5 + 10px)}
 .row:not(.off):hover b{color:var(--g2)}
+.empty{padding:28px 0;border-bottom:1px solid var(--line);color:var(--soft);font-size:15px}
 .foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;margin-top:28px;font-size:14px;color:var(--soft)}
 .foot button{background:none;border:0;font:inherit;color:var(--g2);font-weight:600;cursor:pointer;padding:0}
 /* 비밀번호 창 */
@@ -228,7 +205,7 @@ if (!(B.featured || []).length) $('feat').hidden = true;
 function rows(){
   $('secs').innerHTML = (B.sections || []).map(s => `
     <section class="sec"><header><h2>${esc(s.name)}</h2>${s.desc ? `<span>${esc(s.desc)}</span>` : ''}</header>
-    <ul class="rows">${s.items.map(it => {
+    ${s.items.length ? '' : `<p class="empty">${esc(s.empty || '준비 중인 자료예요.')}</p>`}<ul class="rows">${s.items.map(it => {
       const head = (icon, tag) => `<div class="tt"><span class="cat">${esc(it.cat)}</span><b>${esc(it.title)}</b>${icon}${tag}</div>${it.desc ? `<p>${esc(it.desc)}</p>` : ''}`;
       if (it.locked) {
         if (!it.ready) return `<li><div class="row off">${head(ICON.lock, '<span class="tag soon">준비 중</span>')}</div></li>`;
