@@ -11,53 +11,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@500;600;700;800&family=Noto+Sans+KR:wght@400;500;700;800&display=swap">
 <!--
-  이 페이지의 목록과 잠긴 링크는 build-resources.py 가 자동으로 채워요. (직접 고치지 마세요)
-  자료 추가·비밀번호 변경은 비공개 원본(resources-data.json)을 고친 뒤 다시 빌드해요.
-  board: 공개 목록 / vault: 잠긴 자료의 링크(비밀번호로 암호화)
+  자료 목록은 같은 폴더의 board.json 에 있어요. 글쓰기·수정은 관리자 화면(resources/admin/)에서 해요.
+  잠긴 글의 링크는 글마다 정한 비밀번호로 암호화되어 저장돼요.
 -->
-<script type="application/json" id="board">{
- "updated": "2026.12.06",
- "intro": "강의와 챌린지 자료를 모아 둔 공간입니다.\n자물쇠가 있는 자료는 비밀번호를 입력해야 열 수 있어요.",
- "featured": [
-  {
-   "tag": "영상",
-   "title": "그린제이 작업실 소개 영상",
-   "desc": "템플릿과 스톡 작업을 하는 작업실과 하루 흐름을 소개합니다.",
-   "img": "img/feat-studio.webp",
-   "url": "https://www.youtube.com/watch?v=FOUB-Y49nA8"
-  },
-  {
-   "tag": "인터뷰",
-   "title": "스톡·템플릿 작가 인터뷰",
-   "desc": "디만사에서 나눈 스톡 작가, 템플릿 작가로 일하는 이야기입니다.",
-   "img": "img/feat-interview.webp",
-   "url": "https://www.dimansa.com/35/?idx=164963644&bmode=view"
-  }
- ],
- "sections": [
-  {
-   "name": "강의자료",
-   "desc": "온·오프라인 강의에서 쓰는 자료입니다.",
-   "items": [],
-   "empty": "자료를 준비하고 있어요. 곧 이곳에 올라와요."
-  },
-  {
-   "name": "챌린지·커뮤니티",
-   "desc": "함께 배우고 꾸준히 만드는 곳입니다.",
-   "items": [
-    {
-     "cat": "커뮤니티",
-     "title": "디만사 디자인 챌린지",
-     "desc": "템플릿 챌린지와 습관반을 운영하는 디만사 커뮤니티",
-     "locked": false,
-     "url": "https://dimansa.com/",
-     "id": "r1"
-    }
-   ]
-  }
- ]
-}</script>
-<script type="application/json" id="vault">{"v": 2, "iter": 600000, "salt": "owefOqYMKq0PQBFeMLzFTw==", "iv": "nvFOfRQplZ5F+Tit", "ct": "K2m3vUstL5+4FVjXl3PeaPYo"}</script>
 <style>
 :root{color-scheme:light;--g:#16b364;--g2:#0e8f4f;--gl:#7ee2ac;--dk:#0f1110;--ink:#121614;--soft:#5b6661;--line:#e3ece7;--mint:#effaf4}
 *{box-sizing:border-box;min-width:0}
@@ -169,7 +125,7 @@ footer a:hover{color:var(--gl)}
   </div>
   <div id="ok" hidden>
     <h2>자료가 열렸어요</h2>
-    <p class="sub">이 탭을 닫기 전까지 다른 잠긴 자료도 바로 열 수 있어요.</p>
+    <p class="sub">이 탭을 닫기 전까지는<br> 다시 입력하지 않아도 돼요.</p>
     <form method="dialog" class="row2" style="margin-top:22px"><button class="btn ghost" type="submit">닫기</button><a class="btn main" id="open" target="_blank" rel="noopener">자료 열기 →</a></form>
   </div>
 </dialog>
@@ -184,73 +140,88 @@ const brk = s => esc(s).replace(/\n/g, ' <br class="lb">');
 const safeUrl = u => /^https:\/\//.test(u || '') ? u : '';
 const safeImg = s => /^img\/[\w.-]+$/.test(s || '') ? '../' + s : '';
 const b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
-const KEY = 'greenj-vault';
-const B = JSON.parse($('board').textContent);
+const KEY = 'greenj-open', PWK = 'greenj-pws';
+const ss = (k, d) => { try { return JSON.parse(sessionStorage.getItem(k)) ?? d; } catch { return d; } };
 const ICON = {
   go: '<svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>',
   lock: '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-label="잠김"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>',
   open: '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-label="열림"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 7.5-2"/></svg>',
   ext: '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-label="외부 링크"><path d="M14 5h5v5M19 5l-8 8M17 14v4a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1h4"/></svg>'
 };
-let urls = null, pending = null;
+let B = null, opened = ss(KEY, {}), pending = null;
 
-$('intro').innerHTML = brk(B.intro);
-$('upd').textContent = B.updated ? `업데이트 ${B.updated}` : '';
-$('feat').innerHTML = (B.featured || []).map(f => {
-  const u = safeUrl(f.url), im = safeImg(f.img);
-  return `<li><a href="${esc(u)}" target="_blank" rel="noopener"><div class="th">${im ? `<img src="${esc(im)}" alt="" loading="lazy">` : ''}</div><div><div class="tt"><span class="tag">${esc(f.tag)}</span><b>${esc(f.title)}</b></div>${f.desc ? `<p>${esc(f.desc)}</p>` : ''}</div>${ICON.go}</a></li>`;
-}).join('');
-if (!(B.featured || []).length) $('feat').hidden = true;
+async function decrypt(enc, pw){
+  const base = await crypto.subtle.importKey('raw', new TextEncoder().encode(pw), 'PBKDF2', false, ['deriveKey']);
+  const key = await crypto.subtle.deriveKey({name:'PBKDF2', hash:'SHA-256', salt:b64(enc.salt), iterations:enc.iter}, base, {name:'AES-GCM', length:256}, false, ['decrypt']);
+  return new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM', iv:b64(enc.iv)}, key, b64(enc.ct)));
+}
 
-function rows(){
-  $('secs').innerHTML = (B.sections || []).map(s => `
-    <section class="sec"><header><h2>${esc(s.name)}</h2>${s.desc ? `<span>${esc(s.desc)}</span>` : ''}</header>
-    ${s.items.length ? '' : `<p class="empty">${esc(s.empty || '준비 중인 자료예요.')}</p>`}<ul class="rows">${s.items.map(it => {
+function render(){
+  $('intro').innerHTML = brk(B.intro);
+  $('upd').textContent = B.updated ? `업데이트 ${B.updated}` : '';
+  $('feat').innerHTML = (B.featured || []).map(f => {
+    const u = safeUrl(f.url), im = safeImg(f.img);
+    return `<li><a href="${esc(u)}" target="_blank" rel="noopener"><div class="th">${im ? `<img src="${esc(im)}" alt="" loading="lazy">` : ''}</div><div><div class="tt"><span class="tag">${esc(f.tag)}</span><b>${esc(f.title)}</b></div>${f.desc ? `<p>${esc(f.desc)}</p>` : ''}</div>${ICON.go}</a></li>`;
+  }).join('');
+  $('feat').hidden = !(B.featured || []).length;
+  const secs = [...(B.sections || [])];
+  for (const p of B.posts || []) if (!secs.some(s => s.name === p.section)) secs.push({name: p.section});
+  $('secs').innerHTML = secs.map(s => {
+    const items = (B.posts || []).filter(p => p.section === s.name);
+    return `<section class="sec"><header><h2>${esc(s.name)}</h2>${s.desc ? `<span>${esc(s.desc)}</span>` : ''}</header>
+    ${items.length ? '' : `<p class="empty">${esc(s.empty || '자료를 준비하고 있어요.')}</p>`}
+    <ul class="rows">${items.map(it => {
       const head = (icon, tag) => `<div class="tt"><span class="cat">${esc(it.cat)}</span><b>${esc(it.title)}</b>${icon}${tag}</div>${it.desc ? `<p>${esc(it.desc)}</p>` : ''}`;
       if (it.locked) {
-        if (!it.ready) return `<li><div class="row off">${head(ICON.lock, '<span class="tag soon">준비 중</span>')}</div></li>`;
-        const u = urls && safeUrl(urls[it.id]);
+        const u = safeUrl(opened[it.id]);
         return u ? `<li><a class="row" href="${esc(u)}" target="_blank" rel="noopener">${head(ICON.open, '<span class="tag mem">수강생 전용</span>')}</a></li>`
                  : `<li><button class="row" type="button" data-id="${esc(it.id)}">${head(ICON.lock, '<span class="tag mem">수강생 전용</span>')}</button></li>`;
       }
       const u = safeUrl(it.url);
       return u ? `<li><a class="row" href="${esc(u)}" target="_blank" rel="noopener">${head(ICON.ext, '<span class="tag">무료</span>')}</a></li>`
                : `<li><div class="row off">${head('', '<span class="tag soon">준비 중</span>')}</div></li>`;
-    }).join('')}</ul></section>`).join('');
-  $('out').hidden = !urls;
+    }).join('')}</ul></section>`;
+  }).join('');
+  $('out').hidden = !Object.keys(opened).length;
 }
 
-async function unlock(pw){
-  const V = JSON.parse($('vault').textContent);
-  const base = await crypto.subtle.importKey('raw', new TextEncoder().encode(pw), 'PBKDF2', false, ['deriveKey']);
-  const key = await crypto.subtle.deriveKey({name:'PBKDF2', hash:'SHA-256', salt:b64(V.salt), iterations:V.iter}, base, {name:'AES-GCM', length:256}, false, ['decrypt']);
-  return JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM', iv:b64(V.iv)}, key, b64(V.ct))));
+function showOpen(id){
+  $('open').href = safeUrl(opened[id]) || '#';
+  $('ask').hidden = true; $('ok').hidden = false;
+  if (!$('dlg').open) $('dlg').showModal();
+  $('open').focus();
+}
+async function tryOpen(post, pw){
+  const url = await decrypt(post.enc, pw);
+  opened[post.id] = url; sessionStorage.setItem(KEY, JSON.stringify(opened));
+  const pws = ss(PWK, []); if (!pws.includes(pw)) { pws.push(pw); sessionStorage.setItem(PWK, JSON.stringify(pws)); }
+  render(); showOpen(post.id);
 }
 
-$('secs').addEventListener('click', e => {
+$('secs').addEventListener('click', async e => {
   const b = e.target.closest('button[data-id]'); if (!b) return;
-  pending = b.dataset.id;
+  const post = B.posts.find(p => p.id === b.dataset.id); if (!post) return;
+  pending = post;
+  // 이 탭에서 이미 맞힌 비밀번호가 있으면 먼저 시도
+  for (const pw of ss(PWK, [])) { try { await tryOpen(post, pw); return; } catch {} }
   $('ask').hidden = false; $('ok').hidden = true; $('msg').textContent = ''; $('pw').value = '';
+  $('dlg-s').textContent = `"${post.title}" 자료의 비밀번호를 입력해 주세요.`;
   $('dlg').showModal(); $('pw').focus();
 });
 $('dlg').addEventListener('click', e => { if (e.target.closest('[data-close]') || e.target === $('dlg')) $('dlg').close(); });
 $('lock').addEventListener('submit', async e => {
   e.preventDefault();
-  const pw = $('pw').value, go = $('go');
+  const go = $('go');
   go.disabled = true; go.textContent = '확인 중…'; $('msg').textContent = '';
-  try {
-    urls = await unlock(pw); sessionStorage.setItem(KEY, pw); rows();
-    $('open').href = safeUrl(urls[pending]) || '#';
-    $('ask').hidden = true; $('ok').hidden = false; $('open').focus();
-  } catch { $('msg').textContent = '비밀번호가 맞지 않아요. 다시 확인해 주세요.'; $('pw').select(); }
+  try { await tryOpen(pending, $('pw').value); }
+  catch { $('msg').textContent = '비밀번호가 맞지 않아요. 다시 확인해 주세요.'; $('pw').select(); }
   finally { go.disabled = false; go.textContent = '확인'; }
 });
 $('open').addEventListener('click', () => setTimeout(() => $('dlg').close(), 0));
-$('out').onclick = () => { sessionStorage.removeItem(KEY); urls = null; rows(); };
+$('out').onclick = () => { sessionStorage.removeItem(KEY); sessionStorage.removeItem(PWK); opened = {}; render(); };
 
-rows();
-const saved = sessionStorage.getItem(KEY);
-if (saved) unlock(saved).then(u => { urls = u; rows(); }).catch(() => sessionStorage.removeItem(KEY));
+fetch('board.json', {cache: 'no-cache'}).then(r => r.json()).then(d => { B = d; render(); })
+  .catch(() => { $('secs').innerHTML = '<p class="empty">자료 목록을 불러오지 못했어요. 잠시 뒤 다시 열어 주세요.</p>'; });
 }
 </script>
 </body>
