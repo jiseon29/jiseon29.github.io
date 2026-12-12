@@ -591,8 +591,8 @@ nav .links .nav-sns a:hover{background:var(--g);border-color:var(--g);color:#fff
 .cert img{transition:transform .5s var(--ease)}
 .cert:hover img{transform:scale(1.02)}
 /* 스크롤 등장 (자바스크립트가 켜질 때만) */
-.rv-on [data-rv]{opacity:0;transform:translateY(28px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
-.rv-on [data-rv].in{opacity:1;transform:none}
+.rv-on [data-rv]{transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.rv-on [data-rv]:not(.in){opacity:0;transform:translateY(28px)}
 .rv-on [data-rv].done{transition:transform .35s var(--ease),box-shadow .35s,border-color .35s}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}.rv-on [data-rv]{opacity:1;transform:none}}
 @media(max-width:960px){.creviews{grid-template-columns:repeat(2,minmax(0,1fr))}.ig{grid-template-columns:repeat(3,minmax(0,1fr))}}
