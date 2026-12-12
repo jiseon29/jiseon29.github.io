@@ -584,10 +584,10 @@ nav .links .nav-sns a{width:38px;height:38px;padding:0;border-radius:50%;display
 @media(max-width:520px){.feats.two{grid-template-columns:minmax(0,1fr)}.feats.two .fimg{width:112px;height:72px}}
 /* 마우스를 따라다니는 초록 빛 (모든 칸 — 어두운 칸은 진하게, 밝은 칸은 은은하게) */
 .band,footer{position:relative}
-.spot{position:absolute;inset:0;pointer-events:none;z-index:3;opacity:0;transition:opacity .5s ease;overflow:hidden}
+.spot{position:absolute;inset:0;pointer-events:none;z-index:0;opacity:0;transition:opacity .5s ease;overflow:hidden}
 .spot-on>.spot{opacity:1}
-.dark>.spot,footer>.spot{mix-blend-mode:screen;background:radial-gradient(480px circle at var(--mx,50%) var(--my,50%),rgba(46,214,128,.30),rgba(22,179,100,.10) 38%,transparent 66%)}
-.band:not(.dark)>.spot{mix-blend-mode:multiply;background:radial-gradient(520px circle at var(--mx,50%) var(--my,50%),rgba(22,179,100,.16),rgba(22,179,100,.06) 40%,transparent 68%)}
+.dark>.spot,footer>.spot{background:radial-gradient(480px circle at var(--mx,50%) var(--my,50%),rgba(46,214,128,.30),rgba(22,179,100,.10) 38%,transparent 66%)}
+.band:not(.dark)>.spot{background:radial-gradient(520px circle at var(--mx,50%) var(--my,50%),rgba(22,179,100,.13),rgba(22,179,100,.05) 40%,transparent 68%)}
 .band>.wrap,footer>.wrap{position:relative;z-index:1}
 /* ── 마우스 반응 ── */
 :root{--ease:cubic-bezier(.2,.7,.2,1)}
