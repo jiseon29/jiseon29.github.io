@@ -477,8 +477,11 @@ nav .links .btn{min-height:42px;padding:0 18px;margin-left:8px;font-size:15px}
 .chan a,.chan div{display:flex;align-items:center;gap:14px;min-height:84px;padding:16px 20px;border-radius:18px;text-decoration:none;background:#fff;border:1px solid var(--line)}
 .chan .ic{width:46px;height:46px;border-radius:14px;background:linear-gradient(160deg,#fff,var(--mint));border:1px solid #d3ebdd;display:grid;place-items:center;color:var(--g2);font-weight:800;flex:none;box-shadow:inset 0 1px 0 #fff,0 6px 14px -10px rgba(14,80,48,.45)}
 .chan .ic svg{width:22px;height:22px}
-.chan a .ic{transition:background .35s,color .35s,border-color .35s,transform .35s var(--ease)}
-.chan a:hover .ic{background:var(--g);border-color:var(--g);color:#fff}
+.chan .ic{position:relative;overflow:hidden;isolation:isolate}
+.chan .ic::after{content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;background:linear-gradient(155deg,#2ccf84,#0e8f4f);opacity:0;transition:opacity .4s var(--ease)}
+.chan a .ic{transition:color .35s,border-color .35s,box-shadow .35s,transform .35s var(--ease)}
+.chan a:hover .ic{color:#fff;border-color:transparent;box-shadow:0 10px 20px -10px rgba(14,143,79,.7)}
+.chan a:hover .ic::after{opacity:1}
 .chan .ic+span{display:flex;flex-direction:column;gap:3px;line-height:1.3;min-width:0}
 .chan b{display:block;font-size:17px}
 .chan small{display:block;font-size:14px;color:var(--g2);overflow-wrap:anywhere}
@@ -486,14 +489,14 @@ nav .links .btn{min-height:42px;padding:0 18px;margin-left:8px;font-size:15px}
 .feat-cap{margin:40px 0 14px;font-weight:700}
 .feats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
 .feats a{display:flex;align-items:center;gap:16px;padding:16px;border-radius:18px;text-decoration:none;background:#fff;border:1px solid var(--line);box-shadow:0 14px 34px -26px rgba(14,80,48,.5);transition:transform .15s;line-height:1.4}
-.feats a:hover{transform:translateY(-3px);border-color:var(--g)}
+.feats a:hover{transform:translateY(-3px)}
 .feats img{width:84px;height:84px;border-radius:12px;object-fit:cover;flex:none}
 .feats a>div{display:flex;flex-direction:column;gap:4px;min-width:0}
 .feats small{font-size:13px;color:var(--g2);font-weight:600}
 .feats b{font-size:16.5px;line-height:1.35}
 .feats span{font-size:14px;color:var(--soft)}
 .chan a{box-shadow:0 14px 34px -26px rgba(14,80,48,.5);transition:transform .15s}
-.chan a:hover{transform:translateY(-3px);border-color:var(--g)}
+.chan a:hover{transform:translateY(-3px)}
 .dark.contact{background:radial-gradient(50% 90% at 90% 0%,rgba(22,179,100,.2),transparent 70%),var(--dk);padding-bottom:24px}
 .contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px 40px;align-items:center}
 .contact h2{font-size:clamp(28px,3.6vw,42px);color:#fff}
@@ -572,7 +575,7 @@ nav .links a{transition:background-color .2s,color .2s,transform .2s var(--ease)
 nav .links a:not(.btn):hover{background:var(--mint);color:var(--g2);transform:scale(1.06)}
 nav .links .nav-sns a:hover{background:var(--g);border-color:var(--g);color:#fff;transform:translateY(-2px) rotate(-8deg)}
 .act,.panel,.reviews q,.creviews figure,.cstats div,.feats a,.chan a,.prog{transition:transform .35s var(--ease),box-shadow .35s,border-color .35s}
-.act:hover,.panel:hover,.reviews q:hover,.creviews figure:hover,.cstats div:hover,.feats a:hover,.chan a:hover{transform:translateY(-6px);border-color:var(--g);box-shadow:0 28px 50px -26px rgba(22,179,100,.6)}
+.act:hover,.panel:hover,.reviews q:hover,.creviews figure:hover,.cstats div:hover,.feats a:hover,.chan a:hover{transform:translateY(-5px);border-color:rgba(22,179,100,.28);box-shadow:0 1px 0 rgba(255,255,255,.9) inset,0 22px 44px -24px rgba(14,80,48,.38),0 8px 18px -14px rgba(22,179,100,.35)}
 .prog:hover{transform:translateY(-6px);border-color:var(--g);box-shadow:0 0 0 1px rgba(22,179,100,.35),0 30px 60px -30px rgba(22,179,100,.55)}
 .feats .fimg{flex:none;width:84px;height:84px;border-radius:12px;overflow:hidden}
 .feats .fimg img{width:100%;height:100%;border-radius:0;transition:transform .5s var(--ease)}
