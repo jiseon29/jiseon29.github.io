@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>자료실 관리 · 그린제이</title>
+<link rel="icon" href="../../img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@500;600;700;800&family=Noto+Sans+KR:wght@400;500;700;800&display=swap">
+<!--
+  자료실 관리자 화면. GitHub 열쇠(토큰)가 있는 사람만 글을 저장할 수 있어요.
+  열쇠는 이 브라우저에만 보관되고, 저장할 때 GitHub 에 resources/board.json 을 고쳐 올려요.
+-->
+<style>
+:root{color-scheme:light;--g:#16b364;--g2:#0e8f4f;--gl:#7ee2ac;--dk:#0f1110;--ink:#121614;--soft:#5b6661;--line:#e3ece7;--mint:#effaf4;--err:#c4412f}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.7 "Be Vietnam Pro","Noto Sans KR",system-ui,sans-serif;word-break:keep-all;min-height:100vh;display:flex;flex-direction:column}
+p{margin:0}
+h1,h2{letter-spacing:-.02em;line-height:1.2;margin:0}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto}
+.pad{padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:999px;font:inherit;font-weight:700;text-decoration:none;border:1px solid transparent;cursor:pointer;white-space:nowrap}
+.btn.main{background:var(--g);color:#fff;box-shadow:0 10px 24px -10px rgba(22,179,100,.8)}
+.btn.ghost{background:#fff;color:var(--ink);border-color:var(--line)}
+.btn.sm{min-height:36px;padding:0 14px;font-size:14px;font-weight:600}
+.btn.warn{color:var(--err)}
+.btn[disabled]{opacity:.6;cursor:wait}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--gl);outline-offset:2px}
+nav{background:#fff;border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:6px 20px;padding:12px 0}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;margin-right:auto}
+.logo img{display:block;height:30px;width:auto}
+.logo span{font-weight:500;color:var(--soft);font-size:14px;padding-top:3px}
+nav .links{display:flex;gap:2px}
+nav .links a,nav .links button{text-decoration:none;font:inherit;font-size:15px;font-weight:500;padding:10px 12px;border-radius:8px;background:none;border:0;cursor:pointer;color:inherit}
+nav .links a:hover,nav .links button:hover{background:var(--mint)}
+main{flex:1;padding-block:clamp(40px,5vw,72px) 96px}
+.eyebrow{font-size:14px;font-weight:700;letter-spacing:.08em;color:var(--g2)}
+h1{font-size:clamp(30px,3.6vw,40px);font-weight:800;margin-top:10px}
+.lead{margin-top:12px;color:var(--soft)}
+.grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:48px;margin-top:40px;align-items:start}
+.blk h2{font-size:20px;font-weight:800;padding-bottom:14px;border-bottom:2px solid var(--ink)}
+form.f{display:grid;gap:18px;margin-top:22px}
+.fld{display:grid;gap:6px}
+.fld>span{font-size:14.5px;font-weight:600}
+.fld small{font-size:13.5px;color:var(--soft)}
+input[type=text],input[type=url],input[type=password],select{width:100%;height:48px;padding:0 16px;border-radius:12px;border:1px solid #cfd8d3;font:inherit;font-size:16px;background:#fff;color:inherit}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:start}
+.seg{display:flex;gap:8px;flex-wrap:wrap}
+.seg label{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid #cfd8d3;cursor:pointer;font-weight:600;font-size:15px}
+.seg input{accent-color:var(--g)}
+.seg label:has(input:checked){background:var(--mint);border-color:var(--g);color:var(--g2)}
+.acts{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.status{font-size:14.5px;min-height:1.6em}
+.status.err{color:var(--err)}
+.status.ok{color:var(--g2);font-weight:600}
+.posts{list-style:none;margin:0;padding:0}
+.posts li{display:flex;gap:12px;align-items:flex-start;justify-content:space-between;padding:16px 0;border-bottom:1px solid var(--line)}
+.posts .meta{font-size:13px;color:var(--soft)}
+.posts b{display:block;font-size:16px;line-height:1.45}
+.posts .tag{display:inline-flex;height:22px;align-items:center;padding:0 8px;border-radius:6px;font-size:12px;font-weight:600;background:#f1f4f2;color:#3d4743;margin-left:6px;vertical-align:2px}
+.posts .tag.mem{background:var(--mint);color:var(--g2)}
+.posts .bt{display:flex;gap:6px;flex:none}
+.none{padding:18px 0;color:var(--soft);border-bottom:1px solid var(--line)}
+.login{max-width:560px;margin-top:36px;display:grid;gap:14px}
+.login ol{margin:6px 0 0;padding-left:20px;color:var(--soft);font-size:15px;display:grid;gap:4px}
+.login ol a{color:var(--g2);font-weight:600}
+.editing{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 16px;border-radius:12px;background:var(--mint);font-size:14.5px;color:var(--g2);font-weight:600}
+[hidden]{display:none!important}
+@media(max-width:880px){.grid{grid-template-columns:minmax(0,1fr)}.two{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<nav class="pad"><div class="wrap">
+  <a class="logo" href="../../"><img src="../../img/logo.svg" alt="greenj 그린제이" width="111" height="30"><span>관리자</span></a>
+  <div class="links"><a href="../" target="_blank" rel="noopener">자료실 보기</a><button type="button" id="logout" hidden>로그아웃</button></div>
+</div></nav>
+
+<main class="pad"><div class="wrap">
+  <div class="eyebrow">ADMIN</div>
+  <h1>자료실 관리</h1>
+  <p class="lead" id="lead">관리자만 글을 쓰고 고칠 수 있어요.</p>
+
+  <!-- 로그인 -->
+  <section class="login" id="login">
+    <label class="fld"><span>관리자 열쇠 (GitHub 토큰)</span>
+      <input type="password" id="token" placeholder="github_pat_로 시작하는 값" autocomplete="off"></label>
+    <div class="acts"><button class="btn main" id="connect" type="button">들어가기</button></div>
+    <p class="status" id="lstat" role="alert"></p>
+    <div>
+      <p class="fld"><small>처음 한 번만 열쇠를 만들면 돼요. 열쇠는 이 브라우저에만 저장돼요.</small></p>
+      <ol>
+        <li><a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">GitHub 열쇠 만들기 화면</a>을 엽니다.</li>
+        <li>이름은 "자료실", 만료는 1년으로 정합니다.</li>
+        <li>Repository access에서 Only select repositories → jiseon29.github.io 를 고릅니다.</li>
+        <li>Permissions → Contents 를 Read and write 로 바꿉니다.</li>
+        <li>Generate token 을 눌러 나온 값을 위 칸에 붙여 넣습니다.</li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 관리 -->
+  <div class="grid" id="app" hidden>
+    <section class="blk">
+      <h2 id="ftitle">새 글 쓰기</h2>
+      <form class="f" id="form" autocomplete="off">
+        <div class="editing" id="editbar" hidden><span id="edittxt"></span><button class="btn ghost sm" type="button" id="cancel">새 글로 돌아가기</button></div>
+        <div class="two">
+          <label class="fld"><span>게시판 칸</span><select id="sec"></select></label>
+          <label class="fld" id="newsecw" hidden><span>새 칸 이름</span><input type="text" id="newsec" placeholder="예: 템플릿"></label>
+          <label class="fld"><span>분류 이름</span><input type="text" id="cat" placeholder="예: 강의자료"><small>제목 왼쪽에 작게 보여요</small></label>
+        </div>
+        <label class="fld"><span>제목</span><input type="text" id="title" required></label>
+        <label class="fld"><span>한 줄 설명</span><input type="text" id="desc"></label>
+        <label class="fld"><span>자료 링크</span><input type="url" id="url" placeholder="https://drive.google.com/..."><small id="urlhint">구글 드라이브는 "링크가 있는 모든 사용자"로 공유해 주세요</small></label>
+        <div class="fld"><span>공개 방식</span>
+          <div class="seg"><label><input type="radio" name="vis" value="lock" checked> 수강생 전용 (비밀번호)</label><label><input type="radio" name="vis" value="free"> 무료 (누구나)</label></div></div>
+        <div class="two" id="pww">
+          <label class="fld"><span>이 글의 비밀번호</span><input type="password" id="pw1" autocomplete="new-password"></label>
+          <label class="fld"><span>비밀번호 확인</span><input type="password" id="pw2" autocomplete="new-password"></label>
+        </div>
+        <p class="fld" id="pwhint"><small>수강생에게 알려 줄 비밀번호예요. 잊으면 다시 볼 수 없으니 따로 적어 두세요.</small></p>
+        <div class="acts"><button class="btn main" id="save" type="submit">올리기</button></div>
+        <p class="status" id="fstat" role="alert"></p>
+      </form>
+    </section>
+    <section class="blk">
+      <h2>올린 글</h2>
+      <ul class="posts" id="posts"></ul>
+    </section>
+  </div>
+</div></main>
+
+<script>
+{
+const OWNER = 'jiseon29', REPO = 'jiseon29.github.io', BRANCH = 'main', PATH = 'resources/board.json';
+const API = `https://api.github.com/repos/${OWNER}/${REPO}`;
+const TK = 'greenj-admin-token', ITER = 600000;
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const toB64 = bytes => { let s = ''; for (let i = 0; i < bytes.length; i += 0x8000) s += String.fromCharCode(...bytes.subarray(i, i + 0x8000)); return btoa(s); };
+const fromB64 = s => Uint8Array.from(atob(s.replace(/\s/g, '')), c => c.charCodeAt(0));
+const today = () => { const d = new Date(); return `${d.getFullYear()}.${String(d.getMonth()+1).padStart(2,'0')}.${String(d.getDate()).padStart(2,'0')}`; };
+let token = localStorage.getItem(TK) || '', B = null, sha = null, editId = null;
+
+const gh = (path, opt = {}) => fetch(API + path, {...opt, headers: {Authorization: `Bearer ${token}`, Accept: 'application/vnd.github+json', ...(opt.headers || {})}});
+
+async function encrypt(text, pw){
+  const salt = crypto.getRandomValues(new Uint8Array(16)), iv = crypto.getRandomValues(new Uint8Array(12));
+  const base = await crypto.subtle.importKey('raw', new TextEncoder().encode(pw), 'PBKDF2', false, ['deriveKey']);
+  const key = await crypto.subtle.deriveKey({name:'PBKDF2', hash:'SHA-256', salt, iterations:ITER}, base, {name:'AES-GCM', length:256}, false, ['encrypt']);
+  const ct = new Uint8Array(await crypto.subtle.encrypt({name:'AES-GCM', iv}, key, new TextEncoder().encode(text)));
+  return {iter: ITER, salt: toB64(salt), iv: toB64(iv), ct: toB64(ct)};
+}
+
+async function load(){
+  const r = await gh(`/contents/${PATH}?ref=${BRANCH}`, {cache: 'no-store'});
+  if (r.status === 404) { B = await (await fetch('../board.json', {cache: 'no-cache'})).json(); sha = null; return; }
+  if (!r.ok) throw new Error('load ' + r.status);
+  const j = await r.json(); sha = j.sha;
+  B = JSON.parse(new TextDecoder().decode(fromB64(j.content)));
+}
+async function store(msg){
+  B.updated = today();
+  const body = {message: msg, branch: BRANCH, content: toB64(new TextEncoder().encode(JSON.stringify(B, null, 1) + '\n'))};
+  if (sha) body.sha = sha;
+  const r = await gh(`/contents/${PATH}`, {method: 'PUT', body: JSON.stringify(body)});
+  if (r.status === 409 || r.status === 422) throw new Error('conflict');
+  if (!r.ok) throw new Error('save ' + r.status);
+  sha = (await r.json()).content.sha;
+}
+
+async function connect(){
+  $('lstat').className = 'status'; $('lstat').textContent = '확인하는 중…';
+  try {
+    const r = await gh('');
+    const j = r.ok ? await r.json() : null;
+    if (!j || !j.permissions || !j.permissions.push) throw new Error('auth');
+    await load();
+    localStorage.setItem(TK, token);
+    $('login').hidden = true; $('app').hidden = false; $('logout').hidden = false;
+    $('lead').textContent = '글을 올리면 1~2분 뒤 자료실에 반영돼요.';
+    fillSections(); list(); resetForm();
+  } catch (e) {
+    $('lstat').className = 'status err';
+    $('lstat').textContent = e.message === 'auth' ? '열쇠가 맞지 않거나 글쓰기 권한이 없어요. 아래 순서대로 다시 만들어 주세요.' : '불러오지 못했어요. 인터넷 연결을 확인하고 다시 시도해 주세요.';
+    localStorage.removeItem(TK);
+  }
+}
+
+function fillSections(sel){
+  const names = [...new Set([...(B.sections || []).map(s => s.name), ...(B.posts || []).map(p => p.section)])];
+  $('sec').innerHTML = names.map(n => `<option>${esc(n)}</option>`).join('') + '<option value="__new">+ 새 칸 만들기</option>';
+  if (sel) $('sec').value = sel;
+  $('newsecw').hidden = $('sec').value !== '__new';
+}
+function list(){
+  const P = B.posts || [];
+  $('posts').innerHTML = P.length ? P.map(p => `<li><div><span class="meta">${esc(p.section)} · ${esc(p.date || '')}</span><b>${esc(p.title)}<span class="tag ${p.locked ? 'mem' : ''}">${p.locked ? '수강생 전용' : '무료'}</span></b></div>
+    <div class="bt"><button class="btn ghost sm" data-edit="${esc(p.id)}">수정</button><button class="btn ghost sm warn" data-del="${esc(p.id)}">삭제</button></div></li>`).join('')
+    : '<li class="none">아직 올린 글이 없어요.</li>';
+}
+function vis(){ return document.querySelector('input[name=vis]:checked').value; }
+function syncVis(){
+  const lock = vis() === 'lock', editingLocked = editId && B.posts.find(p => p.id === editId)?.locked;
+  $('pww').hidden = $('pwhint').hidden = !lock;
+  $('urlhint').textContent = lock && editingLocked ? '링크와 비밀번호를 비워 두면 기존 그대로예요. 하나를 바꾸려면 둘 다 다시 적어 주세요.' : '구글 드라이브는 "링크가 있는 모든 사용자"로 공유해 주세요';
+}
+function resetForm(){
+  editId = null; $('form').reset(); $('editbar').hidden = true; $('ftitle').textContent = '새 글 쓰기'; $('save').textContent = '올리기';
+  fillSections(); $('cat').value = ''; syncVis();
+}
+function edit(id){
+  const p = B.posts.find(x => x.id === id); if (!p) return;
+  resetForm(); editId = id;
+  fillSections(p.section); $('cat').value = p.cat || ''; $('title').value = p.title; $('desc').value = p.desc || '';
+  $('url').value = p.locked ? '' : (p.url || '');
+  document.querySelector(`input[name=vis][value=${p.locked ? 'lock' : 'free'}]`).checked = true;
+  $('editbar').hidden = false; $('edittxt').textContent = `"${p.title}" 고치는 중`; $('ftitle').textContent = '글 고치기'; $('save').textContent = '고친 내용 저장';
+  syncVis(); $('title').focus();
+}
+
+$('connect').onclick = () => { token = $('token').value.trim(); if (token) connect(); };
+$('token').addEventListener('keydown', e => { if (e.key === 'Enter') $('connect').click(); });
+$('logout').onclick = () => { localStorage.removeItem(TK); location.reload(); };
+$('sec').onchange = () => { $('newsecw').hidden = $('sec').value !== '__new'; };
+document.querySelectorAll('input[name=vis]').forEach(r => r.onchange = syncVis);
+$('cancel').onclick = resetForm;
+
+$('posts').addEventListener('click', async e => {
+  const ed = e.target.closest('[data-edit]'), dl = e.target.closest('[data-del]');
+  if (ed) edit(ed.dataset.edit);
+  if (dl) {
+    if (dl.dataset.sure !== '1') { dl.dataset.sure = '1'; dl.textContent = '정말 삭제'; setTimeout(() => { dl.dataset.sure = ''; dl.textContent = '삭제'; }, 4000); return; }
+    const p = B.posts.find(x => x.id === dl.dataset.del);
+    dl.disabled = true;
+    try { await load(); B.posts = B.posts.filter(x => x.id !== p.id); await store(`자료실: "${p.title}" 삭제`); if (editId === p.id) resetForm(); list(); fillSections($('sec').value);
+      $('fstat').className = 'status ok'; $('fstat').textContent = `"${p.title}" 글을 지웠어요.`; }
+    catch { $('fstat').className = 'status err'; $('fstat').textContent = '삭제하지 못했어요. 새로고침 뒤 다시 시도해 주세요.'; dl.disabled = false; }
+  }
+});
+
+$('form').addEventListener('submit', async e => {
+  e.preventDefault();
+  const st = $('fstat'); st.className = 'status';
+  const fail = m => { st.className = 'status err'; st.textContent = m; };
+  const section = $('sec').value === '__new' ? $('newsec').value.trim() : $('sec').value;
+  const title = $('title').value.trim(), url = $('url').value.trim(), lock = vis() === 'lock';
+  const pw1 = $('pw1').value, pw2 = $('pw2').value;
+  const old = editId ? B.posts.find(p => p.id === editId) : null;
+  const keepEnc = old && old.locked && lock && !url && !pw1;
+  if (!section) return fail('게시판 칸 이름을 적어 주세요.');
+  if (!title) return fail('제목을 적어 주세요.');
+  if (!keepEnc && !/^https:\/\//.test(url)) return fail('자료 링크를 https:// 로 시작하는 주소로 적어 주세요.');
+  if (lock && !keepEnc) {
+    if (pw1.length < 4) return fail('비밀번호는 4자 이상으로 정해 주세요.');
+    if (pw1 !== pw2) return fail('비밀번호 확인이 달라요.');
+  }
+  $('save').disabled = true; st.textContent = '저장하는 중…';
+  try {
+    const post = {id: old ? old.id : 'p' + Date.now().toString(36), section, cat: $('cat').value.trim() || section, title, desc: $('desc').value.trim(), date: old ? old.date : today(), locked: lock};
+    if (lock) post.enc = keepEnc ? old.enc : await encrypt(url, pw1); else post.url = url;
+    await load();
+    B.posts = B.posts || []; B.sections = B.sections || [];
+    if (!B.sections.some(s => s.name === section)) B.sections.push({name: section, desc: '', empty: ''});
+    const i = B.posts.findIndex(p => p.id === post.id);
+    if (i >= 0) B.posts[i] = post; else B.posts.unshift(post);
+    await store(`자료실: "${title}" ${old ? '수정' : '올림'}`);
+    list(); resetForm(); fillSections(section);
+    st.className = 'status ok'; st.textContent = `"${title}" 저장했어요. 1~2분 뒤 자료실에 보여요.`;
+  } catch (err) {
+    fail(err.message === 'conflict' ? '다른 곳에서 먼저 고쳐졌어요. 새로고침 뒤 다시 저장해 주세요.' : '저장하지 못했어요. 열쇠가 만료됐는지 확인해 주세요.');
+  } finally { $('save').disabled = false; }
+});
+
+if (token) { $('token').value = token; connect(); }
+}
+</script>
+</body>
+</html>
