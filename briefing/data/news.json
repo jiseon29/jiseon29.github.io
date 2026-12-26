@@ -1,0 +1,1070 @@
+[
+  {
+    "id": "2026-12-10-tooldi-en-templates",
+    "date": "2026-12-10",
+    "site": "tooldi",
+    "impact": "high",
+    "title": "툴디, 크리에이터 한국어 템플릿 약 2만 9천 개를 영문 번역본으로 자동 등록",
+    "summary": "툴디가 승인된 한국어 템플릿 가운데 AI 번역과 자동 검수를 통과한 약 2만 9천 개를 영문 번역본으로 새로 등록했어요. 번역본은 원작자 소유로 원본과 같은 가격에 등록되고, 쓰이거나 팔리면 리워드도 원작자에게 정산돼요. 다만 등급 산정 승인 수와 업로드 미션에는 들어가지 않고, 노출을 원하지 않으면 creator@tooldi.com으로 요청할 수 있어요.",
+    "tags": [
+      "판매 채널",
+      "정산",
+      "해외"
+    ],
+    "url": "https://docs.tooldi.com/notice/2026-12-10-en-templates/",
+    "source": "툴디 공지",
+    "added": "2026-12-25"
+  },
+  {
+    "id": "2026-12-23-tooldi-credit-terms",
+    "date": "2026-12-23",
+    "site": "tooldi",
+    "impact": "mid",
+    "title": "툴디 약관 개정: 따로 산 AI 크레딧 사용기간 5년 → 1년 (2027년 1월 22일 시행)",
+    "summary": "구독과 별도로 구매하는 AI 크레딧은 시행일 이후 구매분부터 구매일로부터 1년 안에 써야 해요. 1년 안에는 미사용분을 결제 취소로 돌려받고, 1년이 지나면 쓸 수는 없지만 구매일부터 5년 안에 계좌로 환불받을 수 있어요. 만료 30일 전 안내가 새로 생기고, Pro 구독에 들어 있는 크레딧과 충전 포인트 기준은 그대로예요.",
+    "tags": [
+      "정책",
+      "AI"
+    ],
+    "url": "https://docs.tooldi.com/notice/2026-12-23/",
+    "source": "툴디 공지",
+    "added": "2026-12-24"
+  },
+  {
+    "id": "2026-12-16-tooldi-editor",
+    "date": "2026-12-16",
+    "site": "tooldi",
+    "impact": "mid",
+    "title": "새로워진 툴디 에디터: 발표 모드·펜·AI 글쓰기·PPT/PDF 가져오기",
+    "summary": "툴디 에디터 화면이 카드형 패널로 바뀌고 선택 툴바와 다크 모드가 생겼어요. 발표 모드(발표자 화면·타이머·휴대폰 리모컨), 펜 그리기, AI 글쓰기, PPT·PDF를 편집 가능한 디자인으로 바꾸는 가져오기도 더해졌어요. 세로 쓰기와 같은 글꼴·색 한 번에 바꾸기도 쓸 수 있어요.",
+    "tags": [
+      "기능"
+    ],
+    "url": "https://docs.tooldi.com/notice/2026-12-16/",
+    "source": "툴디 공지",
+    "added": "2026-12-22"
+  },
+  {
+    "id": "2026-12-16-canva-dreamlab",
+    "date": "2026-12-16",
+    "site": "canva",
+    "impact": "mid",
+    "title": "캔바 드림랩, 영상 생성 추가·AI 모델 15개 이상 한곳에",
+    "summary": "캔바 드림랩이 이미지·오디오에 이어 영상까지 만들 수 있게 바뀌었어요. 여러 회사의 AI 모델 15개 이상을 한 화면에서 골라 비교하고, 자주 쓰는 형식은 '레시피'로 바로 시작할 수 있어요. 캔바는 이번 개편으로 제작부터 게시까지 한곳에서 하는 AI 제작 도구가 됐다고 설명했어요.",
+    "tags": [
+      "AI",
+      "기능"
+    ],
+    "url": "https://www.canva.com/newsroom/news/dream-lab-video-generation/",
+    "source": "캔바 뉴스룸",
+    "added": "2026-12-22"
+  },
+  {
+    "id": "2026-12-16-canva-ytshorts",
+    "date": "2026-12-16",
+    "site": "canva",
+    "impact": "mid",
+    "title": "캔바 × 유튜브 쇼츠 연동: 쇼츠 템플릿 2만 개 이상·'Edit in Canva' 표시",
+    "summary": "캔바가 유튜브 쇼츠와 연동해 쇼츠용 템플릿 2만 개 이상을 내놓았어요. 캔바 템플릿으로 만든 쇼츠에는 'Edit in Canva' 표시가 붙어 시청자가 그 템플릿으로 바로 들어갈 수 있고, 캔바에서 쇼츠로 바로 게시할 수도 있어요. 템플릿이 영상 속에서 직접 노출되는 새 통로라 템플릿 작가에게도 눈여겨볼 변화예요.",
+    "tags": [
+      "기능",
+      "노출"
+    ],
+    "url": "https://www.canva.com/newsroom/news/youtube-shorts-canva-integration/",
+    "source": "캔바 뉴스룸",
+    "added": "2026-12-22"
+  },
+  {
+    "id": "2026-12-14-tooldi-goodnote",
+    "date": "2026-12-14",
+    "site": "tooldi",
+    "impact": "mid",
+    "title": "툴디 2027 굿노트 템플릿 챌린지 (12/14~12/27)",
+    "summary": "굿노트 스탠다드 세로·가로 크기로 2027년 다이어리·달력·가계부·플래너·노트 속지 템플릿을 만드는 챌린지예요. 한국어와 영어 모두 참여할 수 있고, 12월 27일 23:59까지 심사 요청을 해야 해요. 리워드는 2027년 1월에 지급되며 금액은 공개되지 않았어요.",
+    "tags": [
+      "챌린지",
+      "리워드"
+    ],
+    "url": "https://slashpage.com/tooldi-community/7vgjr4m15j9wjmdwpy86?post=36nj8v2we7d5625ykq9z",
+    "source": "툴디 커뮤니티",
+    "added": "2026-12-22"
+  },
+  {
+    "id": "2026-12-17-miri-yearend",
+    "date": "2026-12-17",
+    "site": "miri",
+    "title": "'2026 올해의 미리캔버스' 결산 공개",
+    "summary": "올해 회원 다운로드가 1억 3,791만 건에 이르렀고, 내·외부 크리에이터가 새로 올린 템플릿은 10만 개를 넘었어요. 프레젠테이션이 2년 연속 가장 많이 쓰인 유형이고, 새로 뜬 유형은 4:5 비율 캐러셀 카드뉴스예요. AI 도구 요청은 약 5,500만 건으로 1년 새 48.4% 늘었어요.",
+    "tags": [
+      "트렌드",
+      "템플릿",
+      "AI"
+    ],
+    "url": "https://zdnet.co.kr/view?no=20261217172429",
+    "source": "지디넷코리아",
+    "added": "2026-12-20",
+    "impact": "mid"
+  },
+  {
+    "id": "2026-12-14-sstk-pricing",
+    "date": "2026-12-14",
+    "site": "shutter",
+    "title": "셔터스톡 구매자 요금제 개편",
+    "summary": "12월 둘째 주에 구매자 요금제 페이지가 바뀌었어요. 이미지 다운로드, Unlimited Images, Unlimited Plus, 이미지 팩 중심으로 플랜이 정리됐어요. 구매자가 어떤 플랜으로 사는지에 따라 기여자 1건당 수익이 달라질 수 있어요.",
+    "tags": [
+      "요금제"
+    ],
+    "url": "https://pricingsaas.com/companies/shutterstock/diffs/2026W51",
+    "source": "PricingSaaS",
+    "added": "2026-12-20",
+    "impact": "mid"
+  },
+  {
+    "id": "2026-12-10-industry-royalty-cuts",
+    "date": "2026-12-10",
+    "site": "industry",
+    "impact": "high",
+    "title": "스톡 에이전시들, 생성형 AI를 이유로 작가 몫 잇따라 축소",
+    "summary": "셔터스톡과 디파짓포토스가 2027년 1월부터 기여자 몫을 줄이겠다고 발표했고, 두 곳 모두 생성형 AI로 인한 시장 변화를 이유로 들었어요. 앞서 9월에는 알라미도 많은 기여자의 수수료율을 40%에서 20%로 낮췄어요. 한 플랫폼에만 기대기보다 여러 곳에 분산하는 전략이 더 중요해지고 있어요.",
+    "tags": [
+      "AI",
+      "수익",
+      "업계"
+    ],
+    "url": "https://petapixel.com/2026/12/10/shutterstock-to-cut-contributor-royalties-to-photographers-for-2027/",
+    "source": "PetaPixel · Phototrend",
+    "added": "2026-12-20"
+  },
+  {
+    "id": "2026-12-10-sstk-royalty",
+    "date": "2026-12-10",
+    "site": "shutter",
+    "title": "셔터스톡, 2027년부터 기여자 로열티 6단계 → 2단계로 개편",
+    "summary": "2027년 1월 1일부터 15~40%였던 6단계 로열티가 Standard(이미지·영상 15%)와 Signature(이미지 25%, 영상 30%) 두 단계로 바뀌어요. 모두 Standard에서 시작하고, Signature는 연말 포트폴리오 심사로 정해져요. 심사 기준은 꾸준한 신규 제출, 제작 품질과 진정성, 상업적 성과, 계정 상태예요. 기존 상위 레벨 기여자는 수익률이 크게 줄어들 수 있어요.",
+    "tags": [
+      "수익",
+      "정책 변경"
+    ],
+    "url": "https://www.photoworkout.com/shutterstock-royalty-cut-2027/",
+    "source": "PhotoWorkout · PetaPixel 보도",
+    "added": "2026-12-20",
+    "impact": "high"
+  },
+  {
+    "id": "2026-12-09-canva-cora",
+    "date": "2026-12-09",
+    "site": "canva",
+    "impact": "mid",
+    "title": "캔바, 크리에이티브 AI 어시스턴트 'Cora' 출시",
+    "summary": "캔바가 디자인 생성용 AI 'Cora'를 12월 9일부터 전 세계에 순차 배포하기 시작했어요. 원하는 스타일이나 이전 디자인, 브랜드 키트를 고르면 그 스타일로 문서·프레젠테이션·SNS 게시물을 만들어 줘요. 캔바 AI가 참고한 템플릿 안의 요소를 만든 크리에이터에게도 디자인이 게시될 때 로열티가 돌아가는 구조라, 템플릿이 AI 결과물의 재료로 쓰이는 흐름이 커지고 있어요.",
+    "tags": [
+      "AI",
+      "신기능",
+      "로열티"
+    ],
+    "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=495981",
+    "source": "스페셜타임스 · 캔바 도움말",
+    "added": "2026-12-20"
+  },
+  {
+    "id": "2026-12-09-sstk-aidata",
+    "date": "2026-12-09",
+    "site": "shutter",
+    "title": "셔터스톡, AI 개발자 전용 데이터 플랫폼 오픈",
+    "summary": "로열티 개편 발표 며칠 뒤, AI 모델 학습용 데이터를 라이선스하는 'Shutterstock Data' 플랫폼을 열었어요. 스톡 콘텐츠가 고객용 판매뿐 아니라 AI 학습 데이터로도 거래되는 흐름이 더 뚜렷해졌어요.",
+    "tags": [
+      "AI",
+      "플랫폼"
+    ],
+    "url": "https://finviz.com/news/431760/shutterstock-builds-on-leadership-in-multimodal-data-licensing-with-new-ai-data-platform",
+    "source": "PR Newswire",
+    "added": "2026-12-20",
+    "impact": "mid"
+  },
+  {
+    "id": "2026-12-09-adobe-q4",
+    "date": "2026-12-09",
+    "site": "adobe",
+    "org": "어도비",
+    "impact": "mid",
+    "title": "어도비, 2027년 크리에이티브 구독 매출 '제자리' 전망",
+    "summary": "어도비가 4분기 사상 최대 매출을 냈지만, 2027 회계연도 크리에이티브 구독 매출은 거의 늘지 않고 전체 반복 매출 성장도 3% 안팎에 그칠 거라고 내다봤어요. AI 전용 상품 매출은 4억5천만 달러를 넘겨 크게 늘었어요. 어도비 스톡도 AI 쪽 투자 비중이 더 커질 수 있어요.",
+    "tags": [
+      "운영사",
+      "실적",
+      "AI"
+    ],
+    "url": "https://ppc.land/adobes-recurring-revenue-growth-to-slow-to-3-as-ai-reroutes-its-buyers/",
+    "source": "PPC Land",
+    "added": "2026-12-20"
+  },
+  {
+    "id": "2026-12-07-tooldi-awards",
+    "date": "2026-12-07",
+    "site": "tooldi",
+    "impact": "mid",
+    "title": "툴디 어워즈 2026 진행 중 (본선 12/21~28, 발표 12/30)",
+    "summary": "2026년에 직접 만들어 공개한 템플릿으로 참가하는 연말 시상이에요. 예선(12/7~18)과 심사를 거쳐 12월 21~28일 본선에서 다시 박수를 받고, 12월 30일에 수상작이 발표돼요. 7개 부문마다 3작품이 수상하고 총상금 100만 원은 툴디 리워드로 지급돼요.",
+    "tags": [
+      "이벤트",
+      "리워드"
+    ],
+    "url": "https://docs.tooldi.com/notice/2026-12-07/",
+    "source": "툴디 공지",
+    "added": "2026-12-20"
+  },
+  {
+    "id": "2026-12-03-miri-aiconnector",
+    "date": "2026-12-03",
+    "site": "miri",
+    "title": "미리캔버스 'AI 커넥터' 정식 출시",
+    "summary": "챗GPT·클로드 같은 AI 도구와 미리캔버스를 연결하는 MCP 기반 기능이에요. 대화 내용을 바탕으로 템플릿 초안을 추천하고 에디터에서 바로 편집할 수 있어요. 디자이너가 만든 템플릿이 AI 초안의 재료가 되는 구조라, 템플릿 크리에이터에게는 노출 경로가 하나 더 생긴 셈이에요.",
+    "tags": [
+      "AI",
+      "신기능"
+    ],
+    "url": "https://venturesquare.net/1133762",
+    "source": "벤처스퀘어",
+    "added": "2026-12-20",
+    "impact": "mid"
+  },
+  {
+    "id": "2026-industry-ai-share",
+    "date": "2026-12-01",
+    "site": "industry",
+    "impact": "mid",
+    "dateNote": "2026년 통계",
+    "title": "AI 허용 플랫폼, 스톡 이미지 절반가량이 AI 생성물",
+    "summary": "AI 콘텐츠를 받는 스톡 플랫폼에서는 이미지의 약 절반이 AI로 만든 것이라는 집계가 나왔어요. 어도비 스톡은 2025년 4월 기준 약 48%가 AI 이미지였어요. 비슷한 AI 이미지가 넘치는 만큼, 실제 촬영·손그림·한국적 소재처럼 AI가 흉내 내기 어려운 콘텐츠의 가치가 커지고 있어요.",
+    "tags": [
+      "AI",
+      "통계",
+      "업계"
+    ],
+    "url": "https://www.vecteezy.com/blog/photography/stock-photo-statistics",
+    "source": "Vecteezy (PetaPixel 등 인용)",
+    "added": "2026-12-20",
+    "approx": true
+  },
+  {
+    "id": "2026-12-miri-workers",
+    "date": "2026-12-01",
+    "site": "miri",
+    "title": "미리캔버스 직장인 앰버서더 '미리워커스' 모집 (~12/30)",
+    "summary": "SNS를 하는 직장인 대상 앰버서더 모집이에요. 활동 기간은 2027년 1월 5일부터 3월 31일까지이고 월 활동비와 실무 세션, 네트워킹이 제공돼요. 마감은 12월 30일이에요.",
+    "tags": [
+      "모집",
+      "이벤트"
+    ],
+    "url": "https://thinkyou.co.kr/extAct/60020/",
+    "source": "씽유",
+    "added": "2026-12-20",
+    "dateNote": "게시일 미확인 · 12월 게시",
+    "impact": "low"
+  },
+  {
+    "id": "2026-industry-market",
+    "date": "2026-11-30",
+    "site": "industry",
+    "impact": "low",
+    "dateNote": "2026년 시장 전망",
+    "title": "스톡 시장은 커지지만, 무료 AI 대체 수요가 변수",
+    "summary": "시장조사기관 모도인텔리전스는 2026년 스톡 사진 시장 규모를 약 54억 달러로 보고, 2031년까지 연평균 6.86% 성장할 것으로 전망했어요. 한편 유럽 이미지 업계 단체 CEPIC은 수요의 5~15%가 무료 대안으로 옮겨 가면 연간 2억~7억 달러 매출이 사라질 수 있다고 분석했어요.",
+    "tags": [
+      "업계",
+      "전망"
+    ],
+    "url": "https://mordorintelligence.com/industry-reports/stock-photography-market",
+    "source": "Mordor Intelligence",
+    "added": "2026-12-20",
+    "approx": true
+  },
+  {
+    "id": "2026-11-25-adobe-cc",
+    "date": "2026-11-25",
+    "site": "adobe",
+    "title": "어도비 스톡, 2027년부터 기여자 무료 Creative Cloud 혜택 종료",
+    "summary": "판매 실적에 따라 주던 무료 Creative Cloud 플랜이 2027년부터 대부분 할인 코드로 바뀌어요. 자격 기간은 2026년 9월 22일~2027년 3월 12일이고, 코드는 2027년 4월에 발급돼요. 70% 할인(선착순 500명)과 40% 할인(선착순 1만 명, 승인 100건 이상·다운로드 2,500건 이상) 두 등급이 있어요.",
+    "tags": [
+      "혜택",
+      "정책 변경"
+    ],
+    "url": "https://www.videomaker.com/?p=73153179",
+    "source": "Videomaker",
+    "added": "2026-12-20",
+    "impact": "high"
+  },
+  {
+    "id": "2026-11-19-tooldi-nov-update",
+    "date": "2026-11-19",
+    "site": "tooldi",
+    "impact": "low",
+    "title": "툴디 11월 업데이트: AI 착용샷·퍼스널컬러, 인기 키워드 기준 변경",
+    "summary": "툴디에 상품 착용 사진을 만들어 주는 AI 착용샷과 AI 퍼스널컬러 진단이 추가됐어요. 템플릿 찾기의 인기·연관 키워드는 최근 4주 동안 많이 찾은 순서로 바뀌었어요. 키워드를 정할 때 이 목록을 참고하면 좋아요.",
+    "tags": [
+      "신기능",
+      "키워드"
+    ],
+    "url": "https://docs.tooldi.com/release/2026-11/",
+    "source": "툴디 문서",
+    "added": "2026-12-20"
+  },
+  {
+    "id": "2026-11-18-taratps-factory",
+    "date": "2026-11-18",
+    "site": "tooldi",
+    "org": "타라티피에스",
+    "impact": "low",
+    "title": "타라티피에스, 파주 신공장 착공",
+    "summary": "타라티피에스가 파주에 새 공장을 짓기 시작했어요. 인쇄 생산 능력이 커지면 툴디의 실물 인쇄 주문 서비스도 넓어질 수 있어요.",
+    "tags": [
+      "운영사",
+      "인쇄",
+      "투자"
+    ],
+    "url": "https://www.taratps.com/company/announcement/notice-20261118/",
+    "source": "타라티피에스",
+    "added": "2026-12-20"
+  },
+  {
+    "id": "2026-11-magnific-300m",
+    "date": "2026-11-17",
+    "site": "freepik",
+    "org": "매그니픽(구 프리픽)",
+    "impact": "low",
+    "title": "매그니픽, 연 반복 매출 3억 달러 돌파·첫 외부 투자 검토",
+    "summary": "매그니픽이 연 반복 매출 3억 달러를 넘겼다고 밝혔고, 2010년 이후 처음으로 외부 투자를 받는 것도 검토하고 있어요. 상하이·싱가포르 사무실을 열고 아시아에 투자를 늘릴 계획이에요.",
+    "tags": [
+      "운영사",
+      "실적",
+      "투자"
+    ],
+    "url": "https://thenextweb.com/news/magnific-300m-arr-cuenca-outside-funding-chinese-models",
+    "source": "The Next Web",
+    "added": "2026-12-20",
+    "approx": true,
+    "dateNote": "2026년 11월"
+  },
+  {
+    "id": "2026-11-adobe-limits",
+    "date": "2026-11-11",
+    "site": "adobe",
+    "title": "어도비 스톡 제출 한도, 계정별로 계속 조정 중",
+    "summary": "주간 제출 한도와 심사 대기 한도가 계정마다 다르게 정해져요. 승인률, 판매 이력, 활동 기간이 기준이고, 주간 한도는 8일마다 초기화돼요. 하반기 들어 한도가 줄었다는 기여자 문의가 이어지고 있어요. 신규 계정은 적은 수량으로 시작해 피드백을 보며 늘리는 게 좋아요.",
+    "tags": [
+      "제출 한도",
+      "운영"
+    ],
+    "url": "https://community.adobe.com/questions-38/when-uploading-limit-reset-and-which-stage-we-dont-face-any-limit-issue-1655377",
+    "source": "Adobe 커뮤니티",
+    "added": "2026-12-20",
+    "impact": "high"
+  },
+  {
+    "id": "2026-10-28-shutter-oringer",
+    "date": "2026-10-28",
+    "site": "shutter",
+    "impact": "mid",
+    "title": "셔터스톡 창업자 존 오린저 CEO 복귀",
+    "summary": "창업자 존 오린저가 CEO로 돌아오고, 엔바토 CEO 하이샴 아시가 사장 겸 COO가 됐어요. 전략 방향을 다시 검토한다며 3분기 실적 발표 콜도 취소했어요. 한 달여 뒤 기여자 로열티 개편이 발표됐어요.",
+    "tags": [
+      "기업"
+    ],
+    "url": "https://www.sec.gov/Archives/edgar/data/0001549346/000114036126041191/ef20084541_ex99-1.htm",
+    "source": "셔터스톡 공시",
+    "added": "2026-12-20"
+  },
+  {
+    "id": "2026-10-22-miri-connector-preview",
+    "date": "2026-10-22",
+    "site": "miri",
+    "impact": "mid",
+    "title": "미리캔버스 'AI 커넥터' 첫 공개 (오픈AI 행사)",
+    "summary": "미리캔버스가 '오픈AI 데브데이 익스체인지 서울'에서 챗GPT 안에서 디자인 초안을 만드는 AI 커넥터를 처음 선보였어요. AI가 대화 내용을 보고 디자이너가 만든 템플릿을 골라 초안을 만드는 방식이라, 템플릿이 AI 결과물의 재료가 된다는 점이 작가에게 중요한 변화예요.",
+    "tags": [
+      "AI",
+      "템플릿"
+    ],
+    "url": "https://zdnet.co.kr/view/?no=20261029111606",
+    "source": "지디넷코리아",
+    "added": "2026-12-20"
+  },
+  {
+    "id": "2026-10-21-industry-getty",
+    "date": "2026-10-21",
+    "site": "industry",
+    "impact": "mid",
+    "title": "게티이미지, 셔터스톡 합병 철회 후 채무 구조조정 절차",
+    "summary": "게티이미지는 영국 경쟁당국이 조건부로 승인했던 셔터스톡과의 합병을 7월에 철회했어요. 이어 10월 21일에는 채무 조정을 위한 사전 조율형 파산보호(챕터 11)를 신청했는데, 회사는 고객과 기여자에게는 영향이 없다고 밝혔어요. 대형 스톡 기업들도 AI 시대에 사업 구조를 다시 짜고 있다는 신호예요.",
+    "tags": [
+      "업계",
+      "기업"
+    ],
+    "url": "https://martech.zone/content-marketing-budgets/amp/",
+    "source": "Martech Zone · 영국 CMA",
+    "added": "2026-12-20"
+  },
+  {
+    "id": "2026-10-12-taratps-frankfurt",
+    "date": "2026-10-12",
+    "site": "tooldi",
+    "org": "타라티피에스",
+    "impact": "low",
+    "title": "타라티피에스, 프랑크푸르트 도서전 단독 부스 참가",
+    "summary": "타라티피에스가 프랑크푸르트 국제도서전에 단독 부스를 내고, 한국 파주와 미국 시카고 공장을 묶은 동시 생산 체계를 소개했어요. 인쇄 회사가 툴디를 운영하는 만큼, 툴디는 앞으로도 디자인에서 실물 인쇄로 이어지는 쪽을 강화할 가능성이 커요.",
+    "tags": [
+      "운영사",
+      "인쇄",
+      "해외"
+    ],
+    "url": "https://www.taratps.com/company/announcement/frankfurt-book-fair-2026",
+    "source": "타라티피에스 공지",
+    "added": "2026-12-20"
+  },
+  {
+    "id": "2026-10-freepik-contributor-rename",
+    "date": "2026-10-07",
+    "site": "freepik",
+    "impact": "mid",
+    "approx": true,
+    "dateNote": "10월 확인",
+    "title": "매그니픽(구 프리픽) 기여자 사이트도 'Magnific Contributor'로 이름 변경",
+    "summary": "리브랜딩 뒤 매그니픽(구 프리픽) 기여자 사이트 주소가 contributor.magnific.com으로 넘어가고 앱 이름도 Magnific으로 바뀌었어요. 공식 안내에 따르면 기존 계약, 서약서, 모델 릴리스, 세금 서류, 페이오니어 연결은 모두 그대로 유효하고 업로드 규칙도 바뀌지 않았어요. 다시 가입하거나 서류를 낼 필요는 없어요.",
+    "tags": [
+      "계정",
+      "리브랜딩"
+    ],
+    "url": "https://autokeyworder.com/blog/freepik-contributor-guide/",
+    "source": "AutoKeyWorder (공식 도움말 인용)",
+    "added": "2026-12-20"
+  },
+  {
+    "id": "2026-09-29-canva-monotype",
+    "date": "2026-09-29",
+    "site": "canva",
+    "impact": "mid",
+    "title": "모노타입, 캔바에 폰트 1,000종 이상 추가",
+    "summary": "글꼴 회사 모노타입의 폰트 1,000여 종이 캔바에 들어왔어요. 템플릿에 쓸 수 있는 글꼴 선택지가 넓어진 만큼, 기여 가이드라인에서 사용 가능한 폰트인지 확인하고 활용해 보세요.",
+    "tags": [
+      "폰트",
+      "템플릿"
+    ],
+    "url": "https://ditoday.com/모노타입-캔바에-폰트-1000종-이상-추가/",
+    "source": "디지털인사이트",
+    "added": "2026-12-20"
+  },
+  {
+    "id": "2026-09-22-canva-affinity",
+    "date": "2026-09-22",
+    "site": "canva",
+    "impact": "low",
+    "title": "캔바, 전문가용 디자인 툴 '어피니티' 대폭 업데이트",
+    "summary": "캔바가 인수한 전문가용 디자인 툴 어피니티를 크게 업데이트하며 어도비를 겨냥했어요. 일러스트·편집 작업을 어피니티에서 하고 캔바로 가져오는 작가에게 도움이 되는 소식이에요.",
+    "tags": [
+      "툴",
+      "업데이트"
+    ],
+    "url": "https://ditoday.com/캔바-어피니티-대폭-업데이트-어도비-겨냥/",
+    "source": "디지털인사이트",
+    "added": "2026-12-20"
+  },
+  {
+    "id": "2026-09-17-adobe-firefly",
+    "date": "2026-09-17",
+    "site": "adobe",
+    "title": "어도비 Firefly 기여자 보너스 지급",
+    "summary": "Firefly 학습에 쓰인 콘텐츠를 가진 기여자에게 보너스가 지급됐어요. 보너스를 받은 기여자는 3개월 동안 최소 출금액이 25달러에서 1달러로 낮아져요.",
+    "tags": [
+      "수익",
+      "AI"
+    ],
+    "url": "https://helpx.adobe.com/ee/stock/contributor/help/firefly-faq-for-adobe-stock-contributors.html",
+    "source": "Adobe 도움말",
+    "added": "2026-12-20",
+    "impact": "mid"
+  },
+  {
+    "id": "2026-09-11-tooldi-ai",
+    "date": "2026-09-11",
+    "site": "tooldi",
+    "title": "툴디, 대화형 '툴디 AI' 중심으로 전면 개편",
+    "summary": "말로 원하는 디자인을 설명하면 AI가 용도와 분위기를 되물어 시안을 만들어 주는 방식으로 바뀌었어요. 개편에 맞춰 크리에이터 노출 방식과 리워드 지급 기준을 담은 운영정책도 함께 개정됐어요. 크리에이터 메뉴와 크리에이터 센터도 하나로 합쳐졌어요.",
+    "tags": [
+      "AI",
+      "정책 변경",
+      "리워드"
+    ],
+    "url": "https://v.daum.net/v/9R7jSJqFZV",
+    "source": "머니투데이",
+    "added": "2026-12-20",
+    "impact": "high"
+  },
+  {
+    "id": "2026-09-11-crowdpic-quality",
+    "date": "2026-09-11",
+    "site": "crowdpic",
+    "impact": "high",
+    "title": "크라우드픽, 업로드 품질 기준 상향·휴면 작가 이미지 재심사",
+    "summary": "크라우드픽이 업로드 품질 기준을 높이고, 휴면 계정에 방치된 채 한 번도 팔리지 않은 이미지는 재심사해 삭제할 수 있다고 알렸어요. 전체 퀄리티와 브랜드 이미지를 높이려는 조치래요. 오래 쉬던 계정이 있다면 포트폴리오를 점검해 보세요.",
+    "tags": [
+      "정책",
+      "심사"
+    ],
+    "url": "https://www.crowdpic.net/guide/notice",
+    "source": "크라우드픽 공지",
+    "added": "2026-12-20",
+    "urlList": true
+  },
+  {
+    "id": "2026-09-08-tooldi-creator-policy",
+    "date": "2026-09-08",
+    "site": "tooldi",
+    "impact": "high",
+    "title": "툴디 크리에이터 운영정책 개정 시행 (노출·리워드 기준)",
+    "summary": "툴디가 전면 개편에 맞춰 템플릿 노출 방식과 리워드 지급 기준을 담은 크리에이터 운영정책을 바꿔 시행했어요. 툴디 AI는 크리에이터 콘텐츠를 바탕으로 결과물을 만들고, 그 사용량과 판매량은 원본 크리에이터에게 귀속된다고 밝혔어요. 툴디에서 활동한다면 바뀐 정책 원문을 꼭 확인해 보세요.",
+    "tags": [
+      "정책",
+      "수익",
+      "AI"
+    ],
+    "url": "https://www.tooldi.com/social/article/99",
+    "source": "툴디 공식 블로그 · 머니투데이",
+    "added": "2026-12-20"
+  },
+  {
+    "id": "2026-09-03-adobe-new-ceo",
+    "date": "2026-09-03",
+    "site": "adobe",
+    "org": "어도비",
+    "impact": "mid",
+    "title": "어도비 새 CEO에 아닐 차크라바티, 크리에이티브 사업 책임자는 퇴사",
+    "summary": "어도비가 기업용 마케팅 소프트웨어 부문을 이끌던 아닐 차크라바티를 12월 1일부터 CEO로 정했어요. 크리에이티브 사업을 맡았던 데이비드 와드와니는 회사를 떠나기로 했어요. 어도비의 무게중심이 기업용 쪽으로 옮겨 갈 수 있다는 해석이 나와요.",
+    "tags": [
+      "운영사",
+      "기업"
+    ],
+    "url": "https://news.bgov.com/tech-and-telecom-law/adobe-names-chakravarthy-ceo-while-other-contender-departs-1",
+    "source": "Bloomberg Government",
+    "added": "2026-12-20"
+  },
+  {
+    "id": "2026-09-02-google-pics",
+    "date": "2026-09-02",
+    "site": "industry",
+    "impact": "low",
+    "title": "구글, 디자인 툴 '구글 픽스' 출시",
+    "summary": "구글이 디자인 툴 구글 픽스를 내놔 캔바와 경쟁 구도를 만들었어요. 템플릿 기반 디자인 툴 시장에 큰 회사가 들어온 소식이에요.",
+    "tags": [
+      "경쟁",
+      "디자인 툴"
+    ],
+    "url": "https://ditoday.com/구글-디자인-툴-구글-픽스-출시-캔바-대항마-될까/",
+    "source": "디지털인사이트",
+    "added": "2026-12-20"
+  },
+  {
+    "id": "2026-09-01-alamy",
+    "date": "2026-09-01",
+    "site": "industry",
+    "impact": "mid",
+    "title": "알라미, 작가 수수료 구조 변경",
+    "summary": "스톡 에이전시 알라미가 연 매출 250달러 미만 작가용 브론즈 등급을 새로 만들고, 최소 지급액을 50달러에서 75달러로 올렸어요. 셔터스톡·디파짓포토 이전에 나온 수익 구조 조정 사례예요.",
+    "tags": [
+      "수익",
+      "정책"
+    ],
+    "url": "https://www.alamy.com/blog/building-a-stronger-alamy-for-the-future",
+    "source": "Alamy 블로그",
+    "added": "2026-12-20"
+  },
+  {
+    "id": "2026-08-04-bizhows-pod",
+    "date": "2026-08-04",
+    "site": "miri",
+    "org": "미리디",
+    "impact": "low",
+    "title": "미리디 비즈하우스, 360도 전면 디자인 티셔츠 주문 제작 출시",
+    "summary": "비즈하우스가 티셔츠 전체 면에 디자인을 넣을 수 있는 주문 제작 서비스를 내놨어요. 단체복 시장까지 넓힐 계획이라, 의류·굿즈용 템플릿 수요가 늘 수 있어요.",
+    "tags": [
+      "운영사",
+      "인쇄",
+      "굿즈"
+    ],
+    "url": "https://zdnet.co.kr/view/?no=20260804101942",
+    "source": "지디넷코리아",
+    "added": "2026-12-20"
+  },
+  {
+    "id": "2026-07-23-shutter-unlimited",
+    "date": "2026-07-23",
+    "site": "shutter",
+    "impact": "low",
+    "title": "셔터스톡 무제한 다운로드 구독, 전 세계로 확대",
+    "summary": "셔터스톡이 엄선 컬렉션과 AI 도구를 묶은 무제한 다운로드 구독(Unlimited Images·Unlimited Plus)을 더 많은 나라에 열었어요.",
+    "tags": [
+      "구매자",
+      "요금제"
+    ],
+    "url": "https://investor.shutterstock.com/node/14801/pdf",
+    "source": "셔터스톡 IR",
+    "added": "2026-12-20"
+  },
+  {
+    "id": "2026-07-22-tooldi-aipolicy",
+    "date": "2026-07-22",
+    "site": "tooldi",
+    "title": "툴디 AI 콘텐츠 운영 정책 시행",
+    "summary": "생성형 AI 콘텐츠 운영 정책이 7월 22일부터 시행됐어요. 사람의 얼굴·신체·음성을 합성한 콘텐츠에 대한 준수 사항과 위반 시 조치가 담겨 있어요. AI로 만든 요소를 올릴 때 꼭 확인하세요.",
+    "tags": [
+      "AI",
+      "정책"
+    ],
+    "url": "https://dty6rw67qdcpv.cloudfront.net/ai-policy/",
+    "source": "툴디 정책 페이지",
+    "added": "2026-12-20",
+    "impact": "mid"
+  },
+  {
+    "id": "2026-07-15-canva-code2",
+    "date": "2026-07-15",
+    "site": "canva",
+    "impact": "low",
+    "title": "캔바 코드 2.0 출시",
+    "summary": "말로 설명하면 웹페이지나 위젯을 만들어 주는 '캔바 코드'가 2.0으로 업데이트돼, 바이브 코딩 결과물을 디자인처럼 직접 편집할 수 있게 됐어요.",
+    "tags": [
+      "AI",
+      "신기능"
+    ],
+    "url": "https://ditoday.com/캔바-코드-2-0-출시-바이브-코딩에-시각적-디자인-편집/",
+    "source": "디지털인사이트",
+    "added": "2026-12-20"
+  },
+  {
+    "id": "2026-07-13-shutter-ceo",
+    "date": "2026-07-13",
+    "site": "shutter",
+    "impact": "low",
+    "title": "셔터스톡 CEO 사임, 임시 CEO 체제로",
+    "summary": "폴 헤네시 CEO가 물러나고 CFO 릭 파월이 임시 CEO를 맡았어요.",
+    "tags": [
+      "기업"
+    ],
+    "url": "https://investor.shutterstock.com/node/5816",
+    "source": "셔터스톡 IR",
+    "added": "2026-12-20"
+  },
+  {
+    "id": "2026-07-01-crowdpic-keycut",
+    "date": "2026-07-01",
+    "site": "crowdpic",
+    "title": "크라우드픽, 키컷스톡 API 연동 판매 종료",
+    "summary": "크라우드픽 이미지를 키컷스톡에 API로 연동해 판매하던 채널이 종료됐어요. 크라우드픽 일반 판매 수수료(50%)와 공모전 수수료(0%) 정책은 공지 기준으로 유지되고 있어요.",
+    "tags": [
+      "판매 채널",
+      "정책 변경"
+    ],
+    "url": "https://www.crowdpic.net/guide/notice",
+    "source": "크라우드픽 공지사항",
+    "added": "2026-12-20",
+    "impact": "high",
+    "urlList": true
+  },
+  {
+    "id": "2026-06-21-getty-openai",
+    "date": "2026-06-21",
+    "site": "industry",
+    "impact": "mid",
+    "title": "게티이미지, 오픈AI와 챗GPT 이미지 노출 계약",
+    "summary": "게티이미지가 오픈AI와 여러 해 계약을 맺어, 라이선스 이미지가 챗GPT 검색에 보이게 됐어요. 발표 뒤 주가가 한때 크게 뛰었어요. 스톡 회사들이 AI 회사와 손잡는 흐름이 이어지고 있어요.",
+    "tags": [
+      "AI",
+      "제휴"
+    ],
+    "url": "https://newsroom.gettyimages.com/en/getty-images/getty-images-announces-display-partnership-with-openai",
+    "source": "게티이미지 뉴스룸",
+    "added": "2026-12-20"
+  },
+  {
+    "id": "2026-06-adobe-guide",
+    "date": "2026-06-11",
+    "site": "adobe",
+    "impact": "low",
+    "title": "어도비 스톡 기여자 가이드 개편",
+    "summary": "어도비가 기여자 사용자 가이드를 새로 정리했어요. 계정 관리 쪽이 크게 늘어, 여러 계정 예외 신청, 지식재산권 침해·제3자 클레임 안내 등이 따로 정리됐어요.",
+    "tags": [
+      "가이드",
+      "정책"
+    ],
+    "url": "https://community.adobe.com/questions-38/ann-updated-user-guide-june-2026-1627756",
+    "source": "Adobe 커뮤니티",
+    "added": "2026-12-20"
+  },
+  {
+    "id": "2026-06-11-shutter-platform",
+    "date": "2026-06-11",
+    "site": "shutter",
+    "impact": "mid",
+    "title": "셔터스톡, 'AI를 품은 크리에이티브 플랫폼'으로 개편",
+    "summary": "셔터스톡이 콘텐츠 라이브러리를 AI 편집 기능이 들어간 크리에이티브 플랫폼으로 바꾼다고 발표했어요. 구매자가 실제 작가의 콘텐츠를 찾아 AI로 고쳐 쓰는 구조이고, 이때도 기여자는 계속 로열티를 받는다고 밝혔어요.",
+    "tags": [
+      "AI",
+      "플랫폼"
+    ],
+    "url": "https://investor.shutterstock.com/node/14701",
+    "source": "셔터스톡 IR",
+    "added": "2026-12-20"
+  },
+  {
+    "id": "2026-06-04-canva-korea-event",
+    "date": "2026-06-04",
+    "site": "canva",
+    "impact": "low",
+    "title": "캔바, 국내 첫 행사 열고 AI 활용 사례 공유",
+    "summary": "캔바가 한국에서 처음으로 공식 행사를 열고 국내 기업과 이용자의 AI 활용 사례를 소개했어요. 한국 시장에 공을 들이고 있다는 신호라, 한국어 템플릿 수요에도 긍정적인 소식이에요.",
+    "tags": [
+      "행사",
+      "한국"
+    ],
+    "url": "https://ditoday.com/요즘-업무-어떻게-바뀌고-있나-캔바-국내-ai-활용-혁신/",
+    "source": "디지털인사이트",
+    "added": "2026-12-20"
+  },
+  {
+    "id": "2026-05-26-freepik-challenges",
+    "date": "2026-05-26",
+    "site": "freepik",
+    "impact": "low",
+    "title": "매그니픽(구 프리픽) 기여자 챌린지, 테마별로 꾸준히 열려요",
+    "summary": "상반기에 핸드메이드, 맥시멀리즘, 타이포그래피, 프로덕트 유니버스 등 테마 챌린지가 이어졌고 5월 말 프로덕트 유니버스 수상작이 발표됐어요. 챌린지는 지정 태그를 달아 업로드하는 방식이고, 일부 챌린지는 AI 생성 콘텐츠를 제외하니 조건을 꼭 확인하세요.",
+    "tags": [
+      "챌린지",
+      "이벤트"
+    ],
+    "url": "https://contributor.magnific.com/blog/meet-the-winners-of-the-product-universe-challenge/",
+    "source": "매그니픽(구 프리픽) 기여자 블로그",
+    "added": "2026-12-20"
+  },
+  {
+    "id": "2026-04-28-freepik-magnific",
+    "date": "2026-04-28",
+    "site": "freepik",
+    "impact": "mid",
+    "title": "매그니픽(구 프리픽), 구매자용 사이트부터 'Magnific'으로 리브랜딩",
+    "summary": "구매자용 구독과 AI 도구가 magnific.com으로 먼저 옮겨 갔어요. 리브랜딩 당시 기여자 사이트는 이름과 조건이 그대로였고, 이후 기여자 사이트도 'Magnific Contributor'로 이름이 바뀌었어요.",
+    "tags": [
+      "플랫폼",
+      "AI"
+    ],
+    "url": "https://autokeyworder.com/blog/freepik-ai-image-generator-magnific",
+    "source": "AutoKeyworder · Tech.eu",
+    "added": "2026-12-20"
+  },
+  {
+    "id": "2026-04-28-magnific-arr",
+    "date": "2026-04-28",
+    "site": "freepik",
+    "org": "매그니픽(구 프리픽)",
+    "impact": "low",
+    "title": "매그니픽, 연 반복 매출 2억3천만 달러, 절반이 영상",
+    "summary": "매그니픽(구 프리픽)은 리브랜딩 당시 연 반복 매출 2억3천만 달러, 유료 구독자 100만 명을 밝혔어요. 매출의 절반가량이 AI 영상 생성에서 나와요. 회사 무게중심이 스톡 판매에서 AI 생성으로 옮겨 갔다는 뜻이에요.",
+    "tags": [
+      "운영사",
+      "실적",
+      "AI"
+    ],
+    "url": "https://dc.fortune.com/2026/04/28/freepik-magnific-joaquin-cuenca-abela-230-million-arr-video-generation-ai-pivot/",
+    "source": "Fortune",
+    "added": "2026-12-20"
+  },
+  {
+    "id": "2026-04-23-bizhows-b2b",
+    "date": "2026-04-23",
+    "site": "miri",
+    "org": "미리디",
+    "impact": "low",
+    "title": "미리디 비즈하우스, 기업 전용관 오픈",
+    "summary": "미리디의 인쇄 커머스 비즈하우스가 세일즈 키트, 행사, 임직원 굿즈로 나눈 기업 전용관을 열었어요. 미리캔버스 디자인이 인쇄물과 굿즈로 이어지는 B2B 수요가 커지고 있어요.",
+    "tags": [
+      "운영사",
+      "인쇄",
+      "B2B"
+    ],
+    "url": "https://zdnet.co.kr/view/?no=20260423152314",
+    "source": "지디넷코리아",
+    "added": "2026-12-20"
+  },
+  {
+    "id": "2026-04-ipo-2027",
+    "date": "2026-04-20",
+    "site": "canva",
+    "impact": "low",
+    "dateNote": "4월 보도",
+    "title": "캔바, 기업공개(IPO) 2027년 이후로",
+    "summary": "캔바 공동창업자 클리프 오브레히트는 IPO 준비는 끝났지만 AI 중심으로 바뀐 사업 모델이 자리 잡은 뒤 상장하겠다며 올해는 상장하지 않는다고 밝혔어요. 캔바는 2026년 들어 15주 만에 스타트업 5곳을 인수했어요.",
+    "tags": [
+      "기업",
+      "IPO"
+    ],
+    "url": "https://startupdaily.net/topic/business/patient-capital-canva-delays-ipo-to-2027-amid-ai-pivot/",
+    "source": "Startup Daily",
+    "added": "2026-12-20"
+  },
+  {
+    "id": "2026-04-16-canva-ai2",
+    "date": "2026-04-16",
+    "site": "canva",
+    "impact": "high",
+    "title": "캔바 크리에이트 2026: '캔바 AI 2.0' 발표",
+    "summary": "캔바가 연례 행사 캔바 크리에이트에서 회사 역사상 가장 큰 출시라며 캔바 AI 2.0을 공개했어요. 목표를 말하면 AI가 캔바의 여러 도구를 조합해 모든 형식의 결과물을 만들어 주는 방식이고, 오프라인 모드도 함께 발표됐어요. 템플릿을 골라 시작하던 방식에서 대화로 시작하는 방식으로 바뀌는 만큼, 템플릿 크리에이터에게는 AI가 참고하기 좋은 템플릿을 만드는 게 중요해졌어요.",
+    "tags": [
+      "AI",
+      "신기능",
+      "행사"
+    ],
+    "url": "https://canva.com/newsroom/news/canva-create-2026-ai",
+    "source": "캔바 뉴스룸 · SiliconANGLE",
+    "added": "2026-12-20"
+  },
+  {
+    "id": "2026-04-15-shutter-video-ai",
+    "date": "2026-04-15",
+    "site": "shutter",
+    "impact": "low",
+    "title": "셔터스톡, 상업용 AI 영상 생성기 출시",
+    "summary": "셔터스톡이 상업적으로 쓸 수 있는 AI 영상 생성기를 내놓으며 생성형 AI 상품을 넓혔어요.",
+    "tags": [
+      "AI",
+      "영상"
+    ],
+    "url": "https://investor.shutterstock.com/news-releases/news-release-details/shutterstock-expands-commercial-ready-genai-solutions-ai-video",
+    "source": "셔터스톡 IR",
+    "added": "2026-12-20"
+  },
+  {
+    "id": "2026-04-03-miridih-revenue",
+    "date": "2026-04-03",
+    "site": "miri",
+    "org": "미리디",
+    "impact": "mid",
+    "title": "미리디, 2025년 매출 942억 원으로 6년 연속 최대",
+    "summary": "미리캔버스 운영사 미리디의 2025년 매출이 942억 원으로 전년보다 21% 늘었어요. 미리캔버스 누적 가입자는 2,000만 명을 넘었고, 자체 AI 엔진 '미리클넷'과 해외 진출에 영업적자를 감수하며 투자하고 있어요. 앞으로 미리캔버스가 AI와 글로벌 쪽으로 더 빠르게 움직일 거라는 신호예요.",
+    "tags": [
+      "운영사",
+      "실적",
+      "AI"
+    ],
+    "url": "https://www.venturesquare.net/1073652/",
+    "source": "벤처스퀘어",
+    "added": "2026-12-20"
+  },
+  {
+    "id": "2026-03-23-adobe-cc-bonus",
+    "date": "2026-03-23",
+    "site": "adobe",
+    "impact": "mid",
+    "title": "어도비 스톡 기여자 보너스: Creative Cloud Pro 이용권",
+    "summary": "어도비가 2026년 기여자 보너스로 포토샵·일러스트레이터 등이 들어 있는 Creative Cloud Pro를 줬어요. 대상자는 3월 23일부터 기여자 포털 배너에서 코드를 확인할 수 있었어요.",
+    "tags": [
+      "보너스"
+    ],
+    "url": "https://helpx.adobe.com/lv/stock/contributor/help/royalty-details.html",
+    "source": "Adobe 도움말",
+    "added": "2026-12-20"
+  },
+  {
+    "id": "2026-03-12-adobe-ceo-exit",
+    "date": "2026-03-12",
+    "site": "adobe",
+    "org": "어도비",
+    "impact": "mid",
+    "title": "어도비 CEO 샨타누 나라옌, 퇴임 예고",
+    "summary": "어도비가 사상 최대 1분기 실적을 발표한 날, 18년간 회사를 이끈 나라옌 CEO가 물러나겠다고 밝혔어요. 같은 발표에서 Firefly 연간 반복 매출이 2억5천만 달러를 넘었다고 했어요.",
+    "tags": [
+      "운영사",
+      "기업",
+      "실적"
+    ],
+    "url": "https://cmswire.com/digital-experience/adobe-q1-fy26-ceo-exit-doj-settlement-and-13x-agentic-web-growth/",
+    "source": "CMSWire",
+    "added": "2026-12-20"
+  },
+  {
+    "id": "2026-02-envato-intake",
+    "date": "2026-02-26",
+    "site": "shutter",
+    "org": "셔터스톡(엔바토)",
+    "impact": "mid",
+    "title": "엔바토, 신규 작가 신청을 '선별 방식'으로 재개",
+    "summary": "엔바토가 잠시 막았던 신규 작가 신청을 2월 말부터 선별 방식으로 다시 열었어요. 카테고리 전략에 맞춰 골라 받는 방식이라, 템플릿 작가로 들어가려면 포트폴리오를 더 단단히 준비해야 해요.",
+    "tags": [
+      "운영사",
+      "작가 모집",
+      "정책"
+    ],
+    "url": "https://help.author.envato.com/hc/en-us/articles/53981083605913",
+    "source": "엔바토 작가 도움말",
+    "added": "2026-12-20",
+    "approx": true,
+    "dateNote": "2026년 2월 말"
+  },
+  {
+    "id": "2026-02-25-envato-pricing",
+    "date": "2026-02-25",
+    "site": "shutter",
+    "org": "셔터스톡(엔바토)",
+    "impact": "mid",
+    "title": "셔터스톡 자회사 엔바토, 새 구독 요금제 도입",
+    "summary": "셔터스톡이 소유한 엔바토가 AI 생성 한도를 늘린 상위 요금제를 새로 만들고 기본 요금제에는 한도를 뒀어요. 작가 수익을 나누는 방식은 그대로이고, 작가 콘텐츠가 AI 도구에 쓰이면 그때도 수익을 받는다고 밝혔어요.",
+    "tags": [
+      "운영사",
+      "요금제",
+      "AI"
+    ],
+    "url": "https://help.author.envato.com/hc/en-us/articles/54407097667993-Envato-Elements-subscription-pricing-tiers-and-author-revenue-share",
+    "source": "엔바토 작가 도움말",
+    "added": "2026-12-20"
+  },
+  {
+    "id": "2026-02-23-canva-acquisitions",
+    "date": "2026-02-23",
+    "site": "canva",
+    "impact": "low",
+    "title": "캔바, 모션 디자인 '캐벌리'·마케팅 AI '망고AI' 인수",
+    "summary": "캔바가 영국의 2D 애니메이션 툴 캐벌리와 미국 마케팅 AI 스타트업 망고AI를 인수했어요. 캔바에 모션 편집 기능이 강화될 예정이라, 움직이는 템플릿 수요도 더 커질 수 있어요.",
+    "tags": [
+      "인수",
+      "모션"
+    ],
+    "url": "https://www.techcrunch.com/2026/02/23/canva-acquires-startups-working-on-animation-and-marketing/",
+    "source": "TechCrunch",
+    "added": "2026-12-20"
+  },
+  {
+    "id": "2026-02-23-taratps-split",
+    "date": "2026-02-23",
+    "site": "tooldi",
+    "org": "타라티피에스",
+    "impact": "mid",
+    "title": "툴디 운영사 타라티피에스, 투자 부문 떼어내 '타라피앤오' 설립",
+    "summary": "타라티피에스가 임시주주총회에서 투자 부문을 인적분할해 새 회사 타라피앤오를 세우기로 했어요. 분할 기일은 3월 31일이에요. 툴디를 운영하는 회사의 구조가 바뀐 것이라 이후 툴디 사업 방향도 지켜볼 만해요.",
+    "tags": [
+      "운영사",
+      "기업",
+      "구조 개편"
+    ],
+    "url": "https://www.taratps.com/uncategorized/%EC%B0%BD%EB%A6%BD%EC%B4%9D%ED%9A%8C-%EB%B0%8F-%EB%B6%84%ED%95%A0%EB%B3%B4%EA%B3%A0%EC%97%90-%EA%B0%88%EC%9D%8C%ED%95%98%EB%8A%94-%EA%B3%B5%EA%B3%A0",
+    "source": "타라티피에스 공지",
+    "added": "2026-12-20"
+  },
+  {
+    "id": "2026-02-10-canva-chatgpt-brandkit",
+    "date": "2026-02-10",
+    "site": "canva",
+    "impact": "low",
+    "title": "챗GPT에 캔바 '브랜드 키트' 연동",
+    "summary": "챗GPT 안에서 캔바의 브랜드 키트(로고·색·글꼴)를 불러와 디자인을 만들 수 있게 됐어요. 캔바 밖의 AI 도구에서도 캔바 디자인이 만들어지는 흐름이 시작된 소식이에요.",
+    "tags": [
+      "AI",
+      "연동"
+    ],
+    "url": "https://ditoday.com/챗gpt에서-캔바-브랜드-키트-사용한다/",
+    "source": "디지털인사이트",
+    "added": "2026-12-20"
+  },
+  {
+    "id": "2026-02-tooldi-ai-edit",
+    "date": "2026-02-02",
+    "site": "tooldi",
+    "impact": "low",
+    "title": "툴디, 나노바나나 기반 AI 이미지 편집 기능 출시",
+    "summary": "툴디가 구글 제미나이 이미지 모델을 적용한 AI 편집 기능(이미지 확장, 글자 지우기, 지우개, 화질 개선)을 에디터에 넣었어요. 작가가 템플릿용 이미지를 손볼 때도 쓸 수 있어요.",
+    "tags": [
+      "AI",
+      "신기능"
+    ],
+    "url": "https://www.tooldi.com/social/article/87",
+    "source": "툴디 공식 블로그",
+    "added": "2026-12-20",
+    "approx": true,
+    "dateNote": "2026년 초"
+  },
+  {
+    "id": "2026-01-freepik-business",
+    "date": "2026-01-20",
+    "site": "freepik",
+    "impact": "low",
+    "title": "매그니픽(구 프리픽), 소규모 팀용 'Business' 요금제 출시",
+    "summary": "매그니픽이 소규모 팀을 위한 Business 요금제를 내놨고, 6주 만에 2,000건 넘게 구독됐어요. 구매자층이 기업 팀으로 넓어지는 흐름이에요.",
+    "tags": [
+      "구매자",
+      "요금제"
+    ],
+    "url": "https://tech.eu/2026/04/28/freepik-rebrands-as-magnific-unifying-its-ai-creative-stack-as-enterprise-and-no-collar-growth-accelerates/",
+    "source": "Tech.eu",
+    "added": "2026-12-20",
+    "approx": true,
+    "dateNote": "2026년 1월"
+  },
+  {
+    "id": "2026-01-16-eyeem-close",
+    "date": "2026-01-16",
+    "site": "industry",
+    "impact": "mid",
+    "title": "스톡 마켓 EyeEm, 서비스 종료",
+    "summary": "사진 커뮤니티 겸 스톡 마켓 EyeEm이 문을 닫았어요. 계약이 끝나면서 작가 콘텐츠도 더는 판매되지 않아요. 한 플랫폼에만 기대면 위험하다는 사례예요.",
+    "tags": [
+      "플랫폼",
+      "종료"
+    ],
+    "url": "https://petapixel.com/2025/12/11/eyeem-is-shutting-down/",
+    "source": "PetaPixel",
+    "added": "2026-12-20"
+  },
+  {
+    "id": "2026-01-14-canva-agreement",
+    "date": "2026-01-14",
+    "site": "canva",
+    "impact": "high",
+    "title": "캔바 기여자 계약 개정, '품질·참여 기준' 도입",
+    "summary": "2026년 1월 14일부터 새 기여자 계약과 품질·참여 기준이 시행됐어요. 심사 주기마다 이 기준을 연속으로 못 맞추면 제출이 제한되거나 프로그램에서 제외될 수 있고, AI 콘텐츠 규칙도 더 명확해졌어요. 캔바 크리에이터라면 기준 문서를 한 번 꼭 읽어 두세요.",
+    "tags": [
+      "정책 변경",
+      "품질 기준",
+      "AI"
+    ],
+    "url": "https://www.canva.com/help/updates-to-contributor-agreement-jan-2026/",
+    "source": "캔바 도움말",
+    "added": "2026-12-20"
+  },
+  {
+    "id": "2026-01-14-canva-trends",
+    "date": "2026-01-14",
+    "site": "canva",
+    "impact": "low",
+    "title": "캔바 2026 디자인 트렌드: '의도된 불완전성'",
+    "summary": "캔바가 발표한 2026 디자인 트렌드 보고서의 핵심은 AI로 디자인 수준이 평준화될수록 사람의 손맛과 개성이 차별점이 된다는 거예요. 크리에이터 설문에서 대다수가 AI를 필수 파트너로 여기면서도 창작의 주도권을 되찾겠다고 답했어요. 템플릿 주제와 스타일을 정할 때 참고하기 좋아요.",
+    "tags": [
+      "트렌드",
+      "디자인"
+    ],
+    "url": "https://www.hellot.net/mobile/article.html?no=109050",
+    "source": "헬로티",
+    "added": "2026-12-20"
+  },
+  {
+    "id": "2026-01-crowdpic-settlement",
+    "date": "2026-01-10",
+    "site": "crowdpic",
+    "impact": "mid",
+    "title": "크라우드픽 '공간/작업대' 공모전 마감 1월 14일로 단축",
+    "summary": "크라우드픽이 '공간/작업대' 공모전 마감을 1월 14일로 앞당겼어요. 수익금은 1월 15~20일 사이에 지급하고, 주최 측 요청으로 1월 10일부터는 새 참여자를 받지 않는다고 알렸어요. 계약서를 써야 수익금을 받을 수 있고 한 사람당 수익금은 500만 원을 넘을 수 없으니, 참여 중이라면 계약서부터 확인해 보세요.",
+    "tags": [
+      "공모전",
+      "정산"
+    ],
+    "url": "https://www.crowdpic.net/guide/notice",
+    "source": "크라우드픽 공지",
+    "added": "2026-12-20",
+    "urlList": true
+  }
+]
