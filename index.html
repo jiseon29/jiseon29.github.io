@@ -639,22 +639,6 @@ nav .links .nav-sns a:hover{background:var(--g);border-color:var(--g);color:#fff
 @media(max-width:720px){.nav-sns{display:none}}
 @media(max-width:520px){.creviews,.cstats{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:520px){.weeks,.acts,.chan{grid-template-columns:minmax(0,1fr)}.tl li{grid-template-columns:44px minmax(0,1fr);gap:4px 14px}.tl .d{padding-top:0;grid-column:2}.tl li>div:last-child{grid-column:2}.tl .n{grid-row:1/3}.tl h3{padding-top:0}.logo{width:100%}.reviews{grid-template-columns:minmax(0,1fr)}.badges img{width:58px}}
-
-/* 톡방 가로 배너 (12/26 백대표님 "톡방 메뉴 빼고 눈에 띄는 톡방 가로 긴 배너", 12/27 그린제이+말풍선 그림) */
-.talk-band{background:var(--mint);padding:52px max(5vw,16px) 0}
-.talk-band+.band{padding-top:clamp(28px,3.5vw,52px)}
-.talk{max-width:1180px;margin:0 auto;display:flex;align-items:center;gap:18px 26px;background:var(--g);color:#fff;border-radius:20px;padding:22px 26px 22px 20px;text-decoration:none;position:relative}
-.talk:hover .talk-go{transform:translate(2px,-2px)}
-.talk:hover .talk-char{animation-duration:1.2s}
-.talk-ic{flex:none;width:132px;height:56px;position:relative}
-.talk-char{position:absolute;left:0;bottom:-22px;width:132px;height:auto;transform-origin:50% 100%;animation:talkHi 3s var(--ease) infinite;filter:drop-shadow(2px 0 0 #fff) drop-shadow(-2px 0 0 #fff) drop-shadow(0 2px 0 #fff) drop-shadow(0 -2px 0 #fff) drop-shadow(0 6px 8px rgba(0,0,0,.18))}
-@keyframes talkHi{0%,100%{transform:translateY(0) rotate(0)}20%{transform:translateY(-6px) rotate(-3deg)}40%{transform:translateY(0) rotate(2deg)}60%{transform:translateY(-3px) rotate(-1deg)}80%{transform:translateY(0) rotate(0)}}
-.talk-t{font-size:clamp(19px,2vw,24px);font-weight:800;letter-spacing:-.02em;white-space:nowrap}
-.talk-d{flex:1;font-size:16px;line-height:1.5;color:#effaf4;word-break:keep-all}
-.talk-d b{color:#fff;font-weight:700}
-.talk-go{flex:none;display:inline-flex;align-items:center;gap:8px;background:var(--dk);color:#fff;border-radius:999px;padding:0 22px;min-height:46px;font-weight:700;transition:transform .15s}
-@media(max-width:900px){.talk{flex-wrap:wrap;padding:20px}.talk{padding-top:24px}.talk-ic{position:absolute;right:14px;top:-34px;width:92px;height:84px;order:5}.talk-char{width:92px;bottom:auto;top:0}.talk-t{flex:1;white-space:normal;padding-right:96px}.talk-d{flex-basis:100%;order:3}.talk-go{order:4;margin-left:auto}}
-@media (prefers-reduced-motion:reduce){.talk-char{animation:none}}
 </style>
 </head>
 <body>
@@ -679,15 +663,6 @@ nav .links .nav-sns a:hover{background:var(--g);border-color:var(--g);color:#fff
     </div>
   </div>
 </header>
-
-<section class="talk-band" aria-label="그린제이 Lab 톡방">
-  <a class="talk" href="https://open.kakao.com/o/gDpSA72i" target="_blank" rel="noopener">
-    <span class="talk-ic"><img class="talk-char" src="img/talk-greenj.png" alt="" width="132" height="121"></span>
-    <span class="talk-t">그린제이 Lab 톡방</span>
-    <span class="talk-d">디자이너(템플릿 작가)들이 함께 이야기 나누는 톡방이에요. <span style="white-space:nowrap">참여 코드 <b>20261226</b></span></span>
-    <span class="talk-go">참여하기 <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M4 10L10 4M5 4h5v5" stroke="#fff" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg></span>
-  </a>
-</section>
 
 <section class="band light" id="about">
   <div class="wrap about-card">
