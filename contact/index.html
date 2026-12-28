@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>문의하기 · 그린제이 백지선</title>
+<meta name="description" content="캔바 교육, 템플릿 제작 강의, 디자인 외주, 브랜드 협업 문의를 받고 있어요.">
+<link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@500;600;700;800&family=Noto+Sans+KR:wght@400;500;700;800&display=swap">
+<!--
+  문의 페이지예요. 접수는 구글 Apps Script 웹 앱으로 보내요.
+  - 접수 주소: 아래 script 의 ENDPOINT 한 줄만 바꾸면 돼요.
+  - 문의 유형을 바꾸면 Apps Script 의 TYPES 도 같이 바꿔야 해요.
+-->
+<style>
+:root{color-scheme:light;--g:#16b364;--g2:#0e8f4f;--gl:#7ee2ac;--dk:#0f1110;--ink:#121614;--soft:#5b6661;--line:#e3ece7;--mint:#effaf4;--field:#cfd8d3;--err:#c4412f}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:88px}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.7 "Be Vietnam Pro","Noto Sans KR",system-ui,sans-serif;overflow-x:clip;word-break:keep-all;min-height:100vh;display:flex;flex-direction:column}
+p{text-wrap:pretty;margin:0}
+h1,h2,h3{font-family:"Be Vietnam Pro","Noto Sans KR",sans-serif;letter-spacing:-.02em;line-height:1.2;margin:0}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto}
+.pad{padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 26px;border-radius:999px;font:inherit;font-weight:700;text-decoration:none;border:1px solid transparent;cursor:pointer;white-space:nowrap;transition:transform .15s}
+.btn.main{background:var(--g);color:#fff;box-shadow:0 10px 24px -10px rgba(22,179,100,.8)}
+.btn.ghost{background:#fff;color:var(--ink);border-color:var(--line)}
+.btn:hover{transform:translateY(-2px)}
+.btn[disabled]{opacity:.6;cursor:wait;transform:none}
+a:focus-visible,button:focus-visible{outline:3px solid var(--gl);outline-offset:2px}
+nav{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:6px 20px;padding:12px 0}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;margin-right:auto}
+.logo img{display:block;height:30px;width:auto}
+.logo span{font-weight:500;color:var(--soft);font-size:14px;line-height:1.2;padding-top:3px}
+nav .links{display:flex;gap:2px}
+nav .links a{text-decoration:none;font-size:15px;font-weight:500;padding:10px 12px;border-radius:8px}
+nav .links a:hover{background:var(--mint)}
+nav .links a[aria-current]{color:var(--g2);font-weight:700}
+main{flex:1;background:linear-gradient(var(--mint),#fff 560px);padding-block:clamp(48px,6vw,88px) clamp(64px,8vw,112px)}
+.grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1fr);grid-template-areas:"head form" "side form";grid-template-rows:auto 1fr;column-gap:clamp(32px,5.5vw,80px);align-items:start}
+.head{grid-area:head}
+.side{grid-area:side;position:sticky;top:96px;margin-top:44px}
+.panel{grid-area:form}
+.eyebrow{font-size:14px;font-weight:700;letter-spacing:.08em;color:var(--g2)}
+h1{font-size:clamp(34px,4.4vw,48px);font-weight:800;margin-top:12px}
+.intro{margin-top:18px;color:var(--soft);font-size:clamp(15.5px,1.5vw,17px);max-width:24em}
+/* 보내기 전에 */
+.side h2{font-size:20px;font-weight:800;padding-bottom:16px;border-bottom:2px solid var(--ink)}
+.guide{margin:0}
+.guide div{padding:18px 0;border-bottom:1px solid var(--line)}
+.guide dt{font-weight:700;font-size:16px}
+.guide dd{margin:6px 0 0;color:var(--soft);font-size:15px;line-height:1.6}
+.other{margin-top:28px}
+.other h3{font-size:15px;font-weight:700;color:var(--g2)}
+.other ul{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:10px}
+.other a{display:flex;align-items:center;gap:12px;min-height:52px;padding:0 16px;border:1px solid var(--line);border-radius:14px;background:#fff;text-decoration:none;font-weight:600;font-size:15px}
+.other a:hover{border-color:var(--g);color:var(--g2)}
+.other svg{width:20px;height:20px;flex:none;color:var(--g2)}
+.other a span{margin-left:auto;color:var(--soft);font-weight:500;font-size:14px}
+/* 문의 폼 */
+.panel{background:#fff;border:1px solid var(--line);border-radius:22px;padding:clamp(22px,3vw,36px);box-shadow:0 24px 60px -30px rgba(14,80,48,.35)}
+form{display:grid;gap:24px}
+fieldset{border:0;margin:0;padding:0}
+legend,.lb{display:flex;align-items:center;gap:8px;padding:0;margin-bottom:10px;font-weight:700;font-size:15.5px}
+.req,.opt{font-size:12.5px;font-weight:700;padding:1px 8px;border-radius:999px}
+.req{color:var(--g2);background:var(--mint);border:1px solid #cfeedd}
+.opt{color:#6f7b75;background:#f4f6f5;border:1px solid #e6ebe8;font-weight:500}
+.types{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.type{position:relative;display:flex;align-items:center;gap:10px;min-height:56px;padding:0 16px;border:1px solid var(--field);border-radius:14px;font-weight:600;cursor:pointer;transition:border-color .15s,background .15s}
+.type input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.type i{flex:none;width:20px;height:20px;border-radius:50%;border:1.5px solid #9aa7a1;background:#fff}
+.type:hover{border-color:var(--g)}
+.type:has(input:checked){border-color:var(--g);background:var(--mint);color:var(--g2);box-shadow:inset 0 0 0 1px var(--g)}
+.type:has(input:checked) i{border-color:var(--g);background:var(--g) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4.5 8.3l2.3 2.2 4.7-5' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/100% no-repeat}
+.type:has(input:focus-visible){outline:3px solid var(--gl);outline-offset:2px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 16px}
+.f input,.f textarea{display:block;width:100%;min-height:52px;padding:0 16px;border:1px solid var(--field);border-radius:12px;background:#fff;color:var(--ink);font:inherit;font-size:16px;transition:border-color .15s,box-shadow .15s}
+.f textarea{min-height:168px;padding:14px 16px;line-height:1.65;resize:vertical}
+.f input::placeholder,.f textarea::placeholder{color:#98a39e}
+.f input:hover,.f textarea:hover{border-color:#9aa7a1}
+.f input:focus,.f textarea:focus{outline:0;border-color:var(--g);box-shadow:0 0 0 4px rgba(22,179,100,.18)}
+.f [aria-invalid="true"],.types[aria-invalid="true"] .type{border-color:var(--err)}
+.err{margin-top:8px;font-size:14px;color:var(--err);font-weight:500}
+.cnt{margin-top:8px;margin-left:auto;font-size:13.5px;color:var(--soft);text-align:right;white-space:nowrap}
+.row-msg{display:flex;justify-content:space-between;gap:12px}
+.row-msg .err{flex:1}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.agree{padding-top:22px;border-top:1px solid var(--line)}
+.check{position:relative;display:flex;align-items:flex-start;gap:12px;font-weight:600;cursor:pointer}
+.check input{position:absolute;opacity:0;width:24px;height:24px;margin:0;cursor:pointer}
+.check i{flex:none;width:24px;height:24px;margin-top:2px;border-radius:7px;border:1.5px solid #9aa7a1;background:#fff}
+.check input:checked+i{border-color:var(--g);background:var(--g) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.3l2.6 2.5 5.4-5.6' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/100% no-repeat}
+.check input:focus-visible+i{outline:3px solid var(--gl);outline-offset:2px}
+.check[aria-invalid="true"] i{border-color:var(--err)}
+.check .req{margin-left:6px;vertical-align:1px}
+.agree h3{font-size:15.5px;font-weight:700;margin-bottom:10px}
+.fine{list-style:none;margin:0 0 18px;padding:16px 18px;border-radius:14px;background:#f6f9f7;font-size:13.5px;line-height:1.65;color:var(--soft);display:grid;gap:4px}
+.fine b{color:#3d4743;font-weight:700;margin-right:6px}
+.send{display:grid;gap:12px}
+.send .btn{width:100%;min-height:56px;font-size:17px}
+.fail{padding:14px 16px;border-radius:12px;background:#fdf1ee;color:#8f2c1d;font-size:14.5px;line-height:1.6}
+.fail a{font-weight:700}
+/* 접수 완료 */
+.done{text-align:center;padding-block:clamp(28px,5vw,64px)}
+.done .ok{width:72px;height:72px;margin:0 auto;border-radius:50%;background:var(--mint);border:1px solid #cfeedd;display:grid;place-items:center;color:var(--g)}
+.done .ok svg{width:36px;height:36px}
+.done h2{font-size:clamp(24px,2.8vw,30px);font-weight:800;margin-top:22px}
+.done p{margin-top:12px;color:var(--soft);font-size:16.5px}
+.done .btn{margin-top:28px}
+footer{background:var(--dk);color:#8a9690;padding-block:28px;font-size:13.5px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+footer a{color:#c3cdc8;text-decoration:none}
+footer a:hover{color:var(--gl)}
+[hidden]{display:none!important}
+@media(max-width:900px){
+  .grid{grid-template-columns:minmax(0,1fr);grid-template-areas:"head" "form" "side";grid-template-rows:auto}
+  .panel{margin-top:32px}
+  .side{position:static;margin-top:48px}
+  .intro{max-width:none}
+}
+@media(max-width:520px){
+  .two{grid-template-columns:minmax(0,1fr)}
+  .type{padding:0 12px;gap:8px;font-size:15px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<nav aria-label="주요 메뉴" class="pad"><div class="wrap">
+  <a class="logo" href="../"><img src="../img/logo.svg" alt="greenj 그린제이" width="111" height="30"><span>백지선</span></a>
+  <div class="links"><a href="../">홈</a><a href="../resources/">자료실</a><a href="./" aria-current="page">문의하기</a></div>
+</div></nav>
+
+<main class="pad"><div class="wrap grid">
+  <header class="head">
+    <div class="eyebrow">CONTACT</div>
+    <h1>문의하기</h1>
+    <p class="intro">캔바 교육, 템플릿 제작 강의, 디자인 외주, 브랜드 협업 문의를 받고 있어요. 가장 가까운 항목을 고르고 내용을 적어 주세요.</p>
+  </header>
+
+  <section class="panel" aria-label="문의 작성">
+    <form id="form" novalidate>
+      <fieldset>
+        <legend>어떤 문의인가요? <span class="req">필수</span></legend>
+        <div class="types" id="types" role="radiogroup" aria-describedby="e-type">
+          <label class="type"><input type="radio" name="type" value="강의·교육"><i aria-hidden="true"></i>강의·교육</label>
+          <label class="type"><input type="radio" name="type" value="디자인 외주"><i aria-hidden="true"></i>디자인 외주</label>
+          <label class="type"><input type="radio" name="type" value="브랜드 협업"><i aria-hidden="true"></i>브랜드 협업</label>
+          <label class="type"><input type="radio" name="type" value="기타 문의"><i aria-hidden="true"></i>기타 문의</label>
+        </div>
+        <p class="err" id="e-type" role="alert" hidden></p>
+      </fieldset>
+
+      <div class="two">
+        <div class="f">
+          <label class="lb" for="name">이름 <span class="req">필수</span></label>
+          <input id="name" name="name" type="text" autocomplete="name" maxlength="60" aria-describedby="e-name">
+          <p class="err" id="e-name" role="alert" hidden></p>
+        </div>
+        <div class="f">
+          <label class="lb" for="email">이메일 <span class="req">필수</span></label>
+          <input id="email" name="email" type="email" inputmode="email" autocomplete="email" maxlength="120" placeholder="답장 받을 주소" aria-describedby="e-email">
+          <p class="err" id="e-email" role="alert" hidden></p>
+        </div>
+        <div class="f">
+          <label class="lb" for="phone">연락처 <span class="opt">선택</span></label>
+          <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="40">
+        </div>
+        <div class="f">
+          <label class="lb" for="organization">기관·회사명 <span class="opt">선택</span></label>
+          <input id="organization" name="organization" type="text" autocomplete="organization" maxlength="100">
+        </div>
+      </div>
+
+      <div class="f">
+        <label class="lb" for="schedule">희망 일정 <span class="opt">선택</span></label>
+        <input id="schedule" name="schedule" type="text" maxlength="120" placeholder="예: 3월 둘째 주 평일 오후">
+      </div>
+
+      <div class="f">
+        <label class="lb" for="message">문의 내용 <span class="req">필수</span></label>
+        <textarea id="message" name="message" maxlength="3000" placeholder="대상, 인원, 장소, 예산처럼 정해진 것이 있으면 함께 적어 주세요." aria-describedby="e-message c-message"></textarea>
+        <div class="row-msg"><p class="err" id="e-message" role="alert" hidden></p><p class="cnt" id="c-message">0 / 3,000자</p></div>
+      </div>
+
+      <div class="hp" aria-hidden="true"><label for="website">이 칸은 비워 두세요</label><input id="website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+
+      <div class="agree">
+        <h3 id="privacy-t">개인정보 수집·이용 안내</h3>
+        <ul class="fine" id="privacy" aria-labelledby="privacy-t">
+          <li><b>수집 항목</b>이름, 이메일, 문의 유형과 내용 (선택: 연락처, 기관·회사명, 희망 일정)</li>
+          <li><b>이용 목적</b>문의 확인과 답변</li>
+          <li><b>보관 기간</b>답변을 마친 날부터 1년, 이후 삭제</li>
+          <li><b>보관 위치</b>Google 스프레드시트와 Gmail에 저장되며, 해외 서버에 보관될 수 있어요.</li>
+          <li>동의하지 않으실 수 있지만, 그러면 문의를 접수할 수 없어요.</li>
+        </ul>
+        <label class="check" id="agree-lb"><input type="checkbox" id="consent" name="consent" value="동의" aria-describedby="privacy e-consent"><i aria-hidden="true"></i><span>위 내용을 확인했고, 개인정보 수집·이용에 동의해요. <span class="req">필수</span></span></label>
+        <p class="err" id="e-consent" role="alert" hidden></p>
+      </div>
+
+      <div class="send">
+        <button class="btn main" id="send" type="submit">문의 보내기</button>
+        <p class="fail" id="fail" role="alert" hidden></p>
+      </div>
+    </form>
+
+    <div class="done" id="done" hidden tabindex="-1">
+      <div class="ok" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+      <h2>문의가 접수됐어요</h2>
+      <p>내용을 확인하고 적어 주신 이메일로 답장을 드릴게요.</p>
+      <a class="btn ghost" href="../">홈페이지로 돌아가기</a>
+    </div>
+  </section>
+
+  <aside class="side" aria-label="보내기 전에">
+    <h2>보내기 전에</h2>
+    <dl class="guide">
+      <div><dt>무엇을 적으면 되나요</dt><dd>궁금한 점을 편하게 적어 주세요. 아직 정해지지 않은 부분이 있어도 괜찮아요.</dd></div>
+      <div><dt>보내면 어떻게 되나요</dt><dd>문의가 접수돼요. 보냈다고 계약이나 결제가 되는 것은 아니에요. 진행 여부는 내용을 확인하고 이야기한 다음에 정해요.</dd></div>
+      <div><dt>이건 적지 말아 주세요</dt><dd>주민등록번호나 계좌번호 같은 정보는 적지 말아 주세요.</dd></div>
+    </dl>
+    <div class="other">
+      <h3>다른 방법으로 연락하기</h3>
+      <ul>
+        <li><a href="mailto:bjs93486@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M4 7.5l8 6 8-6"/></svg>이메일<span>bjs93486@gmail.com</span></a></li>
+        <li><a href="https://www.instagram.com/greenj_703/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.2 6.8h.01"/></svg>인스타그램 DM<span>@greenj_703</span></a></li>
+      </ul>
+    </div>
+  </aside>
+</div></main>
+
+<footer class="pad"><div class="wrap"><span>© 그린제이 백지선</span><a href="../">홈페이지로 돌아가기 →</a></div></footer>
+
+<script>
+{
+// 접수 주소: 구글 Apps Script 웹 앱을 배포한 뒤 나오는 주소를 넣어요.
+const ENDPOINT = 'https://script.google.com/macros/s/AKfycbxVArn2GyiXmsWfpgAVdgMB7HUBVJX-clqtFBRGmKzDQfF00Gpu7icH5I57k5-5RUPQ/exec';
+const MAIL = 'bjs93486@gmail.com';
+const MAX = 3000;
+// 같은 브라우저에서 너무 자주 보내면 잠시 막아요 (1분에 1번, 1시간에 3번까지). 서버에서도 한 번 더 막아요.
+const SENT_KEY = 'greenj-contact-sent', GAP = 60e3, HOUR = 3600e3, PER_HOUR = 3;
+const LIMIT_MSG = '짧은 시간에 문의가 여러 번 들어와서 잠시 막아 두었어요. 조금 뒤에 다시 시도하시거나';
+const recent = () => { try { return JSON.parse(localStorage.getItem(SENT_KEY) || '[]').filter(t => Date.now() - t < HOUR); } catch { return []; } };
+const remember = () => { try { localStorage.setItem(SENT_KEY, JSON.stringify([...recent(), Date.now()])); } catch {} };
+
+const $ = id => document.getElementById(id);
+const form = $('form'), send = $('send'), fail = $('fail');
+const opened = Date.now();
+
+const rules = {
+  type:    () => form.type.value ? '' : '문의 유형을 하나 골라 주세요.',
+  name:    () => $('name').value.trim() ? '' : '이름을 적어 주세요.',
+  email:   () => { const v = $('email').value.trim(); return !v ? '이메일 주소를 적어 주세요.' : /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v) ? '' : '이메일 주소 형식을 확인해 주세요.'; },
+  message: () => { const v = $('message').value.trim(); return !v ? '문의 내용을 적어 주세요.' : v.length > MAX ? '문의 내용은 3,000자까지 적을 수 있어요.' : ''; },
+  consent: () => $('consent').checked ? '' : '개인정보 수집·이용에 동의해 주세요.'
+};
+const target = k => k === 'type' ? $('types') : k === 'consent' ? $('agree-lb') : $(k);
+const focusOf = k => k === 'type' ? form.querySelector('input[name=type]') : k === 'consent' ? $('consent') : $(k);
+
+function check(k){
+  const msg = rules[k](), e = $('e-' + k);
+  e.textContent = msg; e.hidden = !msg;
+  if (msg) target(k).setAttribute('aria-invalid', 'true'); else target(k).removeAttribute('aria-invalid');
+  return !msg;
+}
+
+// 한 번 틀린 칸은 고치는 즉시 다시 확인해요
+form.addEventListener('input', e => {
+  const k = e.target.name;
+  if (k === 'message') $('c-message').textContent = `${$('message').value.length.toLocaleString('ko-KR')} / 3,000자`;
+  if (rules[k] && target(k).hasAttribute('aria-invalid')) check(k);
+});
+form.addEventListener('change', e => { const k = e.target.name; if (rules[k] && target(k).hasAttribute('aria-invalid')) check(k); });
+
+function showFail(text){
+  fail.innerHTML = `${text} <a href="mailto:${MAIL}">${MAIL}</a> 로 보내 주시면 확인할게요.`;
+  fail.hidden = false;
+}
+
+form.addEventListener('submit', async e => {
+  e.preventDefault();
+  fail.hidden = true;
+  const bad = Object.keys(rules).filter(k => !check(k));
+  if (bad.length) { focusOf(bad[0]).focus(); return; }
+  if (!ENDPOINT) { showFail('지금은 이 화면에서 접수를 받을 수 없어요.'); return; }
+  const sent = recent();
+  if (sent.length >= PER_HOUR || (sent.length && Date.now() - sent[sent.length - 1] < GAP)) { showFail(LIMIT_MSG); return; }
+
+  const body = new URLSearchParams(new FormData(form));
+  body.set('elapsed', String(Math.round((Date.now() - opened) / 1000)));
+  send.disabled = true; send.textContent = '보내는 중…';
+  try {
+    const res = await fetch(ENDPOINT, { method: 'POST', body });
+    const out = await res.json();
+    if (!out.ok) throw new Error(out.error || 'failed');
+    remember();
+    form.hidden = true; $('done').hidden = false; $('done').focus();
+    $('done').scrollIntoView({ block: 'center' });
+  } catch (err) {
+    showFail(err.message === 'limit' ? LIMIT_MSG : '문의를 보내지 못했어요. 잠시 뒤 다시 시도하시거나');
+  } finally {
+    send.disabled = false; send.textContent = '문의 보내기';
+  }
+});
+}
+</script>
+</body>
+</html>
