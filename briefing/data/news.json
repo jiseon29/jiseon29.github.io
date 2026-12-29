@@ -1,5 +1,36 @@
 [
   {
+    "id": "2026-12-28-miri-connector-interview",
+    "date": "2026-12-28",
+    "site": "miri",
+    "impact": "low",
+    "title": "미리캔버스 AI 커넥터, 내년 초 명함 등 인쇄물 제작까지 넓힐 계획",
+    "summary": "미리캔버스의 AI 커넥터 담당 리드가 언론 인터뷰에서 개발 과정과 다음 계획을 밝혔어요. AI는 자료의 구성을 짜고, 디자인의 분위기는 디자이너가 만든 템플릿을 최대한 살리는 방식이라고 해요. 11월에는 회사 양식을 올리면 그 스타일로 디자인해 주는 기능이 나왔고, 내년 초에는 명함을 비롯한 인쇄물로 영역을 넓힐 계획이에요.",
+    "tags": [
+      "AI",
+      "인쇄"
+    ],
+    "url": "https://www.hellot.net/news/article.html?no=117435",
+    "source": "헬로티",
+    "added": "2026-12-30"
+  },
+  {
+    "id": "2026-12-23-shutter-ny-settlement",
+    "date": "2026-12-23",
+    "site": "shutter",
+    "org": "셔터스톡",
+    "impact": "low",
+    "title": "셔터스톡, 구독 안내 문제로 뉴욕주에 60만 달러 합의",
+    "summary": "뉴욕주 검찰총장이 셔터스톡과 60만 달러 합의를 발표했어요. 이미지 무료 체험과 구독 조건, 취소 수수료를 구매자에게 분명히 알리지 않았다는 조사 결과에 따른 거예요. 셔터스톡은 구독 운영 방식을 바꾸고 대상 구독자에게 환불도 제공하기로 했어요. 구매자 구독에 관한 합의예요.",
+    "tags": [
+      "운영사",
+      "구독"
+    ],
+    "url": "https://ag.ny.gov/press-release/2026/attorney-general-james-secures-600000-shutterstock-deceiving-new-yorkers",
+    "source": "뉴욕주 검찰총장실",
+    "added": "2026-12-30"
+  },
+  {
     "id": "2026-12-28-crowdpic-ai-agent",
     "date": "2026-12-28",
     "site": "crowdpic",
