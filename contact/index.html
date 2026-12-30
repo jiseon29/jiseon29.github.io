@@ -70,6 +70,8 @@ legend,.lb{display:flex;align-items:center;gap:8px;padding:0;margin-bottom:10px;
 .req{color:var(--g2);background:var(--mint);border:1px solid #cfeedd}
 .opt{color:#6f7b75;background:#f4f6f5;border:1px solid #e6ebe8;font-weight:500}
 .types{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.src{grid-template-columns:repeat(3,minmax(0,1fr))}
+.src .type{min-height:50px}
 .type{position:relative;display:flex;align-items:center;gap:10px;min-height:56px;padding:0 16px;border:1px solid var(--field);border-radius:14px;font-weight:600;cursor:pointer;transition:border-color .15s,background .15s}
 .type input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
 .type i{flex:none;width:20px;height:20px;border-radius:50%;border:1.5px solid #9aa7a1;background:#fff}
@@ -125,6 +127,8 @@ footer a:hover{color:var(--gl)}
 @media(max-width:520px){
   .two{grid-template-columns:minmax(0,1fr)}
   .type{padding:0 12px;gap:8px;font-size:15px}
+  .src{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .src .type:last-child{grid-column:1/-1}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
@@ -187,13 +191,29 @@ footer a:hover{color:var(--gl)}
         <div class="row-msg"><p class="err" id="e-message" role="alert" hidden></p><p class="cnt" id="c-message">0 / 3,000자</p></div>
       </div>
 
+      <fieldset>
+        <legend>그린제이를 어디서 보셨나요? <span class="req">필수</span></legend>
+        <div class="types src" id="sources" role="radiogroup" aria-describedby="e-source">
+          <label class="type"><input type="radio" name="source" value="인스타그램"><i aria-hidden="true"></i>인스타그램</label>
+          <label class="type"><input type="radio" name="source" value="스레드"><i aria-hidden="true"></i>스레드</label>
+          <label class="type"><input type="radio" name="source" value="블로그"><i aria-hidden="true"></i>블로그</label>
+          <label class="type"><input type="radio" name="source" value="유튜브"><i aria-hidden="true"></i>유튜브</label>
+          <label class="type"><input type="radio" name="source" value="당근"><i aria-hidden="true"></i>당근</label>
+          <label class="type"><input type="radio" name="source" value="검색"><i aria-hidden="true"></i>검색</label>
+          <label class="type"><input type="radio" name="source" value="지인 소개"><i aria-hidden="true"></i>지인 소개</label>
+          <label class="type"><input type="radio" name="source" value="강의에서"><i aria-hidden="true"></i>강의에서</label>
+          <label class="type"><input type="radio" name="source" value="기타"><i aria-hidden="true"></i>기타</label>
+        </div>
+        <p class="err" id="e-source" role="alert" hidden></p>
+      </fieldset>
+
       <div class="hp" aria-hidden="true"><label for="website">이 칸은 비워 두세요</label><input id="website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
 
       <div class="agree">
         <h3 id="privacy-t">개인정보 수집·이용 안내</h3>
         <ul class="fine" id="privacy" aria-labelledby="privacy-t">
-          <li><b>수집 항목</b>이름, 이메일, 문의 유형과 내용 (선택: 연락처, 기관·회사명, 희망 일정)</li>
-          <li><b>이용 목적</b>문의 확인과 답변</li>
+          <li><b>수집 항목</b>이름, 이메일, 문의 유형과 내용, 그린제이를 알게 된 곳 (선택: 연락처, 기관·회사명, 희망 일정)</li>
+          <li><b>이용 목적</b>문의 확인과 답변, 어디서 알고 오셨는지 파악</li>
           <li><b>보관 기간</b>구글 시트의 문의 내용은 접수한 날부터 1년 뒤 자동 삭제돼요. 접수 알림 메일과 답변 메일은 Gmail에 상담 기록으로 보관하며, 삭제를 원하시면 요청해 주세요.</li>
           <li><b>보관 위치</b>Google 스프레드시트와 Gmail에 저장되며, 해외 서버에 보관될 수 있어요.</li>
           <li>동의하지 않으실 수 있지만, 그러면 문의를 접수할 수 없어요.</li>
@@ -256,10 +276,11 @@ const rules = {
   name:    () => $('name').value.trim() ? '' : '이름을 적어 주세요.',
   email:   () => { const v = $('email').value.trim(); return !v ? '이메일 주소를 적어 주세요.' : /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v) ? '' : '이메일 주소 형식을 확인해 주세요.'; },
   message: () => { const v = $('message').value.trim(); return !v ? '문의 내용을 적어 주세요.' : v.length > MAX ? '문의 내용은 3,000자까지 적을 수 있어요.' : ''; },
+  source:  () => form.source.value ? '' : '어디서 보셨는지 하나 골라 주세요.',
   consent: () => $('consent').checked ? '' : '개인정보 수집·이용에 동의해 주세요.'
 };
-const target = k => k === 'type' ? $('types') : k === 'consent' ? $('agree-lb') : $(k);
-const focusOf = k => k === 'type' ? form.querySelector('input[name=type]') : k === 'consent' ? $('consent') : $(k);
+const target = k => k === 'type' ? $('types') : k === 'source' ? $('sources') : k === 'consent' ? $('agree-lb') : $(k);
+const focusOf = k => k === 'type' || k === 'source' ? form.querySelector(`input[name=${k}]`) : k === 'consent' ? $('consent') : $(k);
 
 function check(k){
   const msg = rules[k](), e = $('e-' + k);
