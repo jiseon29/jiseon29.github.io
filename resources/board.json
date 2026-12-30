@@ -24,6 +24,12 @@
    "empty": "자료를 준비하고 있어요."
   },
   {
+   "name": "강의 후기",
+   "desc": "강의 현장과 수업 내용을 자세히 적은 블로그 글입니다.",
+   "empty": "",
+   "layout": "cards"
+  },
+  {
    "name": "강의자료",
    "desc": "온·오프라인 강의에서 쓰는 자료입니다.",
    "empty": "자료를 준비하고 있어요. 곧 이곳에 올라와요."
@@ -54,6 +60,28 @@
    "date": "2026.12.05",
    "locked": false,
    "url": "https://dimansa.com/"
+  },
+  {
+   "id": "rv-paju",
+   "section": "강의 후기",
+   "cat": "2026년 8월",
+   "title": "파주시 육아종합지원센터",
+   "desc": "어린이집 보육교직원과 Canva AI로 안내문, 활동 기록지, 이름표 만들기",
+   "date": "2026.08.25",
+   "locked": false,
+   "img": "img/review-paju.webp",
+   "url": "https://blog.naver.com/bjs_903/224537413198"
+  },
+  {
+   "id": "rv-busan",
+   "section": "강의 후기",
+   "cat": "2026년 6월",
+   "title": "부산 사상구 육아종합지원센터",
+   "desc": "유치원·어린이집 보육교직원과 Canva AI로 동화책 만들기",
+   "date": "2026.06.11",
+   "locked": false,
+   "img": "img/review-busan.webp",
+   "url": "https://blog.naver.com/bjs_903/224328392018"
   }
  ]
 }
