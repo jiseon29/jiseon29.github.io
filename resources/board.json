@@ -62,6 +62,17 @@
    "url": "https://dimansa.com/"
   },
   {
+   "id": "rv-ajou",
+   "section": "강의 후기",
+   "cat": "2026년 12월",
+   "title": "아주대학교 산업교육혁신센터",
+   "desc": "기업 실무자와 Canva로 한눈에 읽히는 업무 자료 만들기",
+   "date": "2026.12.16",
+   "locked": false,
+   "img": "img/review-ajou.webp",
+   "url": "https://blog.naver.com/bjs_903/224537455864"
+  },
+  {
    "id": "rv-paju",
    "section": "강의 후기",
    "cat": "2026년 8월",
