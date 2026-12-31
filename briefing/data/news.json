@@ -1,5 +1,120 @@
 [
   {
+    "id": "2026-12-09-color-adobe-express-2026",
+    "date": "2026-12-09",
+    "site": "color",
+    "org": "어도비 익스프레스",
+    "impact": "low",
+    "title": "2026년 어도비 익스프레스에서 가장 많이 쓴 색은 흰색",
+    "summary": "어도비가 디자인 도구 어도비 익스프레스의 1년 사용 기록을 정리했어요. 가장 많이 쓴 색은 흰색이고 검정이 그다음이에요. 빨강, 노랑, 주황, 파랑, 초록이 뒤를 이었고, 파랑과 초록은 지난해보다 순위가 크게 올랐어요.",
+    "tags": [
+      "색 사용 순위",
+      "결산"
+    ],
+    "url": "https://www.adobe.com/express/learn/blog/year-in-review-2026",
+    "source": "어도비 공식 블로그",
+    "added": "2026-12-09"
+  },
+  {
+    "id": "2026-12-04-color-spsamhwa-2027",
+    "date": "2026-12-04",
+    "site": "color",
+    "org": "SP삼화",
+    "impact": "low",
+    "title": "SP삼화, 2027년 올해의 색 다섯 가지 발표",
+    "summary": "페인트 회사 SP삼화(옛 삼화페인트)가 2027년 색 주제를 ‘윙크 더 신’으로 정했어요. 주황 파프리카, 푸른빛 도는 보라 리갈 퍼플, 짙은 파랑 프러시안, 차분한 초록 헌터 웰리스, 옅은 분홍 핑크 블리스예요.",
+    "tags": [
+      "올해의 컬러",
+      "국내"
+    ],
+    "url": "https://spsamhwa.com/news/sp-%EC%82%BC%ED%99%94-2027-%EC%98%AC%ED%95%B4%EC%9D%98-%EC%BB%AC%EB%9F%AC%EB%89%98%EC%95%99%EC%8A%A4-%EC%9C%99%ED%81%AC-%EB%8D%94-%EC%8B%A0-%EB%B0%9C%ED%91%9C",
+    "source": "SP삼화 공식 뉴스",
+    "added": "2026-12-04"
+  },
+  {
+    "id": "2026-12-01-color-pantone-2027",
+    "date": "2026-12-01",
+    "site": "color",
+    "org": "팬톤",
+    "impact": "mid",
+    "title": "팬톤 2027년 올해의 컬러는 청록색 ‘아쿠아 스플래시’",
+    "summary": "색 표준을 만드는 팬톤이 2027년 올해의 컬러로 아쿠아 스플래시(Aqua Splash)를 발표했어요. 물에서 떠올린 청록색이고 색 번호는 PANTONE 14-4812예요.",
+    "tags": [
+      "올해의 컬러",
+      "팬톤"
+    ],
+    "url": "https://www.pantone.com/articles/press-releases/pantone-announces-color-of-the-year-2027-aqua-splash",
+    "source": "팬톤 공식 발표",
+    "added": "2026-12-01",
+    "memo": "밝은 청록 위에 흰 글자를 올리면 잘 안 읽힐 수 있어요. 이 색은 배경이나 포인트에 쓰고, 글자는 짙은 남색이나 검정으로 바꿔 가며 비교해 보세요."
+  },
+  {
+    "id": "2026-12-01-color-seoul-2027",
+    "date": "2026-12-01",
+    "site": "color",
+    "org": "서울시",
+    "impact": "mid",
+    "title": "2027년 서울색은 빨강 ‘블룸레드’, 보조색은 ‘서울화이트’",
+    "summary": "서울시가 2027년 서울색으로 블룸레드를 골랐어요. 보조색 서울화이트와 함께 쓰기를 권해요. 모니터에서 쓰는 값과 인쇄할 때 쓰는 값이 서울시 페이지에 모두 나와 있어요.",
+    "tags": [
+      "올해의 컬러",
+      "국내"
+    ],
+    "url": "https://mediahub.seoul.go.kr/archives/2020213",
+    "source": "서울시 내 손안에 서울",
+    "added": "2026-12-01",
+    "memo": "선명한 빨강은 눈에 먼저 들어와요. 행사 날짜나 신청 버튼처럼 꼭 봐야 할 한 곳에만 쓰고, 나머지는 흰색으로 비워 보세요."
+  },
+  {
+    "id": "2026-11-18-color-canva-trends-2027",
+    "date": "2026-11-18",
+    "site": "color",
+    "org": "캔바",
+    "impact": "mid",
+    "title": "캔바 2027 디자인 트렌드, 분위기마다 어울리는 색도 소개",
+    "summary": "캔바가 2027년 디자인 트렌드 다섯 가지를 발표하면서 분위기마다 어울리는 색을 함께 적었어요. 그중 세 가지를 보면 손맛 나는 레이스와 자수 스타일에는 버건디와 머스터드, 거친 파티 포스터 스타일에는 핫핑크와 보라, 필름 사진 스타일에는 부드러운 파랑과 라벤더예요.",
+    "tags": [
+      "트렌드",
+      "배색"
+    ],
+    "url": "https://www.canva.com/newsroom/news/canva-2027-design-trends/",
+    "source": "캔바 공식 뉴스룸",
+    "added": "2026-11-18",
+    "memo": "트렌드 색은 내 템플릿을 쓸 사람과 맞을 때만 골라 보세요. 파티 초대장에는 핫핑크가 어울려도, 병원 안내문에는 부드러운 파랑이 더 차분해 보일 수 있어요."
+  },
+  {
+    "id": "2026-09-16-color-pantone-pms",
+    "date": "2026-09-16",
+    "site": "color",
+    "org": "팬톤",
+    "impact": "low",
+    "title": "팬톤, 인쇄와 그래픽용 색 224가지 추가",
+    "summary": "팬톤이 인쇄물과 그래픽 작업에 쓰는 색 목록에 새 색 224가지를 넣었어요. 새 색으로 만든 배색 예시도 함께 공개했어요.",
+    "tags": [
+      "인쇄",
+      "배색"
+    ],
+    "url": "https://www.pantone.com/articles/color-palettes/new-pantone-pms-colors-2026-color-palettes",
+    "source": "팬톤 공식 글",
+    "added": "2026-09-16"
+  },
+  {
+    "id": "2026-09-10-color-pantone-nyfw",
+    "date": "2026-09-10",
+    "site": "color",
+    "org": "팬톤",
+    "impact": "low",
+    "title": "팬톤이 고른 2027년 봄여름 패션 색",
+    "summary": "팬톤이 뉴욕 패션위크에 맞춰 2027년 봄여름 색을 발표했어요. 파랑 프린세스 블루, 빨강 칠리 페퍼, 연두 다이키리 그린 같은 주요 색과 계절을 타지 않는 기본색을 나눠서 소개해요.",
+    "tags": [
+      "봄여름",
+      "패션"
+    ],
+    "url": "https://www.pantone.com/fashion-color-trend-report/new-york-fashion-week-spring-summer-2027",
+    "source": "팬톤 공식 리포트",
+    "added": "2026-09-10"
+  },
+  {
     "id": "2026-12-30-tooldi-awards-winners",
     "date": "2026-12-30",
     "site": "tooldi",
