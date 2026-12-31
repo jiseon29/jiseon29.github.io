@@ -1,7 +1,7 @@
 {
   "season": "시즌 8",
   "gateHash": "13eadbaab7a92d8a95f1412773c45ad103ee813e8da7d2b08e16326188aa4934",
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "notices": [
     {
       "date": "2026-12-20",
@@ -171,6 +171,13 @@
       "label": "셔터스톡 새 로열티 시행",
       "note": "Standard 15% / Signature 25~30%",
       "news": "2026-12-10-sstk-royalty"
+    },
+    {
+      "date": "2027-01-10",
+      "site": "tooldi",
+      "label": "툴디 서포터즈 15기 접수 마감",
+      "note": "23:59까지 · 발표 1/13",
+      "news": "2026-12-24-tooldi-supporters15"
     },
     {
       "date": "2027-01-22",

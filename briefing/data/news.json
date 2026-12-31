@@ -1,5 +1,50 @@
 [
   {
+    "id": "2026-12-31-canva-1bfs",
+    "date": "2026-12-31",
+    "site": "canva",
+    "impact": "low",
+    "title": "캔바, 두바이 크리에이터 행사 '1 빌리언 팔로워스 서밋' 공식 디자인 파트너로 참여",
+    "summary": "1월 8일부터 10일까지 두바이에서 열리는 크리에이터 행사 '1 빌리언 팔로워스 서밋'에 캔바가 공식 디자인 파트너로 참여해요. 캔바는 전용 공간을 열고, 대담과 워크숍에서 AI 기능을 소개할 예정이에요. 행사는 아랍에미리트 정부 미디어실이 주최하고 올해로 다섯 번째예요.",
+    "tags": [
+      "행사",
+      "제휴"
+    ],
+    "url": "https://www.wam.ae/en/article/c411wn6-canva-named-official-design-partner-fifth-edition",
+    "source": "아랍에미리트 국영통신 WAM",
+    "added": "2027-01-01"
+  },
+  {
+    "id": "2026-12-31-industry-getty-plan",
+    "date": "2026-12-31",
+    "site": "industry",
+    "impact": "mid",
+    "title": "게티이미지 회생 계획 법원 승인, 1월 초 파산보호 졸업 예정",
+    "summary": "게티이미지는 미국 파산법원이 회사의 회생 계획을 승인했다고 발표했어요. 게티 가문과 코크 에쿼티 디벨롭먼트가 최대 5억 3,300만 달러를 새로 투자하고, 회사 빚은 크게 줄어요. 파산보호 절차는 2027년 1월 초에 끝날 예정이에요. 게티이미지는 아이스톡과 언스플래시도 운영해요.",
+    "tags": [
+      "업계",
+      "기업"
+    ],
+    "url": "https://www.globenewswire.com/news-release/2026/12/31/3428852/0/en/getty-images-receives-court-approval-of-restructuring-plan-with-emergence-expected-in-early-january-2027.html",
+    "source": "게티이미지 보도자료",
+    "added": "2027-01-01"
+  },
+  {
+    "id": "2026-12-24-tooldi-supporters15",
+    "date": "2026-12-24",
+    "site": "tooldi",
+    "impact": "low",
+    "title": "툴디 서포터즈 15기 모집, 1월 10일까지 접수",
+    "summary": "툴디가 홍보 콘텐츠를 만들 서포터즈 15기를 21명 안팎으로 모집해요. 네이버 블로그 글, 인스타그램 카드뉴스, 쇼츠 영상 가운데 하나를 골라 1월 15일부터 3월 12일까지 8주 동안 매주 한 편씩 만들어요. 툴디 Pro 구독권과 콘텐츠별 활동비를 줘요. 발표는 1월 13일이에요.",
+    "tags": [
+      "모집",
+      "서포터즈"
+    ],
+    "url": "https://slashpage.com/tooldi-community/xjqy1g2vqdex4m6vd54z?post=7916x82r1yjk5m4kpyg3",
+    "source": "툴디 커뮤니티 공지",
+    "added": "2027-01-01"
+  },
+  {
     "id": "2026-12-09-color-adobe-express-2026",
     "date": "2026-12-09",
     "site": "color",
