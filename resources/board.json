@@ -35,8 +35,8 @@
    "empty": "자료를 준비하고 있어요. 곧 이곳에 올라와요."
   },
   {
-   "name": "챌린지·커뮤니티",
-   "desc": "함께 배우고 꾸준히 만드는 곳입니다.",
+   "name": "모임·커뮤니티",
+   "desc": "작가들과 만나 이야기 나눈 기록입니다.",
    "empty": ""
   }
  ],
@@ -52,14 +52,15 @@
    "url": "https://greenj.kr/briefing/guide.pdf"
   },
   {
-   "id": "dimansa",
-   "section": "챌린지·커뮤니티",
-   "cat": "커뮤니티",
-   "title": "디만사 디자인 챌린지",
-   "desc": "템플릿 챌린지와 습관반을 운영하는 디만사 커뮤니티",
-   "date": "2026.12.05",
+   "id": "greenday",
+   "section": "모임·커뮤니티",
+   "cat": "2026년 3월 · 지난 모임",
+   "title": "그린데이 첫 모임",
+   "desc": "동탄 작업실에서 캔바 크리에이터 세 분과 작업 이야기를 나눴어요.",
+   "date": "2026.03.06",
    "locked": false,
-   "url": "https://dimansa.com/"
+   "img": "img/meet-greenday.webp",
+   "url": "https://blog.naver.com/bjs_903/224206889950"
   },
   {
    "id": "rv-ajou",

@@ -71,6 +71,14 @@ h1{font-size:clamp(34px,4.4vw,48px);font-weight:800;margin-top:12px}
 .row .ic{width:16px;height:16px;color:var(--soft);flex:none}
 .row p{margin-top:6px;font-size:14.5px;color:var(--soft);line-height:1.55;padding-left:calc(5.5em * 14 / 14.5 + 10px)}
 .row:not(.off):hover b{color:var(--g2)}
+/* 사진이 있는 줄 (모임) */
+.pic{display:grid;grid-template-columns:200px minmax(0,1fr);gap:28px;align-items:center;padding:28px 0;border-bottom:1px solid var(--line);text-decoration:none}
+.pic img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:14px;display:block}
+.pic .when{font-size:14px;color:var(--soft)}
+.pic b{display:block;margin-top:2px;font-size:20px;line-height:1.4}
+.pic p{margin-top:6px;font-size:15.5px;line-height:1.6;color:var(--soft)}
+.pic:hover b{color:var(--g2)}
+@media(max-width:720px){.pic{grid-template-columns:120px minmax(0,1fr);gap:16px}.pic b{font-size:17px}.pic p{font-size:14px}}
 /* 사진 카드 (강의 후기) */
 .cards{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px 24px}
 @media(max-width:1000px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -191,6 +199,7 @@ function render(){
                  : `<li><button class="row" type="button" data-id="${esc(it.id)}">${head(ICON.lock, `<span class="tag mem">${esc(it.label || '수강생 전용')}</span>`)}</button></li>`;
       }
       const u = safeUrl(it.url);
+      if (u && safeImg(it.img)) return `<li><a class="pic" href="${esc(u)}" target="_blank" rel="noopener"><img src="${esc(safeImg(it.img))}" alt="" loading="lazy"><div><span class="when">${esc(it.cat)}</span><b>${esc(it.title)}</b><p>${esc(it.desc)}</p></div></a></li>`;
       return u ? `<li><a class="row" href="${esc(u)}" target="_blank" rel="noopener">${head(ICON.ext, '<span class="tag">무료</span>')}</a></li>`
                : `<li><div class="row off">${head('', '<span class="tag soon">준비 중</span>')}</div></li>`;
     }).join('')}</ul></section>`;
