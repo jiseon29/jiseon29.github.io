@@ -181,12 +181,14 @@ footer a:hover{color:var(--gl)}
           <p class="err" id="e-email" role="alert" hidden></p>
         </div>
         <div class="f">
-          <label class="lb" for="phone">연락처 <span class="opt">선택</span></label>
-          <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="40">
+          <label class="lb" for="phone">연락처 <span class="req">필수</span></label>
+          <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="40" placeholder="010 또는 02-000-0000" aria-describedby="e-phone">
+          <p class="err" id="e-phone" role="alert" hidden></p>
         </div>
         <div class="f">
-          <label class="lb" for="organization">기관·회사명 <span class="opt">선택</span></label>
-          <input id="organization" name="organization" type="text" autocomplete="organization" maxlength="100">
+          <label class="lb" for="organization">기관·회사명 <span class="req">필수</span></label>
+          <input id="organization" name="organization" type="text" autocomplete="organization" maxlength="100" placeholder="개인이면 '개인'" aria-describedby="e-organization">
+          <p class="err" id="e-organization" role="alert" hidden></p>
         </div>
       </div>
 
@@ -222,7 +224,7 @@ footer a:hover{color:var(--gl)}
       <div class="agree">
         <h3 id="privacy-t">개인정보 수집·이용 안내</h3>
         <ul class="fine" id="privacy" aria-labelledby="privacy-t">
-          <li><b>수집 항목</b>이름, 이메일, 문의 유형과 내용, 그린제이를 알게 된 곳 (선택: 연락처, 기관·회사명, 희망 일정)</li>
+          <li><b>수집 항목</b>이름, 이메일, 연락처, 기관·회사명, 문의 유형과 내용, 그린제이를 알게 된 곳 (선택: 희망 일정)</li>
           <li><b>이용 목적</b>문의 확인과 답변, 어디서 알고 오셨는지 파악</li>
           <li><b>보관 기간</b>구글 시트의 문의 내용은 접수한 날부터 1년 뒤 자동 삭제돼요. 접수 알림 메일과 답변 메일은 Gmail에 상담 기록으로 보관하며, 삭제를 원하시면 요청해 주세요.</li>
           <li><b>보관 위치</b>Google 스프레드시트와 Gmail에 저장되며, 해외 서버에 보관될 수 있어요.</li>
@@ -250,7 +252,7 @@ footer a:hover{color:var(--gl)}
     <h2>보내기 전에</h2>
     <dl class="guide">
       <div><dt>무엇을 적으면 되나요</dt><dd>궁금한 점을 편하게 적어 주세요. 아직 정해지지 않은 부분이 있어도 괜찮아요.</dd></div>
-      <div><dt>보내면 어떻게 되나요</dt><dd>문의가 접수돼요. 보냈다고 계약이나 결제가 되는 것은 아니에요. 진행 여부는 내용을 확인하고 이야기한 다음에 정해요.</dd></div>
+      <div><dt>보내면 어떻게 되나요</dt><dd>답변은 이메일로 보내 드리고, 일정이 급하면 남겨 주신 번호로 바로 연락드려요. 보냈다고 계약이나 결제가 되는 것은 아니에요. 진행 여부는 내용을 확인하고 이야기한 다음에 정해요.</dd></div>
       <div><dt>이건 적지 말아 주세요</dt><dd>주민등록번호나 계좌번호 같은 정보는 적지 말아 주세요.</dd></div>
     </dl>
     <div class="other">
@@ -285,6 +287,8 @@ const rules = {
   type:    () => form.type.value ? '' : '문의 유형을 하나 골라 주세요.',
   name:    () => $('name').value.trim() ? '' : '이름을 적어 주세요.',
   email:   () => { const v = $('email').value.trim(); return !v ? '이메일 주소를 적어 주세요.' : /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v) ? '' : '이메일 주소 형식을 확인해 주세요.'; },
+  phone:   () => { const n = $('phone').value.replace(/\D/g, '').length; return !n ? '연락받을 번호를 적어 주세요.' : n < 8 ? '전화번호를 다시 확인해 주세요.' : ''; },
+  organization: () => $('organization').value.trim() ? '' : "기관이나 회사 이름을 적어 주세요. 개인 문의라면 '개인'이라고 적어 주세요.",
   message: () => { const v = $('message').value.trim(); return !v ? '문의 내용을 적어 주세요.' : v.length > MAX ? '문의 내용은 3,000자까지 적을 수 있어요.' : ''; },
   source:  () => form.source.value ? '' : '어디서 보셨는지 하나 골라 주세요.',
   consent: () => $('consent').checked ? '' : '개인정보 수집·이용에 동의해 주세요.'
