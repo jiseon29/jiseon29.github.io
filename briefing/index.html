@@ -151,7 +151,7 @@ header.lit .nav a:hover{background:var(--alt)}
 <header id="hdr"><div class="wrap hd">
   <a class="logo" href="#top"><svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="25" fill="none" stroke="#1EC677" stroke-width="4" opacity=".45"/><circle cx="28" cy="28" r="15" fill="#1EC677"/><circle cx="23.5" cy="23.5" r="4.5" fill="#fff" opacity=".6"/></svg>그린 브리핑</a>
   <nav class="nav scroll" aria-label="섹션">
-    <a href="#dday">D-day</a><a href="#news">최신 소식</a><a href="#color">🎨 컬러</a><a href="#weekly">주간 트렌드</a><a href="#compare">플랫폼 비교</a><a href="#notice">공지·일정</a><a href="#tips">팁·자료실</a><a href="#archive">아카이브</a>
+    <a href="#dday">D-day</a><a href="#news">스톡 소식</a><a href="#color">컬러</a><a href="#weekly">주간 트렌드</a><a href="#compare">플랫폼 비교</a><a href="#notice">공지·일정</a><a href="#tips">팁·자료실</a><a href="#archive">아카이브</a>
   </nav>
   <div class="hb"><button class="btn t" id="lockBtn" type="button" style="display:none"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3" fill="none" stroke="currentColor" stroke-width="2"/></svg>잠그기</button><a class="btn p" href="#dday">D-day 보기</a></div>
 </div></header>
@@ -275,7 +275,7 @@ section.a{background:var(--alt)}
 .more[hidden]{display:none}
 </style>
 <section class="s" id="news"><div class="wrap">
-  <div class="sh"><div class="lab">플랫폼 소식</div><h2>최신 소식</h2><p>플랫폼을 골라 보거나, 키워드로 찾아보세요.</p></div>
+  <div class="sh"><div class="lab">플랫폼 소식</div><h2>스톡 최신 소식</h2><p>플랫폼을 골라 보거나, 키워드로 찾아보세요.</p></div>
   <div class="srcnote">ⓘ 그린 브리핑은 흩어진 소식을 <b>모아서 알려 드리는 곳이에요</b>. 자세한 내용과 정확한 조건은 꼭 <b>원문</b>에서 확인해 주세요. 소식 카드를 누르면 원문으로 이동해요.</div>
   <div class="filters" id="chips"></div>
   <div class="lines" id="lines" role="group" aria-label="한 번에 볼 소식 줄 수"><span>한 번에 보기</span><button type="button" data-n="1">1줄</button><button type="button" data-n="2">2줄</button><button type="button" data-n="3">3줄</button></div>
@@ -307,7 +307,7 @@ a.cy:hover b{text-decoration:underline}
   <div class="sh"><div class="lab">색을 고를 때 참고할 소식</div><h2>컬러 동향</h2><p>공식으로 발표된 올해의 컬러와 색 소식이에요. 다음에 만들 템플릿 색을 정할 때 참고해 보세요.</p></div>
   <h3 class="subh" id="cyh">2027년 올해의 컬러</h3>
   <div class="cys" id="cys"></div>
-  <p class="cnote cyn">ⓘ WGSN은 유행을 예측하는 회사이고, 컬러로는 색마다 고유 번호를 붙여 관리하는 회사예요. 공식 페이지에 화면용 색 번호(#EF3340 같은 번호)가 적힌 색만 상자에 칠했어요. 빈 상자를 누르면 발표한 곳의 페이지에서 색을 볼 수 있어요.</p>
+  <p class="cnote cyn">ⓘ WGSN은 유행을 예측하는 회사이고, 컬러로는 색마다 고유 번호를 붙여 관리하는 회사예요. 서울시 색은 공식 색 번호 그대로예요. 다른 세 곳의 색은 각 회사 페이지의 색 견본을 보고 옮겨서 실제 색과 조금 다를 수 있어요. 상자를 누르면 발표한 곳의 페이지로 이동해요.</p>
   <h3 class="subh">컬러 소식</h3>
   <div class="feed" id="cfeed"></div>
   <button class="btn p more" id="cMore" type="button" hidden>더 보기</button>
@@ -432,7 +432,7 @@ footer b{display:block;color:#fff;font-size:16px;font-weight:600;margin-bottom:8
 {
 const SITES={miri:{n:"미리캔버스",r:"국내",o:"미리디"},tooldi:{n:"툴디",r:"국내",o:"타라티피에스"},crowdpic:{n:"크라우드픽",r:"국내",o:"크라우드픽"},freepik:{n:"매그니픽(구 프리픽)",r:"해외",o:"매그니픽"},canva:{n:"캔바",r:"해외",o:"캔바"},adobe:{n:"어도비 스톡",r:"해외",o:"어도비"},shutter:{n:"셔터스톡",r:"해외",o:"셔터스톡(엔바토 포함)"},industry:{n:"업계 동향",r:"AI·시장"},color:{n:"컬러",r:"색 소식"}};
 const PLAT=Object.keys(SITES).filter(k=>k!=="industry"&&k!=="color");
-const KEYS=Object.keys(SITES);
+const KEYS=Object.keys(SITES).filter(k=>k!=="color");const isC=x=>x.site==="color";
 const IMP={high:"수익·정책 영향 큼",mid:"알아두면 좋아요",low:"참고"};
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const safeUrl=u=>/^https:\/\//.test(u||"")?esc(u):"";
@@ -461,16 +461,16 @@ function render(){
   const last=[BOARD.updated,...NEWS.map(x=>x.added)].filter(Boolean).sort().pop();
   $("upd").textContent=last?last.replace(/-/g,". "):"-";
   const ev=events(),hi=NEWS.filter(x=>x.impact==="high").length;
-  $("stats").innerHTML=[[PLAT.length+"곳",`국내 3 · 해외 ${PLAT.length-3} 플랫폼 + 업계 동향`],[NEWS.length+"건","누적 소식 아카이브"],[hi+"건","수익·정책 영향 큰 소식"],[ev[0]?(ev[0].diff===0?"D-DAY":"D-"+ev[0].diff):"-",ev[0]?esc(ev[0].label):"다가오는 일정"]].map(([b,s])=>`<li><b>${b}</b><span>${s}</span></li>`).join("");
+  $("stats").innerHTML=[[PLAT.length+"곳",`국내 3 · 해외 ${PLAT.length-3} 플랫폼 + 업계 동향`],[NEWS.filter(x=>!isC(x)).length+"건","누적 소식 아카이브"],[hi+"건","수익·정책 영향 큰 소식"],[ev[0]?(ev[0].diff===0?"D-DAY":"D-"+ev[0].diff):"-",ev[0]?esc(ev[0].label):"다가오는 일정"]].map(([b,s])=>`<li><b>${b}</b><span>${s}</span></li>`).join("");
   drawPoses();drawVis();drawDday();drawChips();shown=page();lastCols=cols();drawFeed();drawColor();drawWeekly();drawCmp();drawNotice();drawTips();drawArc();
 }
 function drawVis(){
-  const e=events()[0],hi=NEWS.filter(x=>x.impact==="high"),w=(BOARD.weekly||[])[0],la=[...NEWS].sort((a,b)=>(b.added||"").localeCompare(a.added||""))[0],nw=la?NEWS.filter(x=>x.added===la.added).length:0;
+  const e=events()[0],hi=NEWS.filter(x=>x.impact==="high"),w=(BOARD.weekly||[])[0],la=NEWS.filter(x=>!isC(x)).sort((a,b)=>(b.added||"").localeCompare(a.added||""))[0],nw=la?NEWS.filter(x=>!isC(x)&&x.added===la.added).length:0;
   const d=new Date();$("pdate").textContent=`${d.getMonth()+1}월 ${d.getDate()}일 · 오늘의 브리핑`;
   const T=[["dday","icon-dday.png",e?(e.diff===0?"D-DAY":"D-"+e.diff):"일정 없음",e?e.label:"다가오는 일정이 없어요"],["hot","icon-revenue.png",`영향 큰 소식 ${hi.length}건`,"수익·정책 확인하기 ›"],["weekly","icon-keyword.png",w&&w.keyword?`키워드 '${w.keyword}'`:"이번 주 키워드",w?w.headline:"주간 요약 준비 중"],["news","icon-new.png",`새 소식 ${nw}건`,la?`${fmt(la.added)} 업데이트 ›`:"업데이트 대기 중"]];
   $("tiles").innerHTML=T.map(([k,i,b,s])=>`<button type="button" class="tile" data-k="${k}"><img src="assets/${i}" alt=""><b>${esc(b)}</b><span>${esc(s)}</span></button>`).join("");
   $("tiles").querySelectorAll(".tile").forEach(t=>t.addEventListener("click",()=>{const k=t.dataset.k;if(k==="hot"){hot=true;site="all";shown=page();drawChips();drawFeed();$("news").scrollIntoView();}else $(k).scrollIntoView();}));
-  const t=NEWS[0];$("latest").hidden=!t;$("latest").innerHTML=t?`<small>최신 · ${esc((SITES[t.site]||{n:""}).n)}</small>${esc(t.title)}`:"";$("latest").dataset.id=t?t.id:"";
+  const t=NEWS.find(x=>!isC(x));$("latest").hidden=!t;$("latest").innerHTML=t?`<small>최신 · ${esc((SITES[t.site]||{n:""}).n)}</small>${esc(t.title)}`:"";$("latest").dataset.id=t?t.id:"";
 }
 
 function showItem(id){site="all";hot=false;q="";const i=NEWS.findIndex(x=>x.id===id);shown=Math.max(page(),Math.ceil((i+1)/page())*page());drawChips();drawFeed();const el=[...document.querySelectorAll("#feed .nc")].find(e=>e.dataset.id===id);if(!el){$("news").scrollIntoView();return;}el.scrollIntoView({block:"center"});el.classList.add("flash");setTimeout(()=>el.classList.remove("flash"),1800);}
@@ -518,7 +518,7 @@ const match=(x,s)=>!s||[x.title,x.summary,(x.tags||[]).join(" "),SITES[x.site]?.
 const card=x=>{const s=SITES[x.site]||{n:x.site,r:""};const u=safeUrl(x.url);
     return `<article class="nc" data-id="${esc(x.id)}"${u?` data-url="${u}" title="${x.urlList?"출처 목록에서 찾기":"원문 보기"}"`:""}><div class="meta"><span class="site">${esc(s.n)} · ${x.org?(x.site==="color"?esc(x.org):`운영사 ${esc(x.org)}`):s.r}</span><span>${x.approx?esc(x.dateNote):fmt(x.date)+(x.dateNote?` · ${esc(x.dateNote)}`:"")}</span></div>${IMP[x.impact]?`<span class="imp ${x.impact}">${IMP[x.impact]}</span>`:""}<h3>${esc(x.title)}</h3><p>${esc(x.summary)}</p>${x.memo?`<div class="memo"><b>그린제이 메모</b>${esc(x.memo)}</div>`:""}<div class="tags">${(x.tags||[]).map(t=>`<span class="tag">${esc(t)}</span>`).join("")}</div><div class="src"><span>출처 ${esc(x.source)}</span>${u?`<a href="${u}" target="_blank" rel="noopener">${x.urlList?"출처 목록에서 찾기 →":"원문에서 자세히 보기 →"}</a>`:""}</div></article>`};
 function drawFeed(){
-  const l=NEWS.filter(x=>(site==="all"||x.site===site)&&(!hot||x.impact==="high")&&match(x,q));
+  const l=NEWS.filter(x=>(q||!isC(x))&&(site==="all"||x.site===site)&&(!hot||x.impact==="high")&&match(x,q));
   $("feed").innerHTML=l.slice(0,shown).map(card).join("")||`<div class="empty">조건에 맞는 소식이 없어요.</div>`;
   $("moreBtn").hidden=l.length<=shown;
   drawLines();
@@ -528,7 +528,7 @@ function drawColor(){
   const cs=(BOARD.colors||[]),l=NEWS.filter(x=>x.site==="color");
   $("color").hidden=!cs.length&&!l.length;
   const hx=h=>/^#[0-9A-Fa-f]{6}$/.test(h);
-  $("cys").innerHTML=cs.map(c=>{const u=safeUrl(c.url),h=(c.hex||[]).filter(hx);const inn=`<div class="sw${h.length?"":" none"}">${h.length?h.map(v=>`<i style="background:${v}"></i>`).join(""):"<span>공식 페이지에서 색 보기 →</span>"}</div><div class="tx"><small>${esc(c.brand)} · ${esc(c.year)}</small><b>${esc(c.name)}</b>${(c.code||"").split("|").filter(Boolean).map(v=>`<span class="cd">${esc(v)}</span>`).join("")}${h.length?`<span class="cd">${esc(h.join(", "))}</span>`:""}</div>`;return u?`<a class="cy" href="${u}" target="_blank" rel="noopener">${inn}</a>`:`<div class="cy">${inn}</div>`}).join("");
+  $("cys").innerHTML=cs.map(c=>{const u=safeUrl(c.url),h=(c.hex||[]).filter(hx);const inn=`<div class="sw${h.length?"":" none"}">${h.length?h.map(v=>`<i style="background:${v}"></i>`).join(""):"<span>공식 페이지에서 색 보기 →</span>"}</div><div class="tx"><small>${esc(c.brand)} · ${esc(c.year)}</small><b>${esc(c.name)}</b>${(c.code||"").split("|").filter(Boolean).map(v=>`<span class="cd">${esc(v)}</span>`).join("")}</div>`;return u?`<a class="cy" href="${u}" target="_blank" rel="noopener">${inn}</a>`:`<div class="cy">${inn}</div>`}).join("");
   $("cyh").hidden=!cs.length;
   if(!cshown)cshown=Math.max(3,cols());
   $("cfeed").innerHTML=l.slice(0,cshown).map(card).join("")||`<div class="empty">곧 컬러 소식을 채울게요.</div>`;
@@ -564,7 +564,7 @@ function drawTips(){
 function drawArc(){
   const s=$("aq").value;const g={};
   const cy=String(new Date().getFullYear());
-  NEWS.filter(x=>match(x,s)).forEach(x=>{const y=x.date.slice(0,4);const k=y<cy?y:x.date.slice(0,7);(g[k]=g[k]||[]).push(x);});
+  NEWS.filter(x=>(s||!isC(x))&&match(x,s)).forEach(x=>{const y=x.date.slice(0,4);const k=y<cy?y:x.date.slice(0,7);(g[k]=g[k]||[]).push(x);});
   const ks=Object.keys(g).sort().reverse();
   $("arc").innerHTML=ks.map((k,i)=>{const[y,m]=k.split("-");g[k].sort((a,b)=>b.date.localeCompare(a.date));return `<details${(i===0&&m)||s?" open":""}><summary>${m?`${y}년 ${+m}월`:`${y}년`} <span>${g[k].length}건</span></summary>${g[k].map(x=>{const st=SITES[x.site]||{n:x.site};const u=safeUrl(x.url);return `<div class="ar"><span class="d">${x.approx?x.date.slice(0,4)+"년":fmt(x.date)}</span><span class="s2">${esc(st.n)}</span><span class="t">${u?`<a href="${u}" target="_blank" rel="noopener">${esc(x.title)}</a>`:esc(x.title)}</span></div>`}).join("")}</details>`}).join("")||`<div class="empty">검색 결과가 없어요.</div>`;
 }

@@ -281,7 +281,9 @@
       "year": "2027",
       "name": "아쿠아 스플래시 (청록)",
       "code": "Aqua Splash|PANTONE 14-4812",
-      "hex": [],
+      "hex": [
+        "#87CED2"
+      ],
       "url": "https://www.pantone.com/articles/press-releases/pantone-announces-color-of-the-year-2027-aqua-splash"
     },
     {
@@ -289,14 +291,16 @@
       "year": "2027",
       "name": "루미너스 블루 (파랑)",
       "code": "Luminous Blue|Coloro 125-28-38",
-      "hex": [],
+      "hex": [
+        "#193F8F"
+      ],
       "url": "https://www.wgsn.com/en/wgsn/press/press-releases/wgsn-and-coloro-reveal-colour-year-2027-luminous-blue-and-s-s-27-key"
     },
     {
       "brand": "서울시",
       "year": "2027",
       "name": "블룸레드 (빨강)",
-      "code": "보조색 서울화이트",
+      "code": "보조색 서울화이트|#EF3340, #F3F4F5",
       "hex": [
         "#EF3340",
         "#F3F4F5"
@@ -308,7 +312,13 @@
       "year": "2027",
       "name": "윙크 더 신",
       "code": "주황, 보라, 파랑, 초록, 분홍 다섯 색",
-      "hex": [],
+      "hex": [
+        "#E9562A",
+        "#4C45AD",
+        "#0C264B",
+        "#276E5C",
+        "#F5E3D9"
+      ],
       "url": "https://spsamhwa.com/news/sp-%EC%82%BC%ED%99%94-2027-%EC%98%AC%ED%95%B4%EC%9D%98-%EC%BB%AC%EB%9F%AC%EB%89%98%EC%95%99%EC%8A%A4-%EC%9C%99%ED%81%AC-%EB%8D%94-%EC%8B%A0-%EB%B0%9C%ED%91%9C"
     }
   ]
