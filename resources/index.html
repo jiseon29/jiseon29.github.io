@@ -200,7 +200,7 @@ function render(){
       }
       const u = safeUrl(it.url);
       if (u && safeImg(it.img)) return `<li><a class="pic" href="${esc(u)}" target="_blank" rel="noopener"><img src="${esc(safeImg(it.img))}" alt="" loading="lazy"><div><span class="when">${esc(it.cat)}</span><b>${esc(it.title)}</b><p>${esc(it.desc)}</p></div></a></li>`;
-      return u ? `<li><a class="row" href="${esc(u)}" target="_blank" rel="noopener">${head(ICON.ext, '<span class="tag">무료</span>')}</a></li>`
+      return u ? `<li><a class="row" href="${esc(u)}" target="_blank" rel="noopener">${head(ICON.ext, `<span class="tag">${esc(it.label || '무료')}</span>`)}</a></li>`
                : `<li><div class="row off">${head('', '<span class="tag soon">준비 중</span>')}</div></li>`;
     }).join('')}</ul></section>`;
   }).join('');
