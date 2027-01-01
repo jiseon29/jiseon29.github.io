@@ -38,6 +38,16 @@
    "label": "인스타에서 받기"
   },
   {
+   "id": "notice-guide",
+   "section": "강의자료",
+   "cat": "PDF",
+   "title": "모집 안내문 한 장, 고치기 전과 후",
+   "desc": "수강생 모집 안내문 한 장을 고쳐 본 네 쪽 자료예요. 그림과 색은 그대로 두고, 글을 줄이고 순서와 크기를 바꿔 한눈에 읽히게 만드는 방법을 정리했어요.",
+   "date": "2027.01.01",
+   "locked": false,
+   "url": "https://greenj.kr/resources/notice-before-after.pdf"
+  },
+  {
    "id": "greenday",
    "section": "모임·커뮤니티",
    "cat": "지난 모임",
