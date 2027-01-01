@@ -1,7 +1,7 @@
 {
   "season": "시즌 8",
   "gateHash": "13eadbaab7a92d8a95f1412773c45ad103ee813e8da7d2b08e16326188aa4934",
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "notices": [
     {
       "date": "2026-12-20",
@@ -192,6 +192,13 @@
       "label": "툴디 파트너스 새 약관 시행",
       "note": "리워드 첫 실결제 1회 30% · 거부는 1/28까지",
       "news": "2026-12-28-tooldi-partners-terms"
+    },
+    {
+      "date": "2027-01-29",
+      "site": "tooldi",
+      "label": "툴디 간편결제 약관 시행",
+      "note": "환불 기준은 그대로 · 거부는 1/29까지",
+      "news": "2027-01-01-tooldi-easypay-terms"
     },
     {
       "date": "2027-03-12",
